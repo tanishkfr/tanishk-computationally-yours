@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O — 023 Living Painting</title>
+  <meta name="description" content="A finite procedural painting drawn into a growing absence.">
+  <link rel="stylesheet" href="./press.css">
+</head>
+<body>
+  <header><div><b class="mark">O</b><span><strong>The Last Painting of the Universe</strong><small>Experimental Press · 023</small></span></div><p>What remains when everything is held?</p></header>
+  <main>
+    <aside class="controls" aria-label="Artwork controls">
+      <h2>Universe</h2>
+      <div class="seedbox"><label for="seed">Seed</label><div class="seedrow"><input id="seed" type="number" min="1" max="999999" value="1"><button id="random" type="button">Random</button></div></div>
+      <div class="param"><label for="time">Time <output id="timeValue">0.62</output></label><input id="time" type="range" min="0" max="1" step="0.001" value="0.62"><div class="transport"><button id="play" type="button">Play</button><button id="restart" type="button">Restart</button><span id="stage-label">Ecstasy</span></div></div>
+      <div class="param"><label for="abundance">Abundance <output id="abundanceValue">1.00</output></label><input id="abundance" type="range" min="0.65" max="1.4" step="0.05" value="1"></div>
+      <div class="param"><label for="composition">Composition</label><select id="composition"><option value="seeded">Seeded</option><option value="sweep">Sweep</option><option value="collision">Collision</option><option value="cascade">Cascade</option><option value="fracture">Fracture</option></select></div>
+      <h2>Force</h2>
+      <div class="param"><label for="attraction">Attraction <output id="attractionValue">1.00</output></label><input id="attraction" type="range" min="0.6" max="1.45" step="0.05" value="1"></div>
+      <div class="param"><label for="turbulence">Turbulence <output id="turbulenceValue">1.00</output></label><input id="turbulence" type="range" min="0" max="1.8" step="0.1" value="1"></div>
+      <div class="param"><label for="erosion">Erosion <output id="erosionValue">1.00</output></label><input id="erosion" type="range" min="0" max="2" step="0.1" value="1"></div>
+      <h2>Painting</h2>
+      <div class="param"><label for="scale">Brush scale <output id="scaleValue">1.00</output></label><input id="scale" type="range" min="0.5" max="1.5" step="0.05" value="1"></div>
+      <div class="param"><label for="pressure">Pressure <output id="pressureValue">1.00</output></label><input id="pressure" type="range" min="0.45" max="1.5" step="0.05" value="1"></div>
+      <div class="param"><label for="pigment">Pigment density <output id="pigmentValue">1.00</output></label><input id="pigment" type="range" min="0.4" max="1.5" step="0.05" value="1"></div>
+      <div class="param"><label for="intensity">Colour intensity <output id="intensityValue">1.00</output></label><input id="intensity" type="range" min="0.35" max="1.5" step="0.05" value="1"></div>
+      <div class="param"><label for="palette">Palette</label><select id="palette"><option value="electric">Electric ink</option><option value="crimson">Crimson tide</option><option value="garden">Celestial garden</option><option value="ultramarine">Ultramarine</option><option value="gold">Liquid gold</option></select></div>
+      <div id="palette-swatches" class="palette-swatches" aria-hidden="true"></div>
+      <button id="reset" type="button" class="reset">Reset settings</button>
+    </aside>
+    <section class="stage" aria-label="Artwork preview">
+      <div class="artwrap"><canvas id="art" width="420" height="594" role="img" aria-label="Procedural brushstrokes moving toward a growing dark void"></canvas></div>
+      <div class="toolbar"><div><strong id="art-stage">Ecstasy</strong><small id="ledger"></small></div><div class="export"><button id="present" type="button">Present</button><label for="export-size">Still</label><select id="export-size"><option value="1">Review · 420 × 594</option><option value="3">Native · 1260 × 1782</option><option value="11.811">A2 pixels · 4961 × 7016</option></select><button id="download" type="button">Download PNG</button></div></div>
+      <p class="note"><span id="export-status">Procedural raster artwork. The production Press provides the separate plotter SVG.</span></p>
+      <button id="exit-present" type="button">Exit presentation</button>
+    </section>
+  </main>
+  <script type="module" src="./study.js"></script>
+</body>
+</html>
