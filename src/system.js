@@ -25,16 +25,14 @@ export function draw(pen, p, chance, page) {
     if (t < m.arrival || t >= m.end) return;
     var q = (t - m.arrival) / (m.end - m.arrival);
     var fade = Math.min(1, (t - m.arrival) * 10, (m.end - t) * 18);
-    // Two families of waves cross as the material is compressed.
-    for (var family = 0; family < 2; family++) for (var row = 0; row < 22; row++) {
-      var pts = [], ink = (m.ink + family * 2 + Math.floor(row / 8)) % colours.length;
-      for (var k = 0; k <= 56; k++) {
-        var u = k / 56, x = (u - 0.5) * m.size * 3.5;
-        var y = (row / 21 - 0.5) * m.size * 1.6 + Math.sin(u * (8 + q * 16) + m.phase + family * 2) * m.size * (0.1 + q * 0.13);
-        if (family) y = -y;
-        pts.push(transform(m, x, y, q));
-      }
-      pen.layer('ink-' + ink).stroke(colours[ink]).weight(0.1 + 0.12 * fade).polyline(pts);
+    // A cloud of fixed grains stretches into short trajectories under pressure.
+    for (var k = 0; k < 110; k++) {
+      var a = k * 2.39996 + m.phase, distance = Math.sqrt((k + 0.5) / 110);
+      var x = Math.cos(a) * distance * m.size * 1.8, y = Math.sin(a) * distance * m.size;
+      var start = transform(m, x, y, q);
+      var tail = transform(m, x - m.size * q * (0.12 + distance * 0.8), y, q);
+      var ink = (m.ink + k % 5) % colours.length;
+      pen.layer('ink-' + ink).stroke(colours[ink]).weight(0.12 + 0.28 * fade * (1 - distance * 0.5)).line(tail[0], tail[1], start[0], start[1]);
     }
   });
   pen.layer('void').stroke('#454b59').weight(0.2).circle(cx, cy, radius);
