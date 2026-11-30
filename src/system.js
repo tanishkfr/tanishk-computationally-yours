@@ -25,14 +25,15 @@ export function draw(pen, p, chance, page) {
     if (t < m.arrival || t >= m.end) return;
     var q = (t - m.arrival) / (m.end - m.arrival);
     var fade = Math.min(1, (t - m.arrival) * 10, (m.end - t) * 18);
-    for (var row = 0; row < 18; row++) {
-      var pts = [];
-      for (var k = 0; k <= 38; k++) {
-        var x = (k / 38 - 0.5) * m.size * 2.5;
-        var y = (row / 17 - 0.5) * m.size + Math.sin(k / 38 * 8 + m.phase + row * 0.14) * m.size * (0.08 + q * 0.16);
-        pts.push(transform(m, x, y, q));
-      }
-      pen.layer('ink-' + m.ink).stroke(colours[(m.ink + Math.floor(row / 5)) % colours.length]).weight(0.09 + 0.13 * fade).polyline(pts);
+    // A regular lattice breaks into displaced cells as pressure rises.
+    var n = 7;
+    for (var row = 0; row < n; row++) for (var col = 0; col < n; col++) {
+      var x = (col / n - 0.5) * m.size * 2, y = (row / n - 0.5) * m.size * 2;
+      var jitter = Math.sin(row * 17 + col * 29 + m.phase) * q * q * m.size * 0.12;
+      var side = m.size * 2 / n * (1 - q * 0.38);
+      var pts = [[x+jitter,y-jitter],[x+side+jitter,y-jitter],[x+side+jitter,y+side-jitter],[x+jitter,y+side-jitter]].map(function (a) { return transform(m,a[0],a[1],q); });
+      var ink = (m.ink + row + col) % colours.length;
+      pen.layer('ink-' + ink).stroke(colours[ink]).weight(0.1 + 0.15 * fade).polyline(pts, true);
     }
   });
   pen.layer('void').stroke('#454b59').weight(0.2).circle(cx, cy, radius);
