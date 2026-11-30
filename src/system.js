@@ -73,6 +73,38 @@ export function simulate(p, chance) {
 export function draw(pen, p, chance, page) {
   var state = simulate(p, chance), cx = page.width/2, cy = page.height/2;
   var radius = state.radius;
+  var visibleMatter = state.matter.filter(function (m) { return !m.consumed && m.history.length; });
+  // Join neighbouring pieces into one fabric; the knots are the actual moving matter.
+  visibleMatter.forEach(function (m, index) {
+    var neighbours = [];
+    for (var k = index + 1; k < visibleMatter.length; k++) {
+      var other = visibleMatter[k], dx = m.x - other.x, dy = m.y - other.y;
+      var distance2 = dx*dx + dy*dy;
+      if (distance2 < 75*75) neighbours.push({ item: other, d: distance2 });
+    }
+    neighbours.sort(function (a, b) { return a.d - b.d; });
+    neighbours.slice(0, 2).forEach(function (n) {
+      var other = n.item, segments = outside(m.x,m.y,other.x,other.y,radius);
+      var colour = (m.ink + other.ink) % SPECTRUM.length;
+      pen.layer('spectrum-' + colour).stroke(SPECTRUM[colour]).weight(0.18);
+      segments.forEach(function (s) { pen.line(cx+s[0],cy+s[1],cx+s[2],cy+s[3]); });
+    });
+    // Interpolate between the recent paths of two neighbouring knots.
+    // These strands describe their shared sheet; they do not add mass.
+    if (index % 2 || !neighbours.length) return;
+    var partner = neighbours[0].item, length = Math.min(m.history.length, partner.history.length);
+    var colour = m.ink;
+    pen.layer('spectrum-' + colour).stroke(SPECTRUM[colour]).weight(0.18);
+    for (var row = 1; row < 9; row++) {
+      var f = row / 9;
+      for (var t = 0; t + 3 < length; t += 3) {
+        var a = m.history[m.history.length-length+t], b = partner.history[partner.history.length-length+t];
+        var c = m.history[m.history.length-length+t+3], d = partner.history[partner.history.length-length+t+3];
+        var lines = outside(a[0]*(1-f)+b[0]*f,a[1]*(1-f)+b[1]*f,c[0]*(1-f)+d[0]*f,c[1]*(1-f)+d[1]*f,radius);
+        lines.forEach(function (s) { pen.line(cx+s[0],cy+s[1],cx+s[2],cy+s[3]); });
+      }
+    }
+  });
   state.matter.forEach(function (m) {
     if (!m.history.length || (m.consumed && state.step - m.consumedAt > p.traces)) return;
     var ink = m.ink, h = m.history, stride = 3;
@@ -82,7 +114,7 @@ export function draw(pen, p, chance, page) {
       var segments = outside(a[0], a[1], b[2], b[3], radius);
       var age = 1 - (state.step - b[4]) / (p.traces + 1);
       var distance = Math.sqrt(b[2]*b[2] + b[3]*b[3]);
-      var weight = m.thick * Math.max(0.2, age) * (1 + 0.6 * Math.max(0, 1 - distance / 200));
+      var weight = m.thick * 0.35 * Math.max(0.2, age) * (1 + 0.6 * Math.max(0, 1 - distance / 200));
       pen.layer('spectrum-' + ink).stroke(SPECTRUM[ink]).weight(weight);
       segments.forEach(function (s) { pen.line(cx+s[0],cy+s[1],cx+s[2],cy+s[3]); });
     }
