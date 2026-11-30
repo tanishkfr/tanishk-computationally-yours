@@ -36,6 +36,21 @@ test('fragmentation splits existing mass instead of adding mass', () => {
   assert.ok(Math.abs(split.total - split.pending - split.active - split.consumed) < 1e-8);
 });
 
+test('rendered matter segments stay outside the horizon', () => {
+  const seed = 1, time = .48;
+  const state = simulate({ ...params, time }, rng(seed));
+  const svg = render(config, { ...params, time }, seed).plotSVG;
+  const lines = [...svg.matchAll(/<line x1="([^"]+)" y1="([^"]+)" x2="([^"]+)" y2="([^"]+)"/g)];
+  assert.ok(lines.length > 100);
+  for (const line of lines) {
+    const [x1, y1, x2, y2] = line.slice(1).map(Number);
+    const ax = x1 - 210, ay = y1 - 297, dx = x2 - x1, dy = y2 - y1;
+    const fraction = Math.max(0, Math.min(1, -(ax * dx + ay * dy) / (dx * dx + dy * dy || 1)));
+    const closest = Math.hypot(ax + fraction * dx, ay + fraction * dy);
+    assert.ok(closest >= state.radius + .995);
+  }
+});
+
 test('seeking another time does not change a seeded render', () => {
   const first = render(config, { ...params, time: .6 }, 42).svg;
   render(config, { ...params, time: .2 }, 42);

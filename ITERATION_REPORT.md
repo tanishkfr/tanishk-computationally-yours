@@ -46,3 +46,49 @@ Develop 003's interference as one possible ingredient, not the whole visual iden
 Branch: [`o/visual-development`](https://github.com/tanishkfr/tanishk-computationally-yours/tree/o/visual-development). The last experiment checkpoint before this report is `1a1bb8d`; the branch history contains the report commit and its full SHA. The existing Pages site is associated with the main branch, so no branch preview URL is assumed and no deployment settings were changed.
 
 For a local preview, run a static web server from the repository root, for example `py -m http.server 8000`, and open `http://localhost:8000/`. The press needs HTTP rather than opening `index.html` as a file. To reproduce an earlier study, use its saved `system.js` and `params.json` with the unchanged press in a separate copy of the repository.
+
+---
+
+# Round 2 — restore the presence of the void
+
+## Aim and outcome
+
+Make O unmistakable before adding material complexity, then replace scheduled disappearance with finite matter that actually reaches a growing boundary. Three new studies were made and visually inspected at thumbnail, page and detail scales. **007 is the strongest of this round for its combination of a visible void, movement and material variety, but it is not a finished or visually exceptional result.** It still resembles a radial starburst and falls short of the brief's continuous folding fabric, intricate surfaces and overwhelming richness.
+
+| Study | Direction and refinement | Evidence |
+| --- | --- | --- |
+| 005 | Seeded clusters of simulated trajectories; a second pass strengthened strokes near O. | [First pass](experiments/005/pass1.png) · [six seeds](experiments/005/contact.png) · [sequence](experiments/005/sequence.png) · [critique and source](experiments/005/) |
+| 006 | Joined neighbouring particles into a web, then interpolated strands between their recent paths. | [First pass](experiments/006/pass1.png) · [second pass](experiments/006/pass2.png) · [six seeds](experiments/006/contact.png) · [sequence](experiments/006/sequence.png) · [critique and source](experiments/006/) |
+| 007 | Combined streams and a smaller connected field; split some matter into two equal-mass fragments. A second pass increased field presence and added white highlights near O. | [20 seeds](experiments/007/contact-20.png) · [12 moments](experiments/007/sequence-12.png) · [detail](experiments/007/detail.png) · [critique and source](experiments/007/) |
+
+![Twenty seeds, experiment 007](experiments/007/contact-20.png)
+
+![Twelve moments, seed 1](experiments/007/sequence-12.png)
+
+Full compositions at 1400 × 1980 pixels: [seed 1](experiments/007/art-seed-1.png), [seed 4](experiments/007/art-seed-4.png), [seed 9](experiments/007/art-seed-9.png). [Monochrome comparison](experiments/007/monochrome.png). [Short animated sequence](experiments/007/progression.gif). These are review captures, not archival 300 PPI output. Exact defaults and time values are in [007's notes](experiments/007/README.md) and its saved parameter file.
+
+## What changed
+
+The seed creates a finite inventory with initial mass, position, speed, angular bias, material class, arrival step and fragmentation threshold. From the beginning, a fixed-step simulation is replayed up to the requested time. Each active piece accelerates inward with a tangential and oscillating component. This is an artistic force, not an astrophysical calculation. A segment/circle intersection detects a horizon crossing, including a segment that passes all the way through in one step. A growing horizon can also engulf a piece already inside it.
+
+When a piece reaches the horizon, its mass moves from active to consumed. A chosen piece may split into two children of half its mass; neither the split nor the interpolated drawing strands adds inventory. Pending + active + consumed equals initial mass. The radius is `17 + 52 × sqrt(consumed / initial)` mm, so it grows monotonically from 17 to 69 mm. The marks depicting recent paths are **traces**, not active matter, and can remain briefly after absorption. Their line segments and the field links are clipped with an additional 1 mm clearance to keep rounded stroke ends outside the horizon. O's visible boundary is an outline; the dark interior is the press background, not a filled plotter shape.
+
+The field is a visual interpolation between nearby simulated paths. It does not yet model a continuous material with its own conserved mass, and neighbourhoods can change abruptly. The 007 material selector changes the emphasis of these visual connections; it is not a complete physical material system. The colour option compares prismatic and monochrome ink; some fast paths close to O turn white. No Canvas or WebGL renderer was added: the existing stroke-only SVG engine was sufficient for these preliminary studies, although a richer renderer remains worth exploring separately.
+
+## Visual judgement
+
+The void now reads at thumbnail scale and the first and final frames echo one another with a much larger final circle. The 20-seed sheet shows meaningful changes in the direction of the main incoming clusters, but all seeds remain fundamentally centre-and-rays compositions. At full scale 007 has clearer hierarchy than round one, yet the consumption is not as spectacular as requested. The close-up exposes many straight, hair-like strokes and simple polygonal links, not the wished-for liquid or crystalline detail. The final emptiness follows actual exhaustion in the tested examples, but its faint outline can disappear on a dark screen. The sparse beginning and end make the arc legible; the transition still feels abrupt.
+
+## Verification and limits
+
+- `node tests/simulation.test.mjs`: **5 passed, 0 failed**. The checks cover conservation and monotonic growth over six times for four seeds, split mass, a high-speed crossing, clipping of the rendered line centres with clearance, and seeking reproducibility. The standard `node --test` launcher encountered a sandbox `spawn EPERM`; running the same test file directly succeeded.
+- An additional 40 runs used seeds 1–20, attraction 0.5 and 2, maximum angular momentum and turbulence, and full fragmentation. At time 1 the maximum remaining mass and maximum measured ledger error were both zero. This is sampling, not proof for all possible seeds and parameters.
+- The browser contact sheet displayed 20 seeds and selected seed 2. With the final version, SVG and 300 PPI PNG downloads completed; the PNG was 4961 × 7016 pixels and the background-free SVG retained 420 × 594 mm dimensions. The SVG uses light strokes with no background for plotting; it may be hard to see on white paper and needs a real pen/paper test.
+- One default browser render showed 7,666 marks and about 155 ms; timing varies. Before the final small clipping adjustment, a Node run rendered 20 default seeds in about 1.1 seconds and produced about 17.6 million SVG characters. A 20-up DOM can be costly on slower devices; no broad device benchmark was performed.
+- The GIF is a 30-frame, 420 × 594, 6 fps, five-second, silent sequence of real simulation renders. FFprobe verified its dimensions and duration; individual stills were inspected, but continuous playback was not reviewed. No physical fabrication or 3D artefact was tested.
+
+## Next questions
+
+Experiment with a genuinely continuous surface whose points share an explicit material topology and tear under measurable strain, rather than reconnecting nearest neighbours each frame. Investigate stronger angular curvature and more spatially varied depth while preserving the readable centre. Compare the same mass-conserving simulation with a separate higher-fidelity screen renderer and a deliberately designed vector interpretation if screen richness cannot be expressed by the pen. Test the horizon outline and selected inks on actual paper before claiming plotter suitability.
+
+The working preview remains on [`o/visual-development`](https://github.com/tanishkfr/tanishk-computationally-yours/tree/o/visual-development); the branch history contains each checkpoint and the current report commit. No branch preview URL or GitHub Pages change is assumed. Run a static server from the repository root to preview locally, as described in the round-one section above.

@@ -85,7 +85,7 @@ export function simulate(p, chance) {
 
 export function draw(pen, p, chance, page) {
   var state = simulate(p, chance), cx = page.width/2, cy = page.height/2;
-  var radius = state.radius;
+  var radius = state.radius, clipRadius = radius + 1;
   var colours = p.spectrum === 'Monochrome' ? ['#8190a6','#9caabb','#b8c3d1','#d1d9e1','#a0adbd','#c4cedb','#dce3eb','#ffffff'] : SPECTRUM;
   var visibleMatter = state.matter.filter(function (m) {
     return !m.consumed && m.history.length && (p.composition === 'Fabric' || (p.composition === 'Mixed' && m.material !== 2));
@@ -100,7 +100,7 @@ export function draw(pen, p, chance, page) {
     }
     neighbours.sort(function (a, b) { return a.d - b.d; });
     neighbours.slice(0, 2).forEach(function (n) {
-      var other = n.item, segments = outside(m.x,m.y,other.x,other.y,radius);
+      var other = n.item, segments = outside(m.x,m.y,other.x,other.y,clipRadius);
       var colour = (m.ink + other.ink) % colours.length;
       pen.layer('spectrum-' + colour).stroke(colours[colour]).weight(0.18);
       segments.forEach(function (s) { pen.line(cx+s[0],cy+s[1],cx+s[2],cy+s[3]); });
@@ -116,7 +116,7 @@ export function draw(pen, p, chance, page) {
       for (var t = 0; t + 3 < length; t += 3) {
         var a = m.history[m.history.length-length+t], b = partner.history[partner.history.length-length+t];
         var c = m.history[m.history.length-length+t+3], d = partner.history[partner.history.length-length+t+3];
-        var lines = outside(a[0]*(1-f)+b[0]*f,a[1]*(1-f)+b[1]*f,c[0]*(1-f)+d[0]*f,c[1]*(1-f)+d[1]*f,radius);
+        var lines = outside(a[0]*(1-f)+b[0]*f,a[1]*(1-f)+b[1]*f,c[0]*(1-f)+d[0]*f,c[1]*(1-f)+d[1]*f,clipRadius);
         lines.forEach(function (s) { pen.line(cx+s[0],cy+s[1],cx+s[2],cy+s[3]); });
       }
     }
@@ -127,7 +127,7 @@ export function draw(pen, p, chance, page) {
     // Short disconnected segments reveal acceleration while retaining vector strokes.
     for (var j = 0; j < h.length; j += stride) {
       var a = h[j], b = h[Math.min(j + stride - 1, h.length - 1)];
-      var segments = outside(a[0], a[1], b[2], b[3], radius);
+      var segments = outside(a[0], a[1], b[2], b[3], clipRadius);
       var age = 1 - (state.step - b[4]) / (p.traces + 1);
       var distance = Math.sqrt(b[2]*b[2] + b[3]*b[3]);
       var weight = m.thick * (m.material === 2 ? 0.42 : 0.85) * Math.max(0.2, age) * (1 + 0.6 * Math.max(0, 1 - distance / 200));
