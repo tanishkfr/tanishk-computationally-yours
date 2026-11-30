@@ -26,7 +26,8 @@ function setup(seed){const rnd=random(seed),sink=[W*(.37+rnd()*.26),H*(.39+rnd()
   const inventory=[];
   for(let y=-320;y<H+320;y+=5)for(let x=-320;x<W+320;x+=5){const m=source(x,y,{sink,colonies},seed);if(m)inventory.push({x,y,r:Math.hypot(x-sink[0],y-sink[1]),birth:m.birth});}
   const radii=inventory.map(m=>m.r).sort((a,b)=>a-b);
-  return{sink,colonies,inventory,radii};
+  const outerRadius=Math.max(...[-320,W+320].flatMap(x=>[-320,H+320].map(y=>Math.hypot(x-sink[0],y-sink[1]))))+1;
+  return{sink,colonies,inventory,radii,outerRadius};
 }
 function source(x,y,world,seed){
   if(x < -320 || x > W+320 || y < -320 || y > H+320)return null;
@@ -44,7 +45,7 @@ function stateAt(time){
   // Sorted source radii give an exact sampled consumed fraction. No point respawns.
   const fraction=time===1?1:Math.pow(time,2.25);
   const consumed=Math.floor(fraction*world.inventory.length);
-  const cutoff=consumed?world.radii[consumed-1]+.00001:0;
+  const cutoff=time===1?world.outerRadius:consumed?world.radii[consumed-1]+.00001:0;
   const horizon=13+97*Math.sqrt(consumed/world.inventory.length);
   let waiting=0;for(const m of world.inventory)if(m.r>=cutoff&&time<m.birth)waiting++;
   return{cutoff,horizon,consumed,waiting,active:world.inventory.length-consumed-waiting,total:world.inventory.length};
@@ -63,6 +64,7 @@ function forward(x,y,state,time,seed){
   return[world.sink[0]+rr*Math.cos(aa),world.sink[1]+rr*Math.sin(aa)];
 }
 function inverse(x,y,state,time,seed){
+  if(state.cutoff>=world.outerRadius)return null;
   const dx=x-world.sink[0],dy=y-world.sink[1],rr=Math.hypot(dx,dy);
   if(rr<=state.horizon)return null;
   const viewA=Math.atan2(dy,dx);
@@ -101,12 +103,12 @@ function render(){
     const index=(py*width+px)*4,x=(px+.5)/S,y=(py+.5)/S;
     const radius=Math.hypot(x-world.sink[0],y-world.sink[1]);
     let rgb=radius<=state.horizon?[4,4,8]:[12,11,16];
-    const original=time===1?null:inverse(x,y,state,time,seed);
+    const original=inverse(x,y,state,time,seed);
     if(original){const [sx,sy,d,a,r]=original,m=source(sx,sy,world,seed);
       if(m&&time>=m.birth){
         const strain=time*(.32+Math.abs(1-scale(a,r,time,seed)))*Math.exp(-d/225);
         let present=true;
-        if(mode>=17&&strain>.17){
+        if((mode===17||mode===19)&&strain>.17){
           // Both fissures and isolated flecks are cut from source-space pigment.
           const fracture=Math.abs(field(sx*2.2+70,sy*2.2-15,seed+341));
           const grit=hash(Math.floor(sx/2.4),Math.floor(sy/2.4),seed+487);
@@ -122,7 +124,7 @@ function render(){
   // Etched strokes are seeded in the pigment, then moved by the identical map.
   ctx.lineCap='round';ctx.lineWidth=.19*S;
   for(let sy=-50;sy<H+50;sy+=3)for(let sx=-50;sx<W+50;sx+=3){
-    if(time===1||hash(sx,sy,seed+312)<.64)continue;
+    if(hash(sx,sy,seed+312)<.64)continue;
     const m=source(sx,sy,world,seed);if(!m||time<m.birth)continue;
     const point=forward(sx,sy,state,time,seed);if(!point)continue;
     const gx=field((sx+1.5)*1.25,sy*1.25,seed+51)-field((sx-1.5)*1.25,sy*1.25,seed+51);
@@ -132,6 +134,31 @@ function render(){
     if(!p0||!p1)continue;
     ctx.strokeStyle=hash(sx,sy,seed+713)>.72?'rgba(255,241,212,.28)':'rgba(8,9,16,.34)';
     ctx.beginPath();ctx.moveTo(p0[0]*S,p0[1]*S);ctx.lineTo(p1[0]*S,p1[1]*S);ctx.stroke();
+  }
+  if(mode>=18&&time>.2&&time<1){
+    ctx.lineWidth=.24*S;
+    for(let sy=-50;sy<H+50;sy+=8)for(let sx=-50;sx<W+50;sx+=8){
+      if(hash(sx,sy,seed+871)<.963)continue;
+      const dx=sx-world.sink[0],dy=sy-world.sink[1],r=Math.hypot(dx,dy),distance=r-state.cutoff;
+      if(distance<6||distance>220)continue;
+      const m=source(sx,sy,world,seed),start=forward(sx,sy,state,time,seed);
+      if(!m||time<m.birth||!start)continue;
+      const gx=field(sx+2,sy,seed+51)-field(sx-2,sy,seed+51);
+      const gy=field(sx,sy+2,seed+51)-field(sx,sy-2,seed+51);
+      const norm=Math.hypot(gx,gy)||1,length=24+hash(sx,sy,seed+872)*45;
+      const strain=time*(.32+Math.abs(1-scale(Math.atan2(dy,dx),r,time,seed)))*Math.exp(-distance/225);
+      const strand=colour(m,sx,sy,strain,seed,palette,time,distance).map(v=>Math.min(255,Math.round(v*1.25)));
+      ctx.strokeStyle=`rgba(${strand[0]},${strand[1]},${strand[2]},.47)`;
+      ctx.beginPath();ctx.moveTo(start[0]*S,start[1]*S);
+      let steps=0;
+      for(let i=1;i<=8;i++){
+        const u=i/8,qx=sx-gy/norm*length*u+dx/r*9*u*u,qy=sy+gx/norm*length*u+dy/r*9*u*u;
+        const next=source(qx,qy,world,seed);if(!next||time<next.birth)break;
+        const point=forward(qx,qy,state,time,seed);if(!point)break;
+        ctx.lineTo(point[0]*S,point[1]*S);steps++;
+      }
+      if(steps>=3)ctx.stroke();
+    }
   }
   document.querySelector('#timeValue').textContent=time.toFixed(2);
   document.querySelector('#ledger').textContent=`Material samples: ${state.active.toLocaleString()} remaining · ${state.consumed.toLocaleString()} consumed · ${state.waiting.toLocaleString()} waiting`;

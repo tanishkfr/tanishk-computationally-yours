@@ -11,11 +11,21 @@ async function set(id,value){await page.locator(id).evaluate((input,v)=>{input.v
 async function save(name){const url=await page.evaluate(()=>document.querySelector('#art').toDataURL());await writeFile(`experiments/019/${name}`,Buffer.from(url.slice(url.indexOf(',')+1),'base64'));}
 async function digest(){const url=await page.evaluate(()=>document.querySelector('#art').toDataURL());return createHash('sha256').update(url).digest('hex');}
 
+if(process.argv.includes('--end-only')){
+  await open('019');await set('#time',1);
+  const ending=await page.evaluate(()=>({state:window.studyState,outerRadius:window.studyMath.world.outerRadius}));
+  if(ending.state.active||ending.state.waiting||ending.state.consumed!==ending.state.total||ending.state.cutoff<ending.outerRadius)throw Error('The ending did not consume the bounded source');
+  await save('time-1.png');console.log('Bounded source exhausted at ending:',ending);await browser.close();process.exit(0);
+}
+
 await open('015');await set('#time',.68);await save('baseline-015.png');
+const stageDigests=[];
 for(const mode of ['016','017','018','019']){
   await open(mode);await set('#time',.68);await save(`stage-${mode}.png`);
+  stageDigests.push(await digest());
   console.log('stage',mode,await page.evaluate(()=>window.studyState));
 }
+if(new Set(stageDigests).size!==4)throw Error('Two study stages produced the same image');
 await open('019');
 const moments=[0,.08,.16,.25,.34,.43,.52,.61,.68,.75,.82,.88,.93,.97,1],states=[];
 for(const time of moments){await set('#time',time);await save(`time-${time}.png`);const state=await page.evaluate(()=>window.studyState);states.push(state);console.log('time',time,state.active,state.consumed,state.waiting,state.horizon.toFixed(1));}
@@ -37,5 +47,6 @@ await set('#seed',1);
 for(const palette of ['ember','solar','bio','ultraviolet','fossil','chromatic']){await set('#palette',palette);await save(`palette-${palette}.png`);}
 await set('#palette','ember');
 for(const seed of [1,3]){await set('#seed',seed);await set('#resolution',3);await save(`native-seed-${seed}.png`);await set('#resolution',1.5);}
+await set('#seed',1);await set('#time',.52);await set('#resolution',3);await save('native-feast-seed-1.png');
 console.log('Checks passed: fixed inventory, monotonic growth, empty ending, repeatable seeking, distinct seeds, map agreement');
 await browser.close();

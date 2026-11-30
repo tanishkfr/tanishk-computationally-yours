@@ -34,6 +34,9 @@ for seed, box in ((1, (350, 370, 1050, 1070)), (3, (350, 370, 1050, 1070))):
     with Image.open(root / f"native-seed-{seed}.png") as image:
         review(ImageOps.fit(image.crop(box), (700, 700)), f"detail-{seed}.jpg")
 
+with Image.open(root / "native-feast-seed-1.png") as image:
+    review(ImageOps.fit(image.crop((220, 300, 1020, 1100)), (700, 700)), "detail-feast.jpg")
+
 frames = [Image.open(root / f"time-{time}.png").convert("RGB").resize((315, 446)) for time in moments]
 frames[0].save(root / "sampled-motion.gif", save_all=True, append_images=frames[1:], duration=180, loop=0, optimize=True)
 

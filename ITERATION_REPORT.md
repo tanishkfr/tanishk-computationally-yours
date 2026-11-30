@@ -158,3 +158,39 @@ For seed 1 the sampled count was 10,733 at every checked time. At time 0 all wer
 The 015 browser capture checked pixel-identical seeking back to seed 1 at time 0.76, a different pixel result for seed 2, constant sampled inventory, monotonic consumption across eight times, and zero waiting or visible matter at time 1. The old Press simulation test file still passed 5/5. Browser screenshots, full compositions, crops and sheets were opened and inspected. No continuous playback or physical print was tested. The fine grain still shows a digital raster character at full resolution, and some etching disappears at page scale. The inverse deformation is approximate and does not simulate fluid mechanics. These are review PNGs, not 300 PPI archival prints or stroke-only plotter SVGs. The Press, `src/system.js`, parameters, and earlier experiments were left intact.
 
 **Implementation checkpoint:** `6ec3ecc2a0099d8a74489a6b5298a2a411b7552e` on `o/visual-development`. The subsequent report commit records this critique. The branch is ahead locally; the GitHub evidence links await push authorization. No merge or Pages change was made.
+
+---
+
+# Round 5 — beautiful destruction, experiments 016–019
+
+## Visual comparison
+
+The [same-seed comparison](experiments/019/comparison-015-019.jpg) holds seed 1, time 0.68 and ember/verdigris constant. 015 has the stronger broad expanse of pigment, but its void remains small and its forms show less directional force. 019 makes O unmistakable: the horizon grows, adjoining colour pulls into narrow arms, and the broad lower field holds its marbled character. The new composition gives up some of 015's abundance by time 0.68. Its strongest full frame is earlier, around 0.52–0.61. This is a trade-off for the student's artistic judgement, not a final selection.
+
+The [four-stage comparison](experiments/019/stages.jpg) uses seed 1, time 0.68, ember/verdigris and 630 × 891 pixels throughout. 016 changes the movement from one squeeze to angularly varied contraction and shear. 017 cuts small source-bound fissures and granular gaps where the material is strained. 018 adds light in strained pigment near the intake boundary and longer veins traced through surviving source material. 019 combines these effects. The source field, marks and seeded composition come from 015, which remains unchanged. The experiments share [one readable renderer](experiments/019/study.js), with a mode for each stage.
+
+![Four stages of the same pigment source](experiments/019/stages.jpg)
+
+## Sequence, compositions and palettes
+
+The [15-frame narrative](experiments/019/sequence-15.jpg) follows seed 1 at times 0, 0.08, 0.16, 0.25, 0.34, 0.43, 0.52, 0.61, 0.68, 0.75, 0.82, 0.88, 0.93, 0.97 and 1, all in ember/verdigris at 630 × 891. Pigment emerges from source cores; the void grows as matter is consumed; the last frame has no surviving source samples. The darker void remains visible against the dark ground after the last pigment disappears. [Continuous motion](experiments/019/continuous-motion.gif) samples 31 evenly spaced times at 10 fps. It supports a motion review but is a short GIF, not a physical exhibition test.
+
+![Fifteen moments of consumption](experiments/019/sequence-15.jpg)
+
+[Seeds 1–4](experiments/019/seeds.jpg) use time 0.68 and ember/verdigris. Their silhouettes and directions differ; each retains the same basic near-horizon fan plus broader outer mass. [Six palettes](experiments/019/palettes.jpg) hold seed 1 and time 0.68: ember/verdigris, solar, bioluminescence, ultraviolet, fossil and chromatic overload. Solar makes the compression feel hot, bioluminescence is more aquatic, ultraviolet separates the negative space clearly, fossil is restrained, and chromatic overload is the most graphic. The ember baseline still offers the strongest balance of warm and cool matter in this small comparison. Palette preference remains the student's decision.
+
+Native procedural renders at 1260 × 1782 pixels: [seed 1](experiments/019/native-seed-1.png) and [seed 3](experiments/019/native-seed-3.png) at time 0.68, and the fuller [seed 1 feast moment](experiments/019/native-feast-seed-1.png) at time 0.52, all in ember/verdigris. [Detail crop 1](experiments/019/detail-1.jpg), [detail crop 3](experiments/019/detail-3.jpg) and [feast detail](experiments/019/detail-feast.jpg) show fissures, grains and the drawn etching without upscaling the review image. Every JPEG sheet and crop is under 700 KB. These images have no physical size or 300 PPI print certification.
+
+## Material rule and verification
+
+015's eight seeded colonies and source-space pigment texture remain the material. The source is sampled on a fixed 5-unit grid over the bounded field. Sorting these samples by distance from O gives an intake radius for each time; a sample enters the consumed count once the radius reaches it. The consumed fraction is `time^2.25` until complete exhaustion at time 1, when the intake passes every corner of the bounded source field. O's displayed radius is `13 + 97 × sqrt(consumed / total)` drawing units. The forward deformation maps surviving source coordinates to the screen; the inverse pixel lookup solves that same map. Source coordinates set colour, grit, fissures and etching. The background void uses the same growing radius.
+
+For seed 1 there were 10,733 samples at every checked moment. At time 0 all were waiting and the horizon radius was 13. At time 0.52, 2,464 were consumed, 6,970 remained active, 1,299 were waiting and the radius was 59.5. At time 0.68, 4,506 were consumed, 6,227 remained and the radius was 75.9. At time 1, all 10,733 were consumed and the radius was 110. The counter says **remaining** because a source sample can be outside the screen; it is not a pixel or fluid-mass count.
+
+`node experiments/019/capture.mjs` passed fixed inventory, monotonic consumption and radius, empty ending, byte-identical seeking back to seed 1/time 0.68, different output for seed 2, and a 500-point forward/inverse check. The latter's worst source-coordinate mismatch was 2.11 drawing units at seed 1/time 0.68. `node tests/simulation.test.mjs` still passed all five Press simulation tests. This does not prove exact inversion for all pixels, seeds and times.
+
+## Limits and next choice
+
+019 conveys a stronger force than 015, but some stretched areas still read as a radial fan. Erosion opens gaps in the original material; detached pieces do not yet have independent acceleration or a visible transition into fine filaments. The brighter passages remain subdued beside the requested overwhelming climax. Late frames can feel sparse before the final circle. The native detail has crisp raster grain that needs a real print test. A 1260 × 1782 pixel screen image is far below a 300 PPI A2 print, and no plotter geometry has been created or tested. The existing Press, its parameters, `src/system.js`, and experiments 001–015 were not changed.
+
+The clearest next decision is whether to keep 019's enlarged, readable O while bringing back more of 015's broad pigment at the feast stage, or to accept the current spare composition as the destructive direction. This remains a proposal for the student to choose.
