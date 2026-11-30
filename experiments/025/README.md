@@ -24,7 +24,9 @@ The selected primary sequence uses seed 1 and times **0, 0.12, 0.27, 0.60, 0.92,
 
 Screen appearance is not a print proof. Paper, ink, printer gamut, black density, and the browser colour pipeline may change the result. Soft-proof with the chosen printer profile and make a physical test before exhibition. Fine fissures and grain need inspection at print size; they must not be judged only from the small JPEG reviews.
 
-`node experiments/025/capture-motion.mjs` renders 720 original procedural frames into a 24-second, 30 fps, 420 × 594 MP4 using a pipe to FFmpeg; it saves no intermediate frames. The repository ignores MP4 files, so this preview is local. Interactive rendering is currently much slower than real-time motion on this machine; offline frame rate does not imply smooth live playback.
+`node experiments/025/capture-motion.mjs` renders 720 original procedural frames into a 24-second, 30 fps, 420 × 594 MP4 using a pipe to FFmpeg; it saves no intermediate frames. The 40 MB original encode stays local. A [23 MB review MP4](primary-motion-review.mp4) was encoded at CRF 23 from that file and is the only video included in the repository; a [12-frame contact](motion-contact.jpg) shows the overall arc. Both MP4s were checked for 720 frames, 30/1 fps and 24 seconds. Interactive rendering is currently much slower than real-time motion on this machine; offline frame rate does not imply smooth live playback.
+
+The review encode command is `ffmpeg -i experiments/025/primary-motion-30fps.mp4 -c:v libx264 -preset slow -crf 23 -pix_fmt yuv420p -movflags +faststart experiments/025/primary-motion-review.mp4`.
 
 ## Verification and unresolved art direction
 

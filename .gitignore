@@ -20,3 +20,6 @@ raw/
 # local full-resolution PNG and intermediate raster passes for experiment 025
 experiments/025/a2-seed-*.png
 experiments/025/pass*.png
+
+# compact, curated motion preview; the 40 MB original encode stays local
+!experiments/025/primary-motion-review.mp4
