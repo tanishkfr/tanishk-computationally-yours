@@ -8,3 +8,4 @@ Crossing waves create richer luminous patches and a stronger contrast between ab
 
 ![Seed variations](contact.png)
 ![One universe through time](sequence.png)
+![Detail, seed 1 at time 0.58](detail.png)
