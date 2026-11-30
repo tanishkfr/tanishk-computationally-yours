@@ -10,6 +10,9 @@
     { "key": "attraction", "label": "Attraction", "type": "range", "min": 0.5, "max": 2, "step": 0.1, "value": 1, "reason": "How quickly matter accelerates inward." },
     { "key": "angular", "label": "Angular momentum", "type": "range", "min": 0, "max": 2, "step": 0.1, "value": 1, "reason": "How strongly matter bends around O." },
     { "key": "turbulence", "label": "Turbulence", "type": "range", "min": 0, "max": 2, "step": 0.1, "value": 1, "reason": "How unevenly the paths bend." },
-    { "key": "traces", "label": "Trace persistence", "type": "range", "min": 5, "max": 30, "step": 1, "value": 20, "reason": "How long the paths of matter remain visible." }
+    { "key": "traces", "label": "Trace persistence", "type": "range", "min": 5, "max": 30, "step": 1, "value": 20, "reason": "How long the paths of matter remain visible." },
+    { "key": "fragmentation", "label": "Fragmentation", "type": "range", "min": 0, "max": 1, "step": 0.05, "value": 0.6, "reason": "How much matter can break apart under O's pull." },
+    { "key": "composition", "label": "Material emphasis", "type": "select", "options": ["Mixed", "Streams", "Fabric"], "value": "Mixed", "reason": "How the same falling matter is interpreted as streams and fabric." },
+    { "key": "spectrum", "label": "Spectrum", "type": "select", "options": ["Prismatic", "Monochrome"], "value": "Prismatic", "reason": "How O's moving matter is seen." }
   ]
 }

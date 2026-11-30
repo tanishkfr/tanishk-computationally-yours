@@ -28,6 +28,14 @@ test('line crossing the entire horizon is split at its boundary', () => {
   assert.deepEqual(outside(-5, 0, 5, 0, 10), []);
 });
 
+test('fragmentation splits existing mass instead of adding mass', () => {
+  const whole = simulate({ ...params, time: .6, fragmentation: 0 }, rng(1));
+  const split = simulate({ ...params, time: .6, fragmentation: 1 }, rng(1));
+  assert.ok(split.matter.length > whole.matter.length);
+  assert.ok(Math.abs(split.total - whole.total) < 1e-8);
+  assert.ok(Math.abs(split.total - split.pending - split.active - split.consumed) < 1e-8);
+});
+
 test('seeking another time does not change a seeded render', () => {
   const first = render(config, { ...params, time: .6 }, 42).svg;
   render(config, { ...params, time: .2 }, 42);

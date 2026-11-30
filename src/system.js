@@ -39,6 +39,7 @@ export function simulate(p, chance) {
       wave: chance.range(0, Math.PI * 2), mass: mass,
       arrival: chance.int(5, 76), ink: chance.int(0, 7),
       thick: chance.range(0.15, 0.95), material: chance.int(0, 2),
+      fracture: chance.range(0, 1), broken: false,
       history: [], consumed: false, consumedAt: -1
     };
     total += mass; matter.push(item);
@@ -46,6 +47,7 @@ export function simulate(p, chance) {
   var consumed = 0, radius = 17, current = Math.round(Math.max(0, Math.min(1, p.time)) * STEPS);
   var traceSteps = Math.round(p.traces);
   for (var step = 0; step < current; step++) {
+    var fragments = [];
     for (var j = 0; j < matter.length; j++) {
       var m = matter[j];
       if (m.consumed || step < m.arrival) continue;
@@ -59,9 +61,20 @@ export function simulate(p, chance) {
       if (m.x*m.x + m.y*m.y <= radius*radius || visible.length === 0 || visible.length > 1 || nx*nx + ny*ny <= radius*radius) {
         m.consumed = true; m.consumedAt = step; consumed += m.mass;
         radius = 17 + 52 * Math.sqrt(consumed / total);
-      } else { m.x = nx; m.y = ny; }
+      } else {
+        m.x = nx; m.y = ny;
+        // A split redistributes the parent's mass; neither child creates matter.
+        if (!m.broken && m.fracture < p.fragmentation && d < radius + 105 && d > radius + 8) {
+          m.mass *= 0.5; m.broken = true; m.material = 2;
+          fragments.push(Object.assign({}, m, {
+            x: nx - uy * 2, y: ny + ux * 2, spin: -m.spin,
+            wave: m.wave + 1, history: m.history.slice(), mass: m.mass
+          }));
+        }
+      }
       while (m.history.length && m.history[0][4] < current - traceSteps) m.history.shift();
     }
+    matter.push.apply(matter, fragments);
   }
   var active = 0, pending = 0;
   matter.forEach(function (m) {
@@ -73,7 +86,10 @@ export function simulate(p, chance) {
 export function draw(pen, p, chance, page) {
   var state = simulate(p, chance), cx = page.width/2, cy = page.height/2;
   var radius = state.radius;
-  var visibleMatter = state.matter.filter(function (m) { return !m.consumed && m.history.length; });
+  var colours = p.spectrum === 'Monochrome' ? ['#8190a6','#9caabb','#b8c3d1','#d1d9e1','#a0adbd','#c4cedb','#dce3eb','#ffffff'] : SPECTRUM;
+  var visibleMatter = state.matter.filter(function (m) {
+    return !m.consumed && m.history.length && (p.composition === 'Fabric' || (p.composition === 'Mixed' && m.material !== 2));
+  });
   // Join neighbouring pieces into one fabric; the knots are the actual moving matter.
   visibleMatter.forEach(function (m, index) {
     var neighbours = [];
@@ -85,8 +101,8 @@ export function draw(pen, p, chance, page) {
     neighbours.sort(function (a, b) { return a.d - b.d; });
     neighbours.slice(0, 2).forEach(function (n) {
       var other = n.item, segments = outside(m.x,m.y,other.x,other.y,radius);
-      var colour = (m.ink + other.ink) % SPECTRUM.length;
-      pen.layer('spectrum-' + colour).stroke(SPECTRUM[colour]).weight(0.18);
+      var colour = (m.ink + other.ink) % colours.length;
+      pen.layer('spectrum-' + colour).stroke(colours[colour]).weight(0.18);
       segments.forEach(function (s) { pen.line(cx+s[0],cy+s[1],cx+s[2],cy+s[3]); });
     });
     // Interpolate between the recent paths of two neighbouring knots.
@@ -94,7 +110,7 @@ export function draw(pen, p, chance, page) {
     if (index % 2 || !neighbours.length) return;
     var partner = neighbours[0].item, length = Math.min(m.history.length, partner.history.length);
     var colour = m.ink;
-    pen.layer('spectrum-' + colour).stroke(SPECTRUM[colour]).weight(0.18);
+    pen.layer('spectrum-' + colour).stroke(colours[colour]).weight(0.18);
     for (var row = 1; row < 9; row++) {
       var f = row / 9;
       for (var t = 0; t + 3 < length; t += 3) {
@@ -107,15 +123,16 @@ export function draw(pen, p, chance, page) {
   });
   state.matter.forEach(function (m) {
     if (!m.history.length || (m.consumed && state.step - m.consumedAt > p.traces)) return;
-    var ink = m.ink, h = m.history, stride = 3;
+    var h = m.history, stride = m.material === 2 ? 4 : 3;
     // Short disconnected segments reveal acceleration while retaining vector strokes.
     for (var j = 0; j < h.length; j += stride) {
       var a = h[j], b = h[Math.min(j + stride - 1, h.length - 1)];
       var segments = outside(a[0], a[1], b[2], b[3], radius);
       var age = 1 - (state.step - b[4]) / (p.traces + 1);
       var distance = Math.sqrt(b[2]*b[2] + b[3]*b[3]);
-      var weight = m.thick * 0.35 * Math.max(0.2, age) * (1 + 0.6 * Math.max(0, 1 - distance / 200));
-      pen.layer('spectrum-' + ink).stroke(SPECTRUM[ink]).weight(weight);
+      var weight = m.thick * (m.material === 2 ? 0.42 : 0.85) * Math.max(0.2, age) * (1 + 0.6 * Math.max(0, 1 - distance / 200));
+      var ink = distance < radius + 70 && m.speed > 6 && m.ink % 3 === 0 ? 7 : m.ink;
+      pen.layer('spectrum-' + ink).stroke(colours[ink]).weight(weight);
       segments.forEach(function (s) { pen.line(cx+s[0],cy+s[1],cx+s[2],cy+s[3]); });
     }
   });
