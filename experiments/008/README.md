@@ -1,0 +1,11 @@
+# 008 — Chromatic fluid: first study
+
+This is an unfinished, separate Canvas 2D interpretation of the existing simulation, not a replacement for the Press. Open `experiments/008/` through a local server. The page provides seed, time, simulation controls and a raster PNG download (840 × 1188 pixels). The existing Press remains the separate stroke-only SVG interpretation. The raster is not plotter geometry or a 300 PPI archival export.
+
+The density field is made from smooth footprints around currently active simulated items. A procedural colour field and ripples illuminate those footprints; these are render samples, not added mass. The black horizon masks the field. The simulation, its horizon, and its ledger are unchanged. At time 1, the image empties because the tested seed has exhausted its finite matter, not because of an imposed fade. A small outline makes the opening and ending visible.
+
+The first pass was dim and foggy ([pass 1](pass1.png)). The revision broadens the field and strengthens its coloured folds. [Six seeds](contact.jpg), [six times](sequence.jpg), [full composition](seed-1.png), and [detail](detail.png) are browser captures of the displayed canvas at seed 1, time 0.48, unless labelled otherwise. They are 630 × 891 screen captures, not the raster download's native dimensions. Default controls are in `config/params.json`.
+
+**Critique:** the broad cyan-violet regions are more coherent than 007's coloured wires and the void is clear. However, the repeated fine ripples look decorative and screen-like. The texture is calculated in screen coordinates; it does not move as a persistent material attached to each piece, so it does not yet show credible compression, stretching or a tactile fluid. The field is a softened interpretation of the existing particle positions, not a simulated fluid. The composition still inherits the original clustered particle distribution, and the ending remains subdued. This is a direction to discuss, not a claim that the brief has been solved.
+
+Validation: `node tests/simulation.test.mjs` passed all five existing tests. Browser captures were produced with local Playwright; the ledger for seed 1 reported all 601.03147371253 units consumed at time 1. The six-frame sheet is a limited visual check, not continuous animation verification.

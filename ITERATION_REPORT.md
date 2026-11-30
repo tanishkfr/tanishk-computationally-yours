@@ -92,3 +92,11 @@ The void now reads at thumbnail scale and the first and final frames echo one an
 Experiment with a genuinely continuous surface whose points share an explicit material topology and tear under measurable strain, rather than reconnecting nearest neighbours each frame. Investigate stronger angular curvature and more spatially varied depth while preserving the readable centre. Compare the same mass-conserving simulation with a separate higher-fidelity screen renderer and a deliberately designed vector interpretation if screen richness cannot be expressed by the pen. Test the horizon outline and selected inks on actual paper before claiming plotter suitability.
 
 The working preview remains on [`o/visual-development`](https://github.com/tanishkfr/tanishk-computationally-yours/tree/o/visual-development); the branch history contains each checkpoint and the current report commit. No branch preview URL or GitHub Pages change is assumed. Run a static server from the repository root to preview locally, as described in the round-one section above.
+
+---
+
+# Round 3 — experiment 008 checkpoint
+
+Experiment 008 is a first Canvas 2D study, kept separate from the Press. It turns the existing active particles into a smooth density field with coherent colour and rippled illumination; no new simulated mass is introduced. The original SVG export remains a separate vector interpretation. [Six seeds](experiments/008/contact.jpg), [six narrative moments](experiments/008/sequence.jpg), [composition](experiments/008/seed-1.png), [detail](experiments/008/detail.png), [first pass](experiments/008/pass1.png), and [source and critique](experiments/008/README.md) document the work.
+
+The second pass is brighter and more continuous than the first, and the void remains visible. It still looks too regular and synthetic to convincingly suggest compressed material: the ripples are screen-space decoration rather than persistent matter being deformed by gravity. The study is therefore provisional and is being shown for the student's direction before experiments 009–011. Existing simulation tests passed (5/5); seed 1's ending was checked against the mass ledger. No changes were made to the Press or the simulation.
