@@ -1,0 +1,5 @@
+# 009 — Material under strain
+
+A separate Canvas study, based on the unchanged finite simulation. Each active item carries a polygon with its own local facet pattern; the polygon moves with the item, turns toward O, elongates and narrows near the horizon. Its marks inherit the item's phase, so they travel with it. Broken items receive a fracture mark. This is a visual mapping, not a physically simulated continuous mesh; individual polygons overlap and do not share topology. The masked interior follows the simulation horizon. Additional marks carry no mass.
+
+The [first pass](pass1.png) resembled scattered crystals. In the revision, larger translucent facets overlap to form more substantial fields ([six seeds](contact.jpg), [six moments](sequence.jpg), [full image](seed-1.png), [detail](detail.png)). Still, those surfaces look like repeated tiles, and the strongest lines around O tend back toward a radial burst. The tile deformations are driven by distance, not measured mesh strain. The seed controls and other simulation parameters use the project's defaults. PNG export is 840 × 1188 pixels, not a plotter file; the Press remains unchanged.
