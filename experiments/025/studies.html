@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>025 · Controlled studies</title>
+<style>body{margin:0;padding:30px;background:#eee9e1;color:#15171b;font:14px Arial,sans-serif}h1{font:normal 30px Georgia,serif;margin:0 0 5px}p{margin:0 0 24px;color:#555}main{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}section{border-top:1px solid #aaa;padding-top:7px}h2{font:normal 20px Georgia,serif;margin:0 0 8px}.triplet{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}figure{margin:0}img{display:block;width:100%;aspect-ratio:420/594;object-fit:cover}figcaption{text-align:center;font-size:11px;text-transform:uppercase;letter-spacing:.08em;margin-top:5px}</style>
+</head><body><h1>025 · Controlled material studies</h1><p>Seed 1 · time 0.60 · Full Spectrum · one control changed per row</p><main id="grid"></main>
+<script>
+const grid=document.querySelector('#grid');
+for(const name of ['abundance','diversity','richness','depth','attraction','turbulence']){
+  const section=document.createElement('section'),title=document.createElement('h2'),triplet=document.createElement('div');
+  title.textContent=name[0].toUpperCase()+name.slice(1);triplet.className='triplet';
+  for(const value of ['min','default','max']){const figure=document.createElement('figure'),img=document.createElement('img'),caption=document.createElement('figcaption');img.src=`${name}-${value}.jpg`;caption.textContent=value;figure.append(img,caption);triplet.append(figure);}
+  section.append(title,triplet);grid.append(section);
+}
+</script></body></html>

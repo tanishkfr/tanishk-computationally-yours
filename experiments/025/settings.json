@@ -1,0 +1,201 @@
+{
+  "artwork": "025",
+  "canvasMm": [
+    420,
+    594
+  ],
+  "previewPixels": [
+    420,
+    594
+  ],
+  "palette": "full",
+  "composition": "auto",
+  "controls": {
+    "abundance": 1,
+    "attraction": 1,
+    "distortion": 1,
+    "turbulence": 1,
+    "complexity": 1,
+    "erosion": 1,
+    "diversity": 1,
+    "richness": 1,
+    "depth": 1,
+    "memory": 1
+  },
+  "collections": [
+    {
+      "name": "primary",
+      "seed": 1,
+      "overrides": {},
+      "prints": [
+        {
+          "print": "Existence",
+          "time": 0,
+          "file": "primary-01.jpg",
+          "active": 0,
+          "consumed": 0,
+          "horizonMm": 23
+        },
+        {
+          "print": "Desire",
+          "time": 0.12,
+          "file": "primary-02.jpg",
+          "active": 647,
+          "consumed": 0,
+          "horizonMm": 23
+        },
+        {
+          "print": "Attraction",
+          "time": 0.27,
+          "file": "primary-03.jpg",
+          "active": 5919,
+          "consumed": 33,
+          "horizonMm": 23.01342881063233
+        },
+        {
+          "print": "Everything",
+          "time": 0.6,
+          "file": "primary-04.jpg",
+          "active": 15422,
+          "consumed": 237,
+          "horizonMm": 23.234194902799697
+        },
+        {
+          "print": "Consumption",
+          "time": 0.92,
+          "file": "primary-05.jpg",
+          "active": 7801,
+          "consumed": 7858,
+          "horizonMm": 60.531400646416586
+        },
+        {
+          "print": "Nothing",
+          "time": 1,
+          "file": "primary-06.jpg",
+          "active": 0,
+          "consumed": 15659,
+          "horizonMm": 125
+        }
+      ]
+    },
+    {
+      "name": "alternate-a",
+      "seed": 5,
+      "overrides": {
+        "abundance": 1.1,
+        "richness": 0.9,
+        "depth": 1.2
+      },
+      "prints": [
+        {
+          "print": "Existence",
+          "time": 0,
+          "file": "alternate-a-01.jpg",
+          "active": 0,
+          "consumed": 0,
+          "horizonMm": 23
+        },
+        {
+          "print": "Desire",
+          "time": 0.12,
+          "file": "alternate-a-02.jpg",
+          "active": 1236,
+          "consumed": 0,
+          "horizonMm": 23
+        },
+        {
+          "print": "Attraction",
+          "time": 0.27,
+          "file": "alternate-a-03.jpg",
+          "active": 6960,
+          "consumed": 33,
+          "horizonMm": 23.012268455365632
+        },
+        {
+          "print": "Everything",
+          "time": 0.6,
+          "file": "alternate-a-04.jpg",
+          "active": 16431,
+          "consumed": 235,
+          "horizonMm": 23.21134553381939
+        },
+        {
+          "print": "Consumption",
+          "time": 0.92,
+          "file": "alternate-a-05.jpg",
+          "active": 9513,
+          "consumed": 7153,
+          "horizonMm": 52.919380760217535
+        },
+        {
+          "print": "Nothing",
+          "time": 1,
+          "file": "alternate-a-06.jpg",
+          "active": 0,
+          "consumed": 16666,
+          "horizonMm": 125
+        }
+      ]
+    },
+    {
+      "name": "alternate-b",
+      "seed": 8,
+      "overrides": {
+        "abundance": 0.9,
+        "turbulence": 1.2,
+        "richness": 1.2,
+        "depth": 0.8
+      },
+      "prints": [
+        {
+          "print": "Existence",
+          "time": 0,
+          "file": "alternate-b-01.jpg",
+          "active": 0,
+          "consumed": 0,
+          "horizonMm": 23
+        },
+        {
+          "print": "Desire",
+          "time": 0.12,
+          "file": "alternate-b-02.jpg",
+          "active": 435,
+          "consumed": 5,
+          "horizonMm": 23.001388091720578
+        },
+        {
+          "print": "Attraction",
+          "time": 0.27,
+          "file": "alternate-b-03.jpg",
+          "active": 3829,
+          "consumed": 34,
+          "horizonMm": 23.022364340058584
+        },
+        {
+          "print": "Everything",
+          "time": 0.6,
+          "file": "alternate-b-04.jpg",
+          "active": 11113,
+          "consumed": 236,
+          "horizonMm": 23.371222303982574
+        },
+        {
+          "print": "Consumption",
+          "time": 0.9,
+          "file": "alternate-b-05.jpg",
+          "active": 5507,
+          "consumed": 5842,
+          "horizonMm": 61.94268653709119
+        },
+        {
+          "print": "Nothing",
+          "time": 1,
+          "file": "alternate-b-06.jpg",
+          "active": 0,
+          "consumed": 11349,
+          "horizonMm": 125
+        }
+      ]
+    }
+  ]
+}

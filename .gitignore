@@ -16,3 +16,7 @@ __pycache__/
 *.mp4
 *.zip
 raw/
+
+# local full-resolution PNG and intermediate raster passes for experiment 025
+experiments/025/a2-seed-*.png
+experiments/025/pass*.png
