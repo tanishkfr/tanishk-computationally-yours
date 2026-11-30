@@ -1,34 +1,39 @@
-// YOUR SYSTEM · the rules your identity's work obeys.
-//
-// This is an EXAMPLE to replace. Ask Codex to rewrite it from your
-// system.md, one rule at a time. Keep the shape of this file:
-//
-//   export function draw(pen, p, chance, page) { ... }
-//
-//   pen    draws in millimetres: pen.line, pen.polyline, pen.circle, pen.rect, pen.path
-//   p      your parameters from config/params.json, e.g. p.rows
-//   chance seeded randomness: chance.random(), chance.range(a, b), chance.gauss(), chance.noise(x, y)
-//   page   { width, height, margin } in millimetres
-//
-// Rules of the press: every random choice comes from `chance`, never Math.random();
-// every value you might want to change lives in config/params.json.
-
+// O: a finite collection of matter is drawn towards an off-centre void.
+// All properties are chosen before time is applied, so one seed is one universe.
 export function draw(pen, p, chance, page) {
-  var left = page.margin, right = page.width - page.margin;
-  var top = page.margin, bottom = page.height - page.margin;
-  var gap = (bottom - top) / p.rows;
-
-  pen.stroke(p.ink).weight(p.pen);
-
-  // Example rule: rows of lines that drift with a smooth field,
-  // drawn heavier where the field is low.
-  for (var i = 0; i < p.rows; i++) {
-    var y0 = top + gap * (i + 0.5), points = [];
-    for (var x = left; x <= right; x += 2) {
-      var f = chance.noise(x * p.scale / 100, y0 * p.scale / 100);
-      points.push([x, y0 + (f - 0.5) * gap * p.drift + chance.gauss(0, p.jitter)]);
-    }
-    pen.polyline(points);
-    if (p.emphasis && chance.noise(left, y0 * p.scale / 100) < 0.35) pen.polyline(points); // a second pass: heavier
+  var w = page.width, h = page.height, t = Math.max(0, Math.min(1, p.time));
+  var cx = w * 0.72, cy = h * 0.53, matter = [], colours = ['#b6d8e8', '#6dbdd1', '#dba5d5', '#e6c77c', '#e8e7e0'];
+  for (var i = 0; i < 42; i++) {
+    matter.push({
+      x: chance.range(-0.1, 0.68) * w, y: chance.range(0.08, 0.92) * h,
+      size: chance.range(12, 47), angle: chance.range(-1.3, 1.3),
+      arrival: chance.range(0.08, 0.32), end: chance.range(0.59, 0.96),
+      phase: chance.range(0, 6.28), ink: chance.int(0, colours.length - 1)
+    });
   }
+  var consumed = matter.filter(function (m) { return t >= m.end; }).length;
+  var radius = 5 + 23 * Math.sqrt(consumed / matter.length);
+  function transform(m, x, y, progress) {
+    var pull = Math.pow(progress, 1.65) * 0.86;
+    var xx = m.x + x * Math.cos(m.angle) - y * Math.sin(m.angle);
+    var yy = m.y + x * Math.sin(m.angle) + y * Math.cos(m.angle);
+    var dx = cx - xx, dy = cy - yy, d = Math.sqrt(dx * dx + dy * dy) || 1;
+    var twist = Math.sin(progress * Math.PI) * p.turbulence * 0.12;
+    return [xx + dx * pull - dy / d * twist * m.size, yy + dy * pull + dx / d * twist * m.size];
+  }
+  matter.forEach(function (m) {
+    if (t < m.arrival || t >= m.end) return;
+    var q = (t - m.arrival) / (m.end - m.arrival);
+    var fade = Math.min(1, (t - m.arrival) * 10, (m.end - t) * 18);
+    for (var row = 0; row < 18; row++) {
+      var pts = [];
+      for (var k = 0; k <= 38; k++) {
+        var x = (k / 38 - 0.5) * m.size * 2.5;
+        var y = (row / 17 - 0.5) * m.size + Math.sin(k / 38 * 8 + m.phase + row * 0.14) * m.size * (0.08 + q * 0.16);
+        pts.push(transform(m, x, y, q));
+      }
+      pen.layer('ink-' + m.ink).stroke(colours[(m.ink + Math.floor(row / 5)) % colours.length]).weight(0.09 + 0.13 * fade).polyline(pts);
+    }
+  });
+  pen.layer('void').stroke('#454b59').weight(0.2).circle(cx, cy, radius);
 }
