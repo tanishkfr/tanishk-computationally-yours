@@ -26,3 +26,6 @@ experiments/025/pass*.png
 
 # Curated 026 motion review; the larger original encode stays local.
 !experiments/026/primary-motion-review.mp4
+
+# Compact 8-second motion test for experiment 027 (6.8 MB).
+!experiments/027/motion-test.mp4

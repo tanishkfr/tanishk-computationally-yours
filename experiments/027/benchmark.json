@@ -1,0 +1,222 @@
+{
+  "generatedAt": "2026-11-30T18:23:12.119Z",
+  "previousCpuBaselines": [
+    {
+      "label": "025 baseline",
+      "timings": [
+        {
+          "scale": 1,
+          "ms": 1638
+        },
+        {
+          "scale": 0.5,
+          "ms": 433
+        },
+        {
+          "scale": 1.5,
+          "ms": 3646
+        },
+        {
+          "scale": 1,
+          "ms": 1523
+        }
+      ]
+    },
+    {
+      "label": "026 exact",
+      "timings": [
+        {
+          "scale": 1,
+          "ms": 2288
+        },
+        {
+          "scale": 0.5,
+          "ms": 587
+        },
+        {
+          "scale": 1.5,
+          "ms": 4457
+        },
+        {
+          "scale": 1,
+          "ms": 1921
+        }
+      ]
+    },
+    {
+      "label": "026 approximate",
+      "timings": [
+        {
+          "scale": 1,
+          "ms": 1577
+        },
+        {
+          "scale": 0.5,
+          "ms": 452
+        },
+        {
+          "scale": 1.5,
+          "ms": 3571
+        },
+        {
+          "scale": 1,
+          "ms": 1562
+        }
+      ]
+    }
+  ],
+  "cpuUniverseReference": {
+    "setupWorldMs": 59.7,
+    "stateAtMs": 10.98,
+    "inventoryTotal": 16612,
+    "consumedAt060": 293,
+    "horizonAt060": 25.485
+  },
+  "backends": [
+    {
+      "label": "027 Hardware GPU (Vulkan)",
+      "renderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+      "vendor": "Google Inc. (NVIDIA)",
+      "isSoftwareGpu": false,
+      "sourceBake": {
+        "bakeMs": 0.15,
+        "totalMsWithBake": 46.3
+      },
+      "tiledExport1260x1782Ms": 33.6,
+      "measurements": {
+        "approach_A": {
+          "420x594": {
+            "width": 420,
+            "height": 594,
+            "framesAveraged": 10,
+            "avgDrawMs": 0.12,
+            "avgTotalMs": 5.55,
+            "effectiveFps": 180.2
+          },
+          "630x891": {
+            "width": 630,
+            "height": 891,
+            "framesAveraged": 10,
+            "avgDrawMs": 0.76,
+            "avgTotalMs": 5.77,
+            "effectiveFps": 173.3
+          }
+        },
+        "approach_B": {
+          "420x594": {
+            "width": 420,
+            "height": 594,
+            "framesAveraged": 10,
+            "avgDrawMs": 0.39,
+            "avgTotalMs": 5.34,
+            "effectiveFps": 187.3
+          },
+          "630x891": {
+            "width": 630,
+            "height": 891,
+            "framesAveraged": 10,
+            "avgDrawMs": 0.53,
+            "avgTotalMs": 5.64,
+            "effectiveFps": 177.3
+          }
+        },
+        "approach_C": {
+          "420x594": {
+            "width": 420,
+            "height": 594,
+            "framesAveraged": 10,
+            "avgDrawMs": 0.43,
+            "avgTotalMs": 5.7,
+            "effectiveFps": 175.4
+          },
+          "630x891": {
+            "width": 630,
+            "height": 891,
+            "framesAveraged": 10,
+            "avgDrawMs": 0.55,
+            "avgTotalMs": 5.97,
+            "effectiveFps": 167.5
+          }
+        }
+      }
+    },
+    {
+      "label": "027 Hardware GPU (D3D11)",
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) 780M (0x000015BF) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "vendor": "Google Inc. (AMD)",
+      "isSoftwareGpu": false,
+      "sourceBake": {
+        "bakeMs": 0.25,
+        "totalMsWithBake": 45.6
+      },
+      "tiledExport1260x1782Ms": 463.7,
+      "measurements": {
+        "approach_C": {
+          "420x594": {
+            "width": 420,
+            "height": 594,
+            "framesAveraged": 10,
+            "avgDrawMs": 0.13,
+            "avgTotalMs": 5.24,
+            "effectiveFps": 190.8
+          },
+          "630x891": {
+            "width": 630,
+            "height": 891,
+            "framesAveraged": 10,
+            "avgDrawMs": 400.91,
+            "avgTotalMs": 406.65,
+            "effectiveFps": 2.5
+          }
+        }
+      }
+    },
+    {
+      "label": "027 Software GPU (SwiftShader)",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "isSoftwareGpu": true,
+      "sourceBake": {
+        "bakeMs": 3.8,
+        "totalMsWithBake": 72.2
+      },
+      "tiledExport1260x1782Ms": null,
+      "measurements": {
+        "approach_B": {
+          "420x594": {
+            "width": 420,
+            "height": 594,
+            "framesAveraged": 2,
+            "avgDrawMs": 7.5,
+            "avgTotalMs": 32.6,
+            "effectiveFps": 30.7
+          }
+        },
+        "approach_C": {
+          "420x594": {
+            "width": 420,
+            "height": 594,
+            "framesAveraged": 2,
+            "avgDrawMs": 0.45,
+            "avgTotalMs": 7.95,
+            "effectiveFps": 125.8
+          }
+        }
+      }
+    }
+  ],
+  "crossBackendFidelity": {
+    "vulkanVsSwiftShader": {
+      "mae": 2.051,
+      "rmse": 6.527,
+      "psnrDb": 31.84,
+      "maxChannelDiff": 229
+    },
+    "vulkanVsD3D11": {
+      "mae": 7.402,
+      "rmse": 26.074,
+      "psnrDb": 19.81,
+      "maxChannelDiff": 254
+    }
+  }
+}
