@@ -10,7 +10,7 @@ try{
     await page.goto(`http://127.0.0.1:8000/experiments/${path}`);
     await page.waitForFunction(()=>window.studyState);
     const timings=[];
-    for(const scale of [1,.5,1]){
+    for(const scale of [1,.5,1.5,1]){
       const result=await page.evaluate(scale=>{
         window.studyRender(scale);
         return{ms:window.studyState.renderMs,png:document.querySelector('#art').toDataURL().split(',')[1]};

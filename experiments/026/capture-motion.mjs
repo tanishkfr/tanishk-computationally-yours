@@ -32,5 +32,3 @@ try{
   if(!ffmpeg.stdin.destroyed)ffmpeg.stdin.destroy();
   await browser.close();
 }
-
-\n

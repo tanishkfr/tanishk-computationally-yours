@@ -17,5 +17,3 @@ const pass=process.argv[2]||'pass1';
 for(const t of pass==='pass1'?[.1,.3,.48,.6,.7,.8,.92,1]:[.6]){await set('#time',t);await save(`${pass}-time-${t}.png`,['pass5','pass6'].includes(pass)?3:1);}
 await page.screenshot({path:'experiments/026/press-desktop.png'});
 await browser.close();
-
-\n

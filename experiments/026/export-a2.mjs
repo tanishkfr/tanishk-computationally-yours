@@ -36,5 +36,3 @@ for(const i of selected){
   await page.close();
 }
 await browser.close();
-
-\n

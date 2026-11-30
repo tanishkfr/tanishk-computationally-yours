@@ -10,6 +10,7 @@ const W = 420, H = 594, TAU = Math.PI * 2;
 const materialStudy=new URLSearchParams(location.search).get('material');
 const fastMap=new URLSearchParams(location.search).has('fast');
 const lightStudy=new URLSearchParams(location.search).get('light');
+const monochromeStudy=new URLSearchParams(location.search).has('mono');
 const clamp = (n,a,b) => Math.max(a,Math.min(b,n));
 let settings={abundance:1,attraction:1,distortion:1,turbulence:1,complexity:1,erosion:1,diversity:1,richness:1,depth:1,memory:1};
 function random(seed){let n=seed>>>0;return()=>{n=(n+0x6d2b79f5)|0;let z=Math.imul(n^(n>>>15),1|n);z^=z+Math.imul(z^(z>>>7),61|z);return((z^(z>>>14))>>>0)/4294967296;};}
@@ -262,6 +263,7 @@ function colour(m,x,y,stress,seed,palette,time,distance,viewX,viewY,state){
   if(grit<.026*settings.complexity*(1-m.calm*.65))light*=.68;
   else if(grit>1-.012*settings.complexity*(1-m.calm*.65))light*=1.22;
   const saturation=clamp(mix('sat')*(.55+.45*settings.richness)*(.86+.14*slow),.16,.88);
+  if(monochromeStudy){const grey=255*clamp(light,.025,.97);return[grey,grey,grey];}
   const rgb=hsl(hue,saturation,clamp(light,.025,.97));
   if(glint>.13&&kind!==2){const ivory=hsl(hue+35,.22,.9),alpha=clamp((glint-.13)*.45,0,.24);return rgb.map((v,i)=>v*(1-alpha)+ivory[i]*alpha);}
   return rgb;

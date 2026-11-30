@@ -9,6 +9,7 @@ const errors=[];page.on('pageerror',error=>errors.push(String(error)));
 try{
   await page.goto('http://127.0.0.1:8000/experiments/026/');
   await page.waitForFunction(()=>window.studyState);
+  await page.screenshot({path:'experiments/026/press-desktop.png'});
   const first=await page.evaluate(()=>document.querySelector('#art').toDataURL());
   await page.evaluate(()=>window.studyRender());
   const repeat=await page.evaluate(()=>document.querySelector('#art').toDataURL());

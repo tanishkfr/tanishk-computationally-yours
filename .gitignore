@@ -23,3 +23,6 @@ experiments/025/pass*.png
 
 # compact, curated motion preview; the 40 MB original encode stays local
 !experiments/025/primary-motion-review.mp4
+
+# Curated 026 motion review; the larger original encode stays local.
+!experiments/026/primary-motion-review.mp4
