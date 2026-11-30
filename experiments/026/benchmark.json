@@ -1,0 +1,53 @@
+[
+  {
+    "label": "025 baseline",
+    "timings": [
+      {
+        "scale": 1,
+        "ms": 1612
+      },
+      {
+        "scale": 0.5,
+        "ms": 453
+      },
+      {
+        "scale": 1,
+        "ms": 1613
+      }
+    ]
+  },
+  {
+    "label": "026 exact",
+    "timings": [
+      {
+        "scale": 1,
+        "ms": 2099
+      },
+      {
+        "scale": 0.5,
+        "ms": 558
+      },
+      {
+        "scale": 1,
+        "ms": 2026
+      }
+    ]
+  },
+  {
+    "label": "026 approximate",
+    "timings": [
+      {
+        "scale": 1,
+        "ms": 1618
+      },
+      {
+        "scale": 0.5,
+        "ms": 466
+      },
+      {
+        "scale": 1,
+        "ms": 1679
+      }
+    ]
+  }
+]
