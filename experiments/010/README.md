@@ -1,0 +1,5 @@
+# 010 — Disintegrating matter
+
+This separate raster study renders deterministic clusters of small visual samples around each active simulated item. Broken items receive more, more widely spread samples. The sample count is purely graphical and adds no inventory or mass. Short streaks align with the item's actual recent displacement; they are not a separate velocity simulation. A black mask uses the existing horizon. The internal canvas is 1260 × 1782; the original Press remains the separate vector workflow.
+
+The [first pass](pass1.png) was too sparse. The revision increases the granules and contrast ([six seeds](contact.jpg), [six moments](sequence.jpg), [composition](seed-1.png), [detail](detail.png)). It creates a clearer particulate state but looks like scattered dust and radial streaks, not a convincing fragmenting surface. Granule positions are a fixed local pattern around an item, not individually simulated fragments. The trails are short relative to the requested hyperspeed effect. Seed and simulation settings match `config/params.json` defaults.
