@@ -434,3 +434,37 @@ The [8-second motion study](experiments/029/motion-study.mp4) (`14.29 MB`, 240 f
 - **Motion & integrity**: The [8-second motion test](experiments/030/motion-test.mp4) (`4.63 MB`, 240 frames @ 30 fps, `420 × 594`, [contact sheet](experiments/030/motion-contact.jpg)) demonstrates a continuous arc from delicate curving traces through hyperspeed spectral streams and full-bleed abundance to asymmetric collapse and the delicate spectral memory halo. `node experiments/030/verify.mjs` passed with zero errors: repeatability, deterministic seeking, slider-order invariance, 408 finite-inventory states across 8 seeds (`17,452` samples at seed 1, `0` remaining at `t = 1`), and **193.5 fps** sustained (`5.17 ms` avg on NVIDIA RTX 4060 WebGL2). Existing Press tests passed `5/5`. Exact parameters are saved in [settings.json](experiments/030/settings.json).
 
 **Honest critical note:** 030 is the strongest artistic candidate in the entire project — genuinely original contemporary computational printmaking with real visual hierarchy, clean full-spectrum colour, and a poetic hyperspeed emergence stage. Before committing to a final six-print A2 exhibition series and 24-second film, the student should review [hero-seed-1.jpg](experiments/030/hero-seed-1.jpg), [heroes-3.jpg](experiments/030/heroes-3.jpg), and [incoming-streams.jpg](experiments/030/incoming-streams.jpg) to confirm their preferred hero gesture and whether any fractured-plane black lines should be softened slightly for A2 print scale. Production Press, `src/`, `config/`, `outputs/`, earlier experiments, and `main` remain untouched.
+
+---
+
+# Round 14 — 031: Controlled Complexity
+
+**Goal:** Find the true structural balance between 029's uniform procedural intricacy and 030's over-simplified flat planes, thick stained-glass Voronoi outlines, vector-like cells, and jagged 3× horizon silhouette — without reintroducing 027/028's metallic/glossy cloth aesthetic or changing the rendering architecture.
+
+### What changed structurally in [experiments/031/](experiments/031/)
+
+- **Structural blend in quiet areas (`organicPigmentBase` in `shaders.js`)**: Broad colour planes remain visually coherent from across a room, but up close they carry multi-octave pigment drift, delicate contour bands, small contrasting mineral inclusions, fine irregular fissures, and localized printmaking grain.
+- **Mineral cleavage instead of stained glass**: Replaced 030's continuous black Voronoi outlines with discontinuous, variable-width fractures (`fractureMask`), mineral vein fills, and internal micro-striations so crystalline zones read like polarized mineral thin-sections rather than leaded glass.
+- **Organic 3-scale fluid cells & 020 marbling**: Replaced circular vector discs with domain-warped multi-scale cellular fluids, thin organic membranes, and 020-style marbled pigment veins; added a live `Controlled Complexity (uDensity)` dial defaulting to `0.70`.
+- **Smooth C¹ oblique funnel horizon (`280×400` mesh + `funnelDepthSmooth`)**: Eliminated the vertex Z kink at `r <= uHorizon`, producing a razor-clean circular O silhouette even in native-resolution 3× detail crops.
+- **Asymmetric multi-scale hyperspeed incoming streams (`universe.js`)**: Replaced 030's overly regular spoke-like arrivals with varied-width, organically curving streams carrying real mineral/pigment textures from the outer frame into O.
+
+### Direct review assets
+
+- **029 vs 030 vs 031 comparison**: [comparison-029-030-031.jpg](experiments/031/comparison-029-030-031.jpg)
+- **Controlled texture-density study (`0.35 / 0.70 / 1.15`)**: [density-comparison.jpg](experiments/031/density-comparison.jpg)
+- **Three iterative refinement passes**: [refinement-passes.jpg](experiments/031/refinement-passes.jpg)
+- **Native-resolution 3× detail crops**: [crops-4-details.jpg](experiments/031/crops-4-details.jpg)
+- **Hero candidates (6 seeds)**: [hero-candidates.jpg](experiments/031/hero-candidates.jpg) · [hero-seed-1.jpg](experiments/031/hero-seed-1.jpg) · [hero-seed-2.jpg](experiments/031/hero-seed-2.jpg) · [hero-seed-4.jpg](experiments/031/hero-seed-4.jpg)
+- **Refined incoming streams (`t = 0.14, 0.20, 0.28`)**: [incoming-streams.jpg](experiments/031/incoming-streams.jpg)
+- **Six-moment narrative arc**: [narrative-6.jpg](experiments/031/narrative-6.jpg)
+- **Short motion study (8s, 30fps, 7.63 MB)**: [motion-study.mp4](experiments/031/motion-study.mp4) · [motion-contact.jpg](experiments/031/motion-contact.jpg)
+- **Exact settings & ledger**: [settings.json](experiments/031/settings.json)
+
+### Verification & performance
+
+- **Determinism & physics (`node experiments/031/verify.mjs`)**: Repeatability `true`, deterministic seeking `true`, slider-order invariance `true` across 8 seeds and 408 timeline states, 0 console/runtime errors.
+- **Core simulation suite (`node tests/simulation.test.mjs`)**: 5/5 passed.
+- **GPU performance**: `4.53 ms` average frame time (`~221 fps`) on NVIDIA GeForce RTX 4060 Laptop GPU (hardware WebGL2); exact finite ledger conserved across all six moments (`16,533` total mass; horizon `22.00 mm → 124.00 mm`).
+
+**Honest critical note:** 031 resolves the oscillation between 029 and 030. The stained-glass Voronoi lines, flat vector fills, simplified cellular dots, and 3× horizon jaggedness are gone, while 030's compositional hierarchy, colour-material interleaving, and hyperspeed emergence are preserved and enriched. Six large A2 exports were intentionally deferred until the student selects preferred hero seed(s) and confirms whether `uDensity = 0.70` is the exact print-scale target. Production Press, `src/`, `config/`, `outputs/`, earlier experiments, and `main` remain untouched.
