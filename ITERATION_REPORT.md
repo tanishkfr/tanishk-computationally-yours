@@ -380,3 +380,36 @@ All six prints in the [primary exhibition series](experiments/028/primary-series
   - **NVIDIA RTX 4060 (ANGLE Vulkan)** sustained **156.9 fps** (`6.30 ms` avg, `7.4 ms` p95) at `420 × 594`, **156.7 fps** at `630 × 891`, and **160.7 fps** at `840 × 1188` across 60 continuous frames; seed randomisation + `2048 × 2048` source bake averaged `42.4 ms` (`0.20 ms` GPU bake).
   - **AMD Radeon 780M (ANGLE D3D11 Adaptive)** sustained **145.7 fps** (`6.80 ms`) at `420 × 594`; at `630 × 891` the first frame after canvas resize still exhibits a one-off D3D11 swapchain/pipeline flush (`p95 10.3 s`) while steady-state frames run smoothly. **SwiftShader (Software Adaptive)** averaged `16.8 ms` (Approach B) and `8.05 ms` (Approach C adaptive mesh) at `420 × 594`.
   - **Documented approximation**: Inventory accounting runs on an 11-unit source grid (`17,244` samples) on CPU (`stateAt`), while GPU surface shading evaluates the identical flow map continuously per pixel from the baked `2048/4096` source maps; production Press, `src/`, `config/`, `outputs/`, earlier experiments, and `main` remain untouched.
+
+---
+
+# Round 12 — 029: Return to the Artwork
+
+## Artistic pivot: Three-dimensional composition, two-dimensional mark-making
+
+Following the student's direct rejection of 027 and 028 as overly metallic, glossy, cloth-like, and reminiscent of generic CGI, [029](experiments/029/README.md) strips away all specular shading, normal-mapped relief lighting, Fresnel rims, and bumpy 3D cloth geometry. In their place, it returns to the raw, matte, tactile printmaking qualities of 020 and the full-bleed chromatic abundance of 025, while preserving 027's oblique inward spatial perspective and GPU acceleration.
+
+The [five-generation comparison](experiments/029/comparison-020-025-027-028-029.jpg) (020 · 025 · 027 · 028 · 029) shows this shift directly: 029 abandons 027/028's folded iridescent satin look and returns to dry, intricate, flat-printed pigment and marks plunging into an oblique central opening.
+
+## Controlled A / B / C studies and colour as material
+
+In the [A / B / C comparison](experiments/029/comparison-studies-abc.jpg) (seed 1, `t = 0.56`):
+- **Study A (Pigment & Microstructure)**: Flat 2D projection restoring 020/025's matte organic pigment character.
+- **Study B (Procedural Mark-Making)**: Sharpens discrete computational printmaking marks (engraved contours, stipple dots, fractured flakes, cellular rings, broken strokes, dendritic veins) on flat 2D.
+- **Study C (Spatially Projected Abstraction — Selected Hero)**: Projects Study B's exact flat 2D marks onto a smooth oblique 3D perspective funnel (`tilt = 0.26`). Depth emerges from **foreshortening, directional mark compression, spatial mark-size variation, and matte tonal deepening** toward O — with zero metallic or specular lighting.
+
+Six colour-associated mark-making systems (+ bone-ivory and gold mineral veins woven across territory boundaries) remain unmistakably distinct in both [colour](experiments/029/materials-colour.jpg) and [monochrome](experiments/029/materials-monochrome.jpg):
+0. **Crimson & Vermilion**: Fractured angular mineral flakes separated by crisp ink cracks, shattering finer under high strain.
+1. **Ultramarine & Cobalt**: Bold engraved contour ribbons and Prussian ink grooves compressing into inward trajectories.
+2. **Amber & Luminous Yellow**: Multi-scale pointillist stippling that stretches into hyperspeed-like streaks plunging toward O.
+3. **Emerald & Lime**: Domain-warped cellular marbling with matte dark cavities and nested organic rings.
+4. **Magenta & Violet**: Expressive broken woodcut/printmaking strokes layered over organic washes.
+5. **Turquoise & Cyan**: Branching dendritic veins and etched capillaries stretching into fine hairlines.
+
+Three documented [refinement passes](experiments/029/refinement-passes.jpg) resolved concrete flaws from Pass 1: eliminating muddy brown gravel in the amber stippling region, lowering contour and broken-mark frequencies so they read boldly at print distance, balancing all six colour-material territories across the composition, and tightening the fractured mineral rim around O. The [3× close-up crops](experiments/029/crops-4-details.jpg) confirm crisp per-pixel procedural mark fidelity with organic lithographic interleaving between neighbouring territories (no hard collage seams). All [six seeds](experiments/029/seeds-6.jpg) permute colour-material dominance while remaining unmistakably O.
+
+## Motion, integrity, and honest evaluation
+
+The [8-second motion study](experiments/029/motion-study.mp4) (`14.29 MB`, 240 frames @ 30 fps, `420 × 594`, [contact sheet](experiments/029/motion-contact.jpg)) confirms that all marks remain attached to finite source-space coordinates as they emerge, compress, fracture, and disappear into the growing horizon, ending in the delicate spectral memory halo. `node experiments/029/verify.mjs` passed with zero errors: repeatability, deterministic seeking, slider-order invariance, 408 finite-inventory states across 8 seeds (`17,244` samples at seed 1, `611` consumed at `t = 0.56`, horizon `24.2`, `0` remaining at `t = 1.00`), and **210.4 fps** sustained (`4.75 ms` avg on NVIDIA RTX 4060 WebGL2). Existing Press tests passed `5/5`. Exact parameters are saved in [settings.json](experiments/029/settings.json).
+
+**Honest critical assessment:** 029 is a decisive artistic correction back toward authentic, gallery-worthy computational printmaking — it no longer looks like glossy AI/CGI cloth, and the interplay between hyperspeed amber stipples, fractured crimson flakes, emerald cells, cobalt contours, and turquoise veins around the oblique dark void has genuine visual originality. Before generating a full six-print A2 collection or 24-second exhibition film, the student should review [hero-seed-1.jpg](experiments/029/hero-seed-1.jpg) and [seeds-6.jpg](experiments/029/seeds-6.jpg) to confirm whether the balance between dense mark-making and quieter breathing space feels right for A2 wall scale. Production Press, `src/`, `config/`, `outputs/`, earlier experiments, and `main` remain untouched.

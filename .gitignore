@@ -32,3 +32,6 @@ experiments/025/pass*.png
 
 # 24-second 630x890 30fps exhibition motion artwork for experiment 028 (20.0 MB).
 !experiments/028/motion-24s-30fps.mp4
+
+# 8-second motion study for experiment 029 (14.3 MB).
+!experiments/029/motion-study.mp4
