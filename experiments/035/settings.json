@@ -1,0 +1,367 @@
+{
+  "experiment": "035",
+  "title": "O — Final Artistic Polish",
+  "recommendedCollection": "A",
+  "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+  "isSoftwareGpu": false,
+  "collections": {
+    "A": {
+      "name": "Collection A · Curated Seed 4 (Vermilion & Cobalt)",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 4,
+        "composition": "asymmetric",
+        "harmony": "vermilion-cobalt"
+      },
+      "moments": [
+        0,
+        0.14,
+        0.22,
+        0.52,
+        0.81,
+        1
+      ],
+      "ledgers": [
+        {
+          "roman": "I",
+          "name": "Existence",
+          "t": 0,
+          "total": 24272,
+          "active": 0,
+          "consumed": 0,
+          "waiting": 24272,
+          "horizon": 22,
+          "consumedPct": 0
+        },
+        {
+          "roman": "II",
+          "name": "Desire",
+          "t": 0.14,
+          "total": 24272,
+          "active": 1114,
+          "consumed": 2,
+          "waiting": 23156,
+          "horizon": 22.01,
+          "consumedPct": 0
+        },
+        {
+          "roman": "III",
+          "name": "Attraction",
+          "t": 0.22,
+          "total": 24272,
+          "active": 8418,
+          "consumed": 34,
+          "waiting": 15820,
+          "horizon": 22.1,
+          "consumedPct": 0.1
+        },
+        {
+          "roman": "IV",
+          "name": "Everything",
+          "t": 0.52,
+          "total": 24272,
+          "active": 23850,
+          "consumed": 422,
+          "waiting": 0,
+          "horizon": 23.45,
+          "consumedPct": 1.7
+        },
+        {
+          "roman": "V",
+          "name": "Consumption",
+          "t": 0.81,
+          "total": 24272,
+          "active": 18581,
+          "consumed": 5691,
+          "waiting": 0,
+          "horizon": 44.24,
+          "consumedPct": 23.4
+        },
+        {
+          "roman": "VI",
+          "name": "Nothing",
+          "t": 1,
+          "total": 24272,
+          "active": 0,
+          "consumed": 24272,
+          "waiting": 0,
+          "horizon": 124,
+          "consumedPct": 100
+        }
+      ]
+    },
+    "B": {
+      "name": "Collection B · Automatic Seed 9 (Procedural Full Spectrum)",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 9,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "moments": [
+        0,
+        0.14,
+        0.22,
+        0.53,
+        0.81,
+        1
+      ],
+      "ledgers": [
+        {
+          "roman": "I",
+          "name": "Existence",
+          "t": 0,
+          "total": 24272,
+          "active": 0,
+          "consumed": 0,
+          "waiting": 24272,
+          "horizon": 22,
+          "consumedPct": 0
+        },
+        {
+          "roman": "II",
+          "name": "Desire",
+          "t": 0.14,
+          "total": 24272,
+          "active": 1341,
+          "consumed": 4,
+          "waiting": 22927,
+          "horizon": 22.01,
+          "consumedPct": 0
+        },
+        {
+          "roman": "III",
+          "name": "Attraction",
+          "t": 0.22,
+          "total": 24272,
+          "active": 9219,
+          "consumed": 47,
+          "waiting": 15006,
+          "horizon": 22.14,
+          "consumedPct": 0.2
+        },
+        {
+          "roman": "IV",
+          "name": "Everything",
+          "t": 0.53,
+          "total": 24272,
+          "active": 23824,
+          "consumed": 448,
+          "waiting": 0,
+          "horizon": 23.54,
+          "consumedPct": 1.8
+        },
+        {
+          "roman": "V",
+          "name": "Consumption",
+          "t": 0.81,
+          "total": 24272,
+          "active": 18582,
+          "consumed": 5690,
+          "waiting": 0,
+          "horizon": 44.24,
+          "consumedPct": 23.4
+        },
+        {
+          "roman": "VI",
+          "name": "Nothing",
+          "t": 1,
+          "total": 24272,
+          "active": 0,
+          "consumed": 24272,
+          "waiting": 0,
+          "horizon": 124,
+          "consumedPct": 100
+        }
+      ]
+    },
+    "C": {
+      "name": "Collection C · Automatic Seed 5 (Procedural Warm Split)",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 5,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "moments": [
+        0,
+        0.14,
+        0.22,
+        0.52,
+        0.81,
+        1
+      ],
+      "ledgers": [
+        {
+          "roman": "I",
+          "name": "Existence",
+          "t": 0,
+          "total": 24272,
+          "active": 0,
+          "consumed": 0,
+          "waiting": 24272,
+          "horizon": 22,
+          "consumedPct": 0
+        },
+        {
+          "roman": "II",
+          "name": "Desire",
+          "t": 0.14,
+          "total": 24272,
+          "active": 1452,
+          "consumed": 6,
+          "waiting": 22814,
+          "horizon": 22.02,
+          "consumedPct": 0
+        },
+        {
+          "roman": "III",
+          "name": "Attraction",
+          "t": 0.22,
+          "total": 24272,
+          "active": 10644,
+          "consumed": 40,
+          "waiting": 13588,
+          "horizon": 22.12,
+          "consumedPct": 0.2
+        },
+        {
+          "roman": "IV",
+          "name": "Everything",
+          "t": 0.52,
+          "total": 24272,
+          "active": 23847,
+          "consumed": 425,
+          "waiting": 0,
+          "horizon": 23.46,
+          "consumedPct": 1.8
+        },
+        {
+          "roman": "V",
+          "name": "Consumption",
+          "t": 0.81,
+          "total": 24272,
+          "active": 18584,
+          "consumed": 5688,
+          "waiting": 0,
+          "horizon": 44.23,
+          "consumedPct": 23.4
+        },
+        {
+          "roman": "VI",
+          "name": "Nothing",
+          "t": 1,
+          "total": 24272,
+          "active": 0,
+          "consumed": 24272,
+          "waiting": 0,
+          "horizon": 124,
+          "consumedPct": 100
+        }
+      ]
+    }
+  },
+  "printProofs": {
+    "A4-hero-collection-A-seed-4.png": {
+      "width": 2480,
+      "height": 3508,
+      "bitDepth": 8,
+      "colorType": 6,
+      "ppmX": 11811,
+      "ppmY": 11811,
+      "unit": 1,
+      "ppiX": 300,
+      "ppiY": 300,
+      "widthMm": 210,
+      "heightMm": 297,
+      "colorSpace": "sRGB (8-bit RGBA PNG)",
+      "sizeMB": 10.22
+    },
+    "A4-hero-collection-B-auto-seed-9.png": {
+      "width": 2480,
+      "height": 3508,
+      "bitDepth": 8,
+      "colorType": 6,
+      "ppmX": 11811,
+      "ppmY": 11811,
+      "unit": 1,
+      "ppiX": 300,
+      "ppiY": 300,
+      "widthMm": 210,
+      "heightMm": 297,
+      "colorSpace": "sRGB (8-bit RGBA PNG)",
+      "sizeMB": 10.68
+    },
+    "A4-native-A2-crops-seed-4.png": {
+      "width": 2480,
+      "height": 3508,
+      "bitDepth": 8,
+      "colorType": 6,
+      "ppmX": 11811,
+      "ppmY": 11811,
+      "unit": 1,
+      "ppiX": 300,
+      "ppiY": 300,
+      "widthMm": 210,
+      "heightMm": 297,
+      "colorSpace": "sRGB (8-bit RGBA PNG)",
+      "sizeMB": 6.34
+    },
+    "A4-dark-value-halo-proof.png": {
+      "width": 2480,
+      "height": 3508,
+      "bitDepth": 8,
+      "colorType": 6,
+      "ppmX": 11811,
+      "ppmY": 11811,
+      "unit": 1,
+      "ppiX": 300,
+      "ppiY": 300,
+      "widthMm": 210,
+      "heightMm": 297,
+      "colorSpace": "sRGB (8-bit RGBA PNG)",
+      "sizeMB": 0.59
+    }
+  },
+  "tiledExportConsistency": {
+    "maxChannelDiff": 32,
+    "meanChannelDiff": 0.0006,
+    "verifiedConsistent": true
+  }
+}
