@@ -1,0 +1,33 @@
+{
+  "legacySave": {
+    "seed": 4,
+    "noFabricatedTime": true
+  },
+  "legacyJson": true,
+  "legacyUrl": true,
+  "rapidSeedSave": true,
+  "utcBoundary": [
+    {
+      "zone": "Asia/Kolkata",
+      "momentId": "706312a219469e830d444173166f4731c3b86df8f671357b8cb32429f6e0ff53",
+      "beforeId": "32f6024d89b12c407da44827baba7b4496f6096d6dd6b1d4680232ff113b064d",
+      "afterId": "783be32107798bd414991ef7842d690ee014edf9ad56c42d75acc39dee06d8ae"
+    },
+    {
+      "zone": "America/Los_Angeles",
+      "momentId": "706312a219469e830d444173166f4731c3b86df8f671357b8cb32429f6e0ff53",
+      "beforeId": "32f6024d89b12c407da44827baba7b4496f6096d6dd6b1d4680232ff113b064d",
+      "afterId": "783be32107798bd414991ef7842d690ee014edf9ad56c42d75acc39dee06d8ae"
+    }
+  ],
+  "midnight": {
+    "oldOriginStayedOpen": true,
+    "newOriginRequiredClick": true,
+    "oldOriginRestored": true
+  },
+  "offline": {
+    "momentSeed": 201338,
+    "dailySeed": 718487
+  },
+  "errors": []
+}

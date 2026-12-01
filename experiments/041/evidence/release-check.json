@@ -1,0 +1,103 @@
+{
+  "layouts": [
+    {
+      "width": 1280,
+      "height": 720,
+      "documentWidth": 1280,
+      "cards": 6,
+      "allSixInViewport": true,
+      "collectionScrollHeight": 459,
+      "collectionClientHeight": 459,
+      "reducedMotion": true,
+      "errors": []
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "documentWidth": 1366,
+      "cards": 6,
+      "allSixInViewport": true,
+      "collectionScrollHeight": 507,
+      "collectionClientHeight": 507,
+      "reducedMotion": true,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "cards": 6,
+      "allSixInViewport": true,
+      "collectionScrollHeight": 639,
+      "collectionClientHeight": 639,
+      "reducedMotion": true,
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "documentWidth": 1920,
+      "cards": 6,
+      "allSixInViewport": true,
+      "collectionScrollHeight": 819,
+      "collectionClientHeight": 819,
+      "reducedMotion": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "documentWidth": 390,
+      "cards": 6,
+      "allSixInViewport": true,
+      "collectionScrollHeight": 944,
+      "collectionClientHeight": 944,
+      "reducedMotion": true,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 720,
+      "documentWidth": 320,
+      "cards": 6,
+      "allSixInViewport": true,
+      "collectionScrollHeight": 795,
+      "collectionClientHeight": 795,
+      "reducedMotion": true,
+      "errors": []
+    }
+  ],
+  "controlGroups": {
+    "Universe": [
+      "01 Universe"
+    ],
+    "Spectrum": [
+      "02 Spectrum"
+    ],
+    "Material": [
+      "03 Material"
+    ],
+    "Gravity": [
+      "04 Gravity"
+    ]
+  },
+  "presentation": {
+    "320": {
+      "aspectPreserved": true,
+      "escapeRestoresFocus": true
+    },
+    "390": {
+      "aspectPreserved": true,
+      "escapeRestoresFocus": true
+    },
+    "1366": {
+      "aspectPreserved": true,
+      "escapeRestoresFocus": true
+    }
+  },
+  "errorRecovery": {
+    "message": "Export failed: PNG encoding failed",
+    "downloadEnabled": true,
+    "contextLossFallback": true
+  }
+}

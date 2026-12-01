@@ -1,0 +1,150 @@
+{
+  "a4": {
+    "archiveBytes": 38779112,
+    "originId": "a030c60be6984332da92ea4a9118b648fb502cf18b61f23239d5f2eca4d6ff10",
+    "collectionId": "4f4057f5351ebbe5c545bf254523648d6392b9556410c1e772b79c624680b509",
+    "files": [
+      {
+        "width": 2480,
+        "height": 3508,
+        "bitDepth": 8,
+        "colourType": 6,
+        "bytes": 233362,
+        "name": "01-existence.png",
+        "nearestPreview": "existence",
+        "meanDifference": 0.01
+      },
+      {
+        "width": 2480,
+        "height": 3508,
+        "bitDepth": 8,
+        "colourType": 6,
+        "bytes": 2759453,
+        "name": "02-desire.png",
+        "nearestPreview": "desire",
+        "meanDifference": 7.25
+      },
+      {
+        "width": 2480,
+        "height": 3508,
+        "bitDepth": 8,
+        "colourType": 6,
+        "bytes": 7481520,
+        "name": "03-attraction.png",
+        "nearestPreview": "attraction",
+        "meanDifference": 8.39
+      },
+      {
+        "width": 2480,
+        "height": 3508,
+        "bitDepth": 8,
+        "colourType": 6,
+        "bytes": 12084542,
+        "name": "04-everything.png",
+        "nearestPreview": "everything",
+        "meanDifference": 3.21
+      },
+      {
+        "width": 2480,
+        "height": 3508,
+        "bitDepth": 8,
+        "colourType": 6,
+        "bytes": 15774333,
+        "name": "05-consumption.png",
+        "nearestPreview": "consumption",
+        "meanDifference": 26.99
+      },
+      {
+        "width": 2480,
+        "height": 3508,
+        "bitDepth": 8,
+        "colourType": 6,
+        "bytes": 442779,
+        "name": "06-nothing.png",
+        "nearestPreview": "nothing",
+        "meanDifference": 0.08
+      }
+    ],
+    "single": {
+      "width": 2480,
+      "height": 3508,
+      "bitDepth": 8,
+      "colourType": 6,
+      "bytes": 12084542
+    }
+  },
+  "a2": {
+    "archiveBytes": 118849493,
+    "originId": "a030c60be6984332da92ea4a9118b648fb502cf18b61f23239d5f2eca4d6ff10",
+    "collectionId": "4f4057f5351ebbe5c545bf254523648d6392b9556410c1e772b79c624680b509",
+    "files": [
+      {
+        "width": 4961,
+        "height": 7016,
+        "bitDepth": 8,
+        "colourType": 6,
+        "bytes": 835296,
+        "name": "01-existence.png",
+        "nearestPreview": "existence",
+        "meanDifference": 0.01
+      },
+      {
+        "width": 4961,
+        "height": 7016,
+        "bitDepth": 8,
+        "colourType": 6,
+        "bytes": 7727541,
+        "name": "02-desire.png",
+        "nearestPreview": "desire",
+        "meanDifference": 7.25
+      },
+      {
+        "width": 4961,
+        "height": 7016,
+        "bitDepth": 8,
+        "colourType": 6,
+        "bytes": 21410855,
+        "name": "03-attraction.png",
+        "nearestPreview": "attraction",
+        "meanDifference": 8.38
+      },
+      {
+        "width": 4961,
+        "height": 7016,
+        "bitDepth": 8,
+        "colourType": 6,
+        "bytes": 36937674,
+        "name": "04-everything.png",
+        "nearestPreview": "everything",
+        "meanDifference": 3.2
+      },
+      {
+        "width": 4961,
+        "height": 7016,
+        "bitDepth": 8,
+        "colourType": 6,
+        "bytes": 50439273,
+        "name": "05-consumption.png",
+        "nearestPreview": "consumption",
+        "meanDifference": 26.97
+      },
+      {
+        "width": 4961,
+        "height": 7016,
+        "bitDepth": 8,
+        "colourType": 6,
+        "bytes": 1495731,
+        "name": "06-nothing.png",
+        "nearestPreview": "nothing",
+        "meanDifference": 0.08
+      }
+    ],
+    "single": {
+      "width": 4961,
+      "height": 7016,
+      "bitDepth": 8,
+      "colourType": 6,
+      "bytes": 36937674
+    }
+  }
+}

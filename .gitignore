@@ -50,3 +50,6 @@ experiments/025/pass*.png
 
 # Full-resolution 040 print files stay local; compact validation sheets are tracked.
 experiments/040/evidence/proofs/
+
+# Full-resolution 041 collection archives stay local; review sheets are tracked.
+experiments/041/evidence/proofs/
