@@ -1,0 +1,38 @@
+[
+  {
+    "time": 0.52,
+    "nativeA2To3xMeanChannelDifference": 0.41,
+    "sizes": {
+      "preview": [
+        75,
+        75
+      ],
+      "detail-3x": [
+        225,
+        225
+      ],
+      "native-A2": [
+        886,
+        886
+      ]
+    }
+  },
+  {
+    "time": 0.58,
+    "nativeA2To3xMeanChannelDifference": 0.4,
+    "sizes": {
+      "preview": [
+        75,
+        75
+      ],
+      "detail-3x": [
+        225,
+        225
+      ],
+      "native-A2": [
+        886,
+        886
+      ]
+    }
+  }
+]

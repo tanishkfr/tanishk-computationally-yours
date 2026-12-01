@@ -1,0 +1,432 @@
+{
+  "experiment": "036",
+  "basedOn": "035 @ 8a78c58",
+  "baseCfg": {
+    "time": 0.52,
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 1,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1
+  },
+  "comparison": {
+    "A": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 4,
+      "composition": "asymmetric",
+      "harmony": "vermilion-cobalt"
+    },
+    "seed5": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 5,
+      "composition": "auto",
+      "harmony": "auto"
+    },
+    "seed9": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 9,
+      "composition": "auto",
+      "harmony": "auto"
+    }
+  },
+  "heroes": [
+    {
+      "name": "A-curated-seed-4",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 4,
+        "composition": "asymmetric",
+        "harmony": "vermilion-cobalt"
+      },
+      "harmonyLabel": "Vermilion & Cobalt"
+    },
+    {
+      "name": "warm-seed-2",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 2,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "harmonyLabel": "Generated · Warm Spectral"
+    },
+    {
+      "name": "cool-seed-9",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 9,
+        "composition": "auto",
+        "harmony": "gen-5"
+      },
+      "harmonyLabel": "Generated · Cool Spectral"
+    },
+    {
+      "name": "triad-seed-9",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 9,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "harmonyLabel": "Generated · Emerald Triad"
+    },
+    {
+      "name": "spectrum-seed-9",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 9,
+        "composition": "auto",
+        "harmony": "gen-4"
+      },
+      "harmonyLabel": "Generated · Full Spectrum"
+    }
+  ],
+  "automaticSheet": {
+    "seeds": "1-24",
+    "config": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "composition": "auto",
+      "harmony": "auto"
+    },
+    "scale": 0.74
+  },
+  "fixedSeedPalettes": [
+    {
+      "name": "palette-0",
+      "label": "Generated · Warm Split",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 9,
+        "composition": "auto",
+        "harmony": "gen-0"
+      }
+    },
+    {
+      "name": "palette-1",
+      "label": "Generated · Cool Split",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 9,
+        "composition": "auto",
+        "harmony": "gen-1"
+      }
+    },
+    {
+      "name": "palette-2",
+      "label": "Generated · Triadic Mineral",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 9,
+        "composition": "auto",
+        "harmony": "gen-2"
+      }
+    },
+    {
+      "name": "palette-3",
+      "label": "Generated · Solar Emerald",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 9,
+        "composition": "auto",
+        "harmony": "gen-3"
+      }
+    },
+    {
+      "name": "palette-4",
+      "label": "Generated · Full Spectrum",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 9,
+        "composition": "auto",
+        "harmony": "gen-4"
+      }
+    },
+    {
+      "name": "palette-5",
+      "label": "Generated · Cool Spectral",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 9,
+        "composition": "auto",
+        "harmony": "gen-5"
+      }
+    },
+    {
+      "name": "palette-6",
+      "label": "Generated · Warm Spectral",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 9,
+        "composition": "auto",
+        "harmony": "gen-6"
+      }
+    },
+    {
+      "name": "palette-7",
+      "label": "Generated · Emerald Triad",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 9,
+        "composition": "auto",
+        "harmony": "gen-7"
+      }
+    }
+  ],
+  "moments": [
+    0,
+    0.14,
+    0.22,
+    0.52,
+    0.81,
+    1
+  ],
+  "motion": {
+    "candidate": "A-curated-seed-4",
+    "start": 0.12,
+    "end": 0.88,
+    "frames": 48,
+    "fps": 16
+  },
+  "nativeCropSpace": [
+    4961,
+    7016
+  ],
+  "nativeCrops": {
+    "native-A-blue": [
+      1700,
+      760,
+      900,
+      900
+    ],
+    "native-A-red": [
+      1250,
+      5300,
+      900,
+      900
+    ],
+    "native-seed-5-orange": [
+      1450,
+      4750,
+      900,
+      900
+    ],
+    "native-seed-9-emerald": [
+      1650,
+      850,
+      900,
+      900
+    ]
+  },
+  "errors": []
+}

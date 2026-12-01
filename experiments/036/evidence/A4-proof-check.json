@@ -1,0 +1,13 @@
+{
+  "file": "experiments/036/evidence/A4-proof-default.png",
+  "width": 2480,
+  "height": 3508,
+  "ppm": [
+    11811,
+    11811,
+    1
+  ],
+  "ppi": 300,
+  "bytes": 10523447,
+  "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+}

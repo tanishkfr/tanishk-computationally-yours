@@ -1,0 +1,30 @@
+{
+  "heroes": [
+    {
+      "name": "hero-A-curated-seed-4",
+      "label": "Vermilion & Cobalt",
+      "gesture": "asymmetric"
+    },
+    {
+      "name": "hero-warm-seed-2",
+      "label": "Generated · Warm Spectral",
+      "gesture": "diagonal"
+    },
+    {
+      "name": "hero-cool-seed-9",
+      "label": "Generated · Cool Spectral",
+      "gesture": "strata"
+    },
+    {
+      "name": "hero-triad-seed-9",
+      "label": "Generated · Emerald Triad",
+      "gesture": "strata"
+    },
+    {
+      "name": "hero-spectrum-seed-9",
+      "label": "Generated · Full Spectrum",
+      "gesture": "strata"
+    }
+  ],
+  "errors": []
+}
