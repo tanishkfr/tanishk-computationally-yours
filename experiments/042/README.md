@@ -1,6 +1,6 @@
-# O / Experiment 042: material language study
+# O / Experiment 042: archived material language research
 
-**Decision for student review:** keep 041 as the approved artwork. The five isolated studies and two stronger pigment/mineral bounds here do not improve the complete work clearly enough to justify a new production renderer. Experiment 042 is a record of the investigation, not a replacement Press. Renderer `039`, its saved identifiers, and the public root Press remain unchanged. No combined treatment or A2 hero was made because no treatment earned adoption.
+**Archived — completed research, not approved for production.** The final decision is to retain experiment 041 as the approved Press candidate with artistic renderer `039` and Genesis. None of the five isolated treatments or two stronger pigment/mineral bounds was adopted. This directory retains its source, comparisons, rejected treatments, and verification evidence as the research record. No combined treatment or A2 hero was made because no treatment earned adoption. The public root Press remains unchanged pending production approval.
 
 The study page uses a copy of 041's renderer and interface. It opens at the exact 041 baseline. The seven material variants are applied only by the local comparison scripts through `uTreatment`; they are not Press controls and are not assigned Artwork IDs. Do not use this study page to save a variant as renderer `039`. The copied `universe.js` and `genesis.js` are byte identical to 041. The untreated Collection A canvas matches SHA-256 `9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8`.
 
@@ -45,4 +45,4 @@ The unchanged 041 [legacy save and link checks](evidence/compat-check.json), [Ge
 
 Serve the repository root at `http://127.0.0.1:8000/`. Then run `node experiments/042/material-audit.mjs`, `node experiments/042/material-study.mjs`, `node experiments/042/strength-study.mjs`, `node experiments/042/review-evidence.mjs`, `node experiments/042/print-proof.mjs`, and `node experiments/042/study-check.mjs`. The Python sheet scripts assemble review images from those captures. The motion script writes local intermediate frames; `ffmpeg` assembles the tracked WebM. Full A4 proof metadata is added by `make-proofs.py`. The same baseline and study scripts can be rerun without changing 041.
 
-The repository's `identity.md` and `manifesto.md` remain student templates. This report does not invent an authored statement. Direct GitHub links to 042 evidence become available when this local commit is pushed with separate authorization.
+The repository's `identity.md` and `manifesto.md` remain student templates. This report does not invent an authored statement. The 042 study and its evidence are preserved on `o/visual-development`.
