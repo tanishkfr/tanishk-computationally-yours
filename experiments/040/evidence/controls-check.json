@@ -1,0 +1,105 @@
+{
+  "compositions": {
+    "asymmetric": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8",
+    "diagonal": "96b3cbe669e070ed3befd13d266928797b865ffaaf175b8c37dbe1cb8e8be5ca",
+    "streams": "f36fa7ca9bedd1fbe39645aa0024f22b49ac4d76e8be4ad9aa24541e92fa6c92",
+    "strata": "c03c36898945b7a11b09c9bcdb7df493febc0593b21f83015dc8d1c3ad0f3198",
+    "cellular": "c1a3c272c60e9ffd98a8dd8d722feff4c819d5c5f04c6cca5a7600dfdda06770"
+  },
+  "parameters": {
+    "regionScale": {
+      "time": 0.52,
+      "min": "0.6",
+      "max": "1.5",
+      "changed": true,
+      "extremesDiffer": true
+    },
+    "dominance": {
+      "time": 0.52,
+      "min": "0.3",
+      "max": "1",
+      "changed": true,
+      "extremesDiffer": true
+    },
+    "richness": {
+      "time": 0.52,
+      "min": "0.4",
+      "max": "1.35",
+      "changed": true,
+      "extremesDiffer": true
+    },
+    "density": {
+      "time": 0.52,
+      "min": "0.2",
+      "max": "1.1",
+      "changed": true,
+      "extremesDiffer": true
+    },
+    "diversity": {
+      "time": 0.52,
+      "min": "0",
+      "max": "1",
+      "changed": true,
+      "extremesDiffer": true
+    },
+    "markScale": {
+      "time": 0.52,
+      "min": "0.6",
+      "max": "1.5",
+      "changed": true,
+      "extremesDiffer": true
+    },
+    "depth": {
+      "time": 0.52,
+      "min": "0",
+      "max": "1.25",
+      "changed": true,
+      "extremesDiffer": true
+    },
+    "attraction": {
+      "time": 0.22,
+      "min": "0.65",
+      "max": "1.35",
+      "changed": true,
+      "extremesDiffer": true
+    },
+    "distortion": {
+      "time": 0.52,
+      "min": "0",
+      "max": "1.5",
+      "changed": true,
+      "extremesDiffer": true
+    },
+    "turbulence": {
+      "time": 0.52,
+      "min": "0",
+      "max": "1.5",
+      "changed": true,
+      "extremesDiffer": true
+    },
+    "destruction": {
+      "time": 0.81,
+      "min": "0",
+      "max": "1.5",
+      "changed": true,
+      "extremesDiffer": true
+    },
+    "memory": {
+      "time": 1,
+      "min": "0",
+      "max": "1.5",
+      "changed": true,
+      "extremesDiffer": true
+    }
+  },
+  "actions": {
+    "newUniverse": "98909",
+    "seedChanged": true,
+    "newPalette": "gen-5",
+    "paletteChanged": true,
+    "newComposition": "streams",
+    "compositionChanged": true
+  },
+  "errors": [],
+  "distinctCompositions": 5
+}

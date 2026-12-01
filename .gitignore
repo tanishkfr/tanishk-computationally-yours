@@ -47,3 +47,6 @@ experiments/025/pass*.png
 
 # Compact 3-second motion study for experiment 036 (under 2 MB).
 !experiments/036/motion-study.mp4
+
+# Full-resolution 040 print files stay local; compact validation sheets are tracked.
+experiments/040/evidence/proofs/
