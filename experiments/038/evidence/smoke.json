@@ -1,0 +1,107 @@
+[
+  {
+    "baselineMatch": true,
+    "baselineHash": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8"
+  },
+  {
+    "width": 1440,
+    "docWidth": 1440,
+    "canvas": [
+      420,
+      594
+    ],
+    "stage": "IV — Everything",
+    "swatches": 6,
+    "config": {
+      "seed": 4,
+      "time": 0.52,
+      "composition": "asymmetric",
+      "harmony": "vermilion-cobalt",
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1
+    },
+    "controlsCollapsed": false,
+    "errors": []
+  },
+  {
+    "thumbnails": 6,
+    "collectionVisible": true
+  },
+  {
+    "presenting": true
+  },
+  {
+    "exportDialog": true,
+    "exportInfo": "420 × 594 pixels · screen resolution · at least 1 MB canvas memory. PNG file size depends on the artwork."
+  },
+  {
+    "width": 390,
+    "docWidth": 390,
+    "canvas": [
+      420,
+      594
+    ],
+    "stage": "IV — Everything",
+    "swatches": 6,
+    "config": {
+      "seed": 4,
+      "time": 0.52,
+      "composition": "asymmetric",
+      "harmony": "vermilion-cobalt",
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1
+    },
+    "controlsCollapsed": true,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "docWidth": 320,
+    "canvas": [
+      420,
+      594
+    ],
+    "stage": "IV — Everything",
+    "swatches": 6,
+    "config": {
+      "seed": 4,
+      "time": 0.52,
+      "composition": "asymmetric",
+      "harmony": "vermilion-cobalt",
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1
+    },
+    "controlsCollapsed": true,
+    "errors": []
+  }
+]
