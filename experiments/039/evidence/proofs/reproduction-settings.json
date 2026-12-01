@@ -1,0 +1,29 @@
+{
+  "rendererVersion": "039",
+  "config": {
+    "seed": 23,
+    "time": 0.81,
+    "composition": "asymmetric",
+    "harmony": "gen-5",
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 0.4,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1
+  },
+  "moments": [
+    0,
+    0.14,
+    0.22,
+    0.52,
+    0.81,
+    1
+  ]
+}

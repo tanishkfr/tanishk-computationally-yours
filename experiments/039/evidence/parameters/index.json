@@ -1,0 +1,50 @@
+{
+  "index": [
+    {
+      "param": "dominance",
+      "time": 0.52,
+      "values": [
+        0.3,
+        0.65,
+        0.74,
+        1
+      ],
+      "worlds": [
+        "collection-A",
+        "seed-14",
+        "seed-23"
+      ]
+    },
+    {
+      "param": "density",
+      "time": 0.52,
+      "values": [
+        0.2,
+        0.65,
+        0.52,
+        1.1
+      ],
+      "worlds": [
+        "collection-A",
+        "seed-14",
+        "seed-23"
+      ]
+    },
+    {
+      "param": "depth",
+      "time": 0.52,
+      "values": [
+        0,
+        0.63,
+        1,
+        1.25
+      ],
+      "worlds": [
+        "collection-A",
+        "seed-14",
+        "seed-23"
+      ]
+    }
+  ],
+  "errors": []
+}
