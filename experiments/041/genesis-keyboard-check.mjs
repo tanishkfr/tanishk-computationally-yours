@@ -1,0 +1,40 @@
+import { chromium } from 'file:///C:/AI%20Workspace/creative/browser/node_modules/playwright/index.mjs';
+import { writeFile } from 'node:fs/promises';
+import assert from 'node:assert/strict';
+
+const browser=await chromium.launch({headless:true,args:['--use-gl=angle','--use-angle=vulkan','--ignore-gpu-blocklist']});
+const result={};
+try {
+  const page=await browser.newPage({viewport:{width:390,height:844}});
+  await page.goto('http://127.0.0.1:8000/experiments/041/');
+  await page.waitForFunction(()=>window.press41?.getGenesis());
+  await page.locator('#controls-toggle').focus();
+  await page.keyboard.press('Enter');
+  assert.equal(await page.locator('#controls-toggle').getAttribute('aria-expanded'),'true');
+  await page.locator('#genesis-mode').focus();
+  await page.keyboard.press('ArrowDown');
+  assert.equal(await page.locator('#genesis-mode').inputValue(),'Moment');
+  await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(()=>document.activeElement.id),'capture-moment');
+  await page.keyboard.press('Enter');
+  await page.waitForFunction(()=>window.press41.getGenesis().mode==='Moment');
+  result.momentByKeyboard=true;
+  await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(()=>document.activeElement.id),'origin-open');
+  await page.keyboard.press('Enter');
+  assert(await page.locator('#origin-dialog').isVisible());
+  await page.keyboard.press('Escape');
+  assert.equal(await page.evaluate(()=>document.activeElement.id),'origin-open');
+  result.dialogKeyboardAndFocus=true;
+  await page.locator('#genesis-mode').focus();
+  await page.keyboard.press('ArrowDown');
+  assert.equal(await page.locator('#genesis-mode').inputValue(),'Daily');
+  await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(()=>document.activeElement.id),'discover-daily');
+  await page.keyboard.press('Enter');
+  await page.waitForFunction(()=>window.press41.getGenesis().mode==='Daily');
+  result.dailyByKeyboard=true;
+  await page.screenshot({path:'experiments/041/evidence/genesis/keyboard-focus-mobile.png',fullPage:true});
+  await writeFile('experiments/041/evidence/genesis/keyboard-check.json',JSON.stringify(result,null,2));
+  console.log(JSON.stringify(result));
+} finally { await browser.close(); }

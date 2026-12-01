@@ -1,0 +1,22 @@
+{
+  "presetReproduction": [
+    "collection-a",
+    "diagonal-1",
+    "nested-6",
+    "strata-14",
+    "currents-23"
+  ],
+  "chapterNavigation": true,
+  "consumption": {
+    "at": 0.81,
+    "percent": 23
+  },
+  "editedMoment": 0.61,
+  "momentShareLink": true,
+  "momentReset": true,
+  "visibleKeyboardFocus": {
+    "tag": "BUTTON",
+    "outlineWidth": "2px",
+    "outlineStyle": "solid"
+  }
+}

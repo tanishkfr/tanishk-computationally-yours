@@ -1,0 +1,310 @@
+{
+  "repeatability": true,
+  "deterministicSeeking": true,
+  "sliderOrderInvariance": true,
+  "seedsVerified": 12,
+  "totalTimelineStates": 612,
+  "distinctSpectralMemoryRings": 12,
+  "extremeChecks": [
+    {
+      "seed": 1,
+      "attraction": 0.65,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 4,
+      "attraction": 0.65,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 14,
+      "attraction": 0.65,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 23,
+      "attraction": 0.65,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 1,
+      "attraction": 1.35,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 4,
+      "attraction": 1.35,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 14,
+      "attraction": 1.35,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 23,
+      "attraction": 1.35,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 1,
+      "distortion": 0,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 4,
+      "distortion": 0,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 14,
+      "distortion": 0,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 23,
+      "distortion": 0,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 1,
+      "distortion": 1.5,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 4,
+      "distortion": 1.5,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 14,
+      "distortion": 1.5,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 23,
+      "distortion": 1.5,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 1,
+      "turbulence": 0,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 4,
+      "turbulence": 0,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 14,
+      "turbulence": 0,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 23,
+      "turbulence": 0,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 1,
+      "turbulence": 1.5,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 4,
+      "turbulence": 1.5,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 14,
+      "turbulence": 1.5,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 23,
+      "turbulence": 1.5,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 1,
+      "depth": 0,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 4,
+      "depth": 0,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 14,
+      "depth": 0,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 23,
+      "depth": 0,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 1,
+      "depth": 1.25,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 4,
+      "depth": 1.25,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 14,
+      "depth": 1.25,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 23,
+      "depth": 1.25,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 1,
+      "density": 0.2,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 4,
+      "density": 0.2,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 14,
+      "density": 0.2,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 23,
+      "density": 0.2,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 1,
+      "density": 1.1,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 4,
+      "density": 1.1,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 14,
+      "density": 1.1,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 23,
+      "density": 1.1,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 1,
+      "dominance": 0.3,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 4,
+      "dominance": 0.3,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 14,
+      "dominance": 0.3,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 23,
+      "dominance": 0.3,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 1,
+      "dominance": 1,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 4,
+      "dominance": 1,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 14,
+      "dominance": 1,
+      "valid": true,
+      "exhausted": true
+    },
+    {
+      "seed": 23,
+      "dominance": 1,
+      "valid": true,
+      "exhausted": true
+    }
+  ],
+  "cornerDarkFailures": 0,
+  "tiledConsistency": {
+    "maxChannelDiff": 32,
+    "meanChannelDiff": 0.0004
+  },
+  "perf": {
+    "renderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+    "isSoftwareGpu": false,
+    "avgFrameMs": 12.87,
+    "drawLoopThroughputFps": 77.7
+  },
+  "errors": []
+}

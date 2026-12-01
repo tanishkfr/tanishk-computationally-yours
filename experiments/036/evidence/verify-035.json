@@ -1,0 +1,20 @@
+{
+  "repeatability": true,
+  "deterministicSeeking": true,
+  "sliderOrderInvariance": true,
+  "seedsVerified": 12,
+  "totalTimelineStates": 612,
+  "distinctSpectralMemoryRings": 12,
+  "cornerDarkFailures": 0,
+  "tiledConsistency": {
+    "maxChannelDiff": 32,
+    "meanChannelDiff": 0.0006
+  },
+  "perf": {
+    "renderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+    "isSoftwareGpu": false,
+    "avgFrameMs": 6.32,
+    "sustainedFps": 158.3
+  },
+  "errors": []
+}

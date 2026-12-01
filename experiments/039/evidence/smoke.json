@@ -1,0 +1,189 @@
+[
+  {
+    "width": 1366,
+    "height": 768,
+    "docWidth": 1366,
+    "canvas": [
+      420,
+      594
+    ],
+    "canvasRect": [
+      281,
+      398,
+      118,
+      516
+    ],
+    "wrapRect": [
+      419,
+      105,
+      524
+    ],
+    "stage": "IV — Everything",
+    "consumed": "2%",
+    "swatches": 6,
+    "config": {
+      "seed": 4,
+      "time": 0.52,
+      "composition": "asymmetric",
+      "harmony": "vermilion-cobalt",
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1
+    },
+    "controlsCollapsed": false,
+    "errors": []
+  },
+  {
+    "baselineMatch": true,
+    "baselineHash": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8"
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "docWidth": 1440,
+    "canvas": [
+      420,
+      594
+    ],
+    "canvasRect": [
+      375,
+      530,
+      118,
+      648
+    ],
+    "wrapRect": [
+      551,
+      105,
+      656
+    ],
+    "stage": "IV — Everything",
+    "consumed": "2%",
+    "swatches": 6,
+    "config": {
+      "seed": 4,
+      "time": 0.52,
+      "composition": "asymmetric",
+      "harmony": "vermilion-cobalt",
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1
+    },
+    "controlsCollapsed": false,
+    "errors": []
+  },
+  {
+    "thumbnails": 6,
+    "collectionVisible": true
+  },
+  {
+    "presenting": true
+  },
+  {
+    "exportDialog": true,
+    "exportInfo": "420 × 594 pixels · screen resolution · at least 1 MB canvas memory. PNG file size depends on the artwork."
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "docWidth": 390,
+    "canvas": [
+      420,
+      594
+    ],
+    "canvasRect": [
+      304,
+      430,
+      157,
+      588
+    ],
+    "wrapRect": [
+      446,
+      145,
+      592
+    ],
+    "stage": "IV — Everything",
+    "consumed": "2%",
+    "swatches": 6,
+    "config": {
+      "seed": 4,
+      "time": 0.52,
+      "composition": "asymmetric",
+      "harmony": "vermilion-cobalt",
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1
+    },
+    "controlsCollapsed": true,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "height": 720,
+    "docWidth": 320,
+    "canvas": [
+      420,
+      594
+    ],
+    "canvasRect": [
+      260,
+      367,
+      152,
+      520
+    ],
+    "wrapRect": [
+      383,
+      140,
+      524
+    ],
+    "stage": "IV — Everything",
+    "consumed": "2%",
+    "swatches": 6,
+    "config": {
+      "seed": 4,
+      "time": 0.52,
+      "composition": "asymmetric",
+      "harmony": "vermilion-cobalt",
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1
+    },
+    "controlsCollapsed": true,
+    "errors": []
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "defaultTime": "0.52",
+  "keyboardFocus": "BUTTON",
+  "aboutKeyboard": true,
+  "sustainedFrames": {
+    "durationMs": 6000,
+    "count": 359,
+    "medianMs": 16.7,
+    "p95Ms": 16.8,
+    "over50Ms": 0
+  },
+  "presentationEscape": true,
+  "highPng": [
+    1260,
+    1782
+  ],
+  "errors": [],
+  "webglFallback": true,
+  "webglFallbackErrors": [],
+  "webglExportDisabled": true
+}

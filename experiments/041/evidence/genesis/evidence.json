@@ -1,0 +1,179 @@
+{
+  "moments": [
+    {
+      "timestampUtc": "2026-12-01T17:18:58.653Z",
+      "seed": 165351,
+      "originId": "d45ff78dff0ce6e170d2cce1aef7fecc69fc9dc608763825e823b3e12a758bd8"
+    },
+    {
+      "timestampUtc": "2026-12-01T17:18:58.948Z",
+      "seed": 840232,
+      "originId": "a43a5a047db284a1b2af0d83583c325feb822d2051f2087e33ce95b6e25e6c2d"
+    },
+    {
+      "timestampUtc": "2026-12-01T17:18:59.230Z",
+      "seed": 138874,
+      "originId": "ebbb9d453830567df257ac3069c77b5e9b7966a36e856f64b8c9107de6760036"
+    },
+    {
+      "timestampUtc": "2026-12-01T17:18:59.500Z",
+      "seed": 305572,
+      "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd"
+    },
+    {
+      "timestampUtc": "2026-12-01T17:18:59.798Z",
+      "seed": 375596,
+      "originId": "fda423655d39dbd5acb1c9f01b394afc9f4f28cf52ad903d2179b6e4af2072e1"
+    },
+    {
+      "timestampUtc": "2026-12-01T17:19:00.081Z",
+      "seed": 710453,
+      "originId": "cacdc163229be5bf6dee5896da80ea63399e554c1944e8d5891f0ae0db4351db"
+    },
+    {
+      "timestampUtc": "2026-12-01T17:19:00.398Z",
+      "seed": 20379,
+      "originId": "f3d7b790a1c3c8c4b65013a97177473d8f41e5d9c6efcd75ae16a623fb1826dd"
+    },
+    {
+      "timestampUtc": "2026-12-01T17:19:00.680Z",
+      "seed": 704252,
+      "originId": "9d8e9fbd83cc4320a24b2141bf8419e23562bc449daf8ab4982373b0a3ff89a5"
+    },
+    {
+      "timestampUtc": "2026-12-01T17:19:00.980Z",
+      "seed": 256246,
+      "originId": "06947ff90a5f877034b41fc3641c0d45731f366357918994ecf6050469af6032"
+    },
+    {
+      "timestampUtc": "2026-12-01T17:19:01.281Z",
+      "seed": 66369,
+      "originId": "01010bfe69dc8e5927cabbfd8c7840361322eee6b0d075b055388282eab73d80"
+    },
+    {
+      "timestampUtc": "2026-12-01T17:19:01.581Z",
+      "seed": 39236,
+      "originId": "5d95eae5b748b37dab2518fae30069d5c0e3c254b8478d5888ae7eeb4e3546c0"
+    },
+    {
+      "timestampUtc": "2026-12-01T17:19:01.864Z",
+      "seed": 839347,
+      "originId": "45ce1ac578baad0a6d814ed9e8353d9b821c71366b87d5fd134a61417cbf55db"
+    }
+  ],
+  "daily": [
+    {
+      "dateUtc": "2026-11-27",
+      "seed": 832442,
+      "originId": "8d89f824d807a764c6b007af813cc99077d3fa4ece2a5d055dda4919f090e5b5"
+    },
+    {
+      "dateUtc": "2026-11-28",
+      "seed": 319178,
+      "originId": "24791049d75ae2b0f21c98037603386047e31c696b20045c10c31f10e5c8452f"
+    },
+    {
+      "dateUtc": "2026-11-29",
+      "seed": 931704,
+      "originId": "20c2e8faac4f1207281d9b4406b5c73a77f4768ce97d3347cea480732fd9ded8"
+    },
+    {
+      "dateUtc": "2026-11-30",
+      "seed": 968840,
+      "originId": "10dc26804274303c98de3fc1899a9a37a5b1dc922605d7b6bd1c00b886501075"
+    },
+    {
+      "dateUtc": "2026-12-01",
+      "seed": 733556,
+      "originId": "32f6024d89b12c407da44827baba7b4496f6096d6dd6b1d4680232ff113b064d"
+    },
+    {
+      "dateUtc": "2026-12-02",
+      "seed": 718487,
+      "originId": "783be32107798bd414991ef7842d690ee014edf9ad56c42d75acc39dee06d8ae"
+    },
+    {
+      "dateUtc": "2026-12-03",
+      "seed": 401552,
+      "originId": "b653986088cab41aa0074b7ca511a195607d875f707545875698ea9dd203d6b0"
+    }
+  ],
+  "lunar": [
+    {
+      "timestampUtc": "2024-04-08T18:21:00.000Z",
+      "phase": 0,
+      "diversity": 0.57,
+      "seed": 4
+    },
+    {
+      "timestampUtc": "2024-04-12T10:56:30.359Z",
+      "phase": 0.125,
+      "diversity": 0.53,
+      "seed": 4
+    },
+    {
+      "timestampUtc": "2024-04-16T03:32:00.719Z",
+      "phase": 0.25,
+      "diversity": 0.45,
+      "seed": 4
+    },
+    {
+      "timestampUtc": "2024-04-19T20:07:31.078Z",
+      "phase": 0.375,
+      "diversity": 0.37,
+      "seed": 4
+    },
+    {
+      "timestampUtc": "2024-04-23T12:43:01.438Z",
+      "phase": 0.5,
+      "diversity": 0.33,
+      "seed": 4
+    },
+    {
+      "timestampUtc": "2024-04-27T05:18:31.798Z",
+      "phase": 0.625,
+      "diversity": 0.37,
+      "seed": 4
+    },
+    {
+      "timestampUtc": "2024-04-30T21:54:02.157Z",
+      "phase": 0.75,
+      "diversity": 0.45,
+      "seed": 4
+    },
+    {
+      "timestampUtc": "2024-05-04T14:29:32.517Z",
+      "phase": 0.875,
+      "diversity": 0.53,
+      "seed": 4
+    }
+  ],
+  "collections": [
+    {
+      "name": "moment-01",
+      "originId": "d45ff78dff0ce6e170d2cce1aef7fecc69fc9dc608763825e823b3e12a758bd8",
+      "zip": "collection-moment-01.zip"
+    },
+    {
+      "name": "moment-07",
+      "originId": "f3d7b790a1c3c8c4b65013a97177473d8f41e5d9c6efcd75ae16a623fb1826dd",
+      "zip": "collection-moment-07.zip"
+    },
+    {
+      "name": "daily-2026-11-30",
+      "originId": "10dc26804274303c98de3fc1899a9a37a5b1dc922605d7b6bd1c00b886501075",
+      "zip": "collection-daily-2026-11-30.zip"
+    }
+  ],
+  "timeZones": [
+    {
+      "zone": "Asia/Kolkata",
+      "originId": "32f6024d89b12c407da44827baba7b4496f6096d6dd6b1d4680232ff113b064d"
+    },
+    {
+      "zone": "America/Los_Angeles",
+      "originId": "32f6024d89b12c407da44827baba7b4496f6096d6dd6b1d4680232ff113b064d"
+    }
+  ],
+  "errors": []
+}

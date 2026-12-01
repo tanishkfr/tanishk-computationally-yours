@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>O — The Universe Press</title>
+  <meta name="description" content="Shape one finite universe and curate six moments as prints.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2309090b'/%3E%3Ccircle cx='16' cy='16' r='12' fill='none' stroke='%23f0ede5' stroke-width='1.5'/%3E%3Ccircle cx='16' cy='16' r='5' fill='none' stroke='%23aaa9ae'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./press.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="identity"><span class="o-mark" aria-hidden="true"></span><div><h1>O</h1><p>The Universe Press</p></div></div>
+    <nav class="top-actions" aria-label="Main actions">
+      <button id="about-open" type="button" class="quiet">About</button>
+      <button id="present" type="button" class="quiet">Present</button>
+      <button id="export-open" type="button" class="header-export">Export ↗</button>
+    </nav>
+  </header>
+  <main class="press-layout">
+    <aside class="controls" aria-label="Artwork controls">
+      <button id="controls-toggle" type="button" aria-expanded="false" aria-controls="control-body">Shape this universe <span aria-hidden="true">+</span></button>
+      <nav class="control-nav" aria-label="Control groups"><button type="button" data-target="universe-heading" aria-pressed="true">Universe</button><button type="button" data-target="spectrum-heading" aria-pressed="false">Spectrum</button><button type="button" data-target="material-heading" aria-pressed="false">Material</button><button type="button" data-target="gravity-heading" aria-pressed="false">Gravity</button></nav>
+      <div id="control-body" class="control-body">
+        <div class="preset-block"><label for="preset">Starting point</label><select id="preset"><option value="">Custom settings</option><option value="collection-a">Collection A</option><option value="diagonal-1">Solar emerald</option><option value="nested-6">Full spectrum</option><option value="strata-14">Emerald triad</option><option value="currents-23">Warm split</option></select></div>
+        <section class="control-group" aria-labelledby="universe-heading">
+          <h2 id="universe-heading"><span>01</span> Universe</h2>
+          <div class="genesis-picker">
+            <label for="genesis-mode">Genesis method</label>
+            <select id="genesis-mode"><option value="Manual">Manual</option><option value="Moment">Moment</option><option value="Daily">Daily</option></select>
+            <div id="genesis-manual"><div class="field"><label for="seed">Seed</label><div class="seed-row"><input id="seed" type="number" min="1" max="999999" step="1" value="4"><button id="seed-rand" type="button">New universe</button></div><p class="field-note">A new starting arrangement of matter.</p></div></div>
+            <div id="genesis-moment" class="genesis-action" hidden><p>A universe born in this moment.</p><button id="capture-moment" type="button">Capture this moment</button><span>UTC time is fixed when you capture.</span></div>
+            <div id="genesis-daily" class="genesis-action" hidden><p>One day. One origin.</p><button id="discover-daily" type="button">Discover today's universe</button><span>The date is read in UTC when you choose.</span></div>
+            <p id="genesis-current" class="genesis-current">Current origin: Manual</p>
+            <button id="origin-open" class="text-action" type="button">View origin record ↗</button>
+          </div>
+          <div class="field"><label for="composition">Composition</label><select id="composition"><option value="auto">Seeded choice</option><option value="asymmetric">Asymmetric collapse</option><option value="diagonal">Diagonal current</option><option value="streams">Intersecting currents</option><option value="strata">Layered strata</option><option value="cellular">Nested formations</option></select><p class="field-note">Changes the large shapes around O.</p><button id="composition-rand" type="button" class="text-action">Change composition ↗</button></div>
+          <details class="advanced"><summary>More universe control</summary><div class="field"><label for="regionScale">Colour region scale <output id="regionScaleValue" for="regionScale">1.08</output></label><input id="regionScale" type="range" min="0.6" max="1.5" step="0.01" value="1.08"><p class="field-note">From smaller meetings to broad territories.</p></div></details>
+        </section>
+        <section class="control-group" aria-labelledby="spectrum-heading">
+          <h2 id="spectrum-heading"><span>02</span> Spectrum</h2>
+          <div class="field"><label for="harmony">Colour harmony</label><select id="harmony"><option value="auto">Seeded harmony</option><option value="vermilion-cobalt">Vermilion &amp; cobalt</option><option value="emerald-ultramarine">Emerald &amp; ultramarine</option><option value="solar-violet">Solar &amp; violet</option><option value="spectral-balanced">Harmonic spectrum</option><option value="full-spectrum">Full spectrum</option><optgroup label="Generated families"><option value="gen-0">Warm split</option><option value="gen-1">Cool split</option><option value="gen-2">Triadic mineral</option><option value="gen-3">Solar emerald</option><option value="gen-4">Full spectrum variation</option><option value="gen-5">Cool spectral</option><option value="gen-6">Warm spectral</option><option value="gen-7">Emerald triad</option></optgroup></select><button id="palette-rand" type="button" class="text-action">New palette ↗</button></div>
+          <div class="field"><label for="dominance">Colour balance <output id="dominanceValue" for="dominance">0.74</output></label><input id="dominance" type="range" min="0.3" max="1" step="0.01" value="0.74"><p class="field-note">Balanced territories to a leading colour family.</p></div>
+          <div class="field"><label for="richness">Colour intensity <output id="richnessValue" for="richness">1.00</output></label><input id="richness" type="range" min="0.4" max="1.35" step="0.01" value="1"><p class="field-note">Strength of pigment, not the number of colours.</p></div>
+        </section>
+        <section class="control-group" aria-labelledby="material-heading"><h2 id="material-heading"><span>03</span> Material</h2>
+          <div class="field"><label for="density">Texture complexity <output id="densityValue" for="density">0.52</output></label><input id="density" type="range" min="0.2" max="1.1" step="0.01" value="0.52"><p class="field-note">Quiet pigment to intricate surfaces. See Everything.</p><button type="button" class="chapter-shortcut" data-chapter="3">View at Everything ↗</button></div>
+          <div class="field"><label for="diversity">Material diversity <output id="diversityValue" for="diversity">0.45</output></label><input id="diversity" type="range" min="0" max="1" step="0.01" value="0.45"><p class="field-note">A limited or varied family of surfaces.</p></div>
+          <details class="advanced"><summary>Inspect material scale</summary><div class="field"><label for="markScale">Texture scale <output id="markScaleValue" for="markScale">1.00</output></label><input id="markScale" type="range" min="0.6" max="1.5" step="0.01" value="1"><p class="field-note">Most visible in print-size details.</p></div></details>
+        </section>
+        <section class="control-group" aria-labelledby="gravity-heading"><h2 id="gravity-heading"><span>04</span> Gravity</h2>
+          <div class="field"><label for="depth">Gravitational perspective <output id="depthValue" for="depth">1.00</output></label><input id="depth" type="range" min="0" max="1.25" step="0.01" value="1"><p class="field-note">Flatter field to a deeper descent.</p></div>
+          <details class="advanced"><summary>Movement, collapse &amp; memory</summary>
+          <div class="field"><label for="attraction">Attraction <output id="attractionValue" for="attraction">1.00</output></label><input id="attraction" type="range" min="0.65" max="1.35" step="0.01" value="1"><p class="field-note">How strongly matter travels inward.</p><button type="button" class="chapter-shortcut" data-chapter="2">View at Attraction ↗</button></div>
+          <div class="field"><label for="distortion">Angular distortion <output id="distortionValue" for="distortion">1.05</output></label><input id="distortion" type="range" min="0" max="1.5" step="0.01" value="1.05"><p class="field-note">Straight descent to curved currents.</p></div>
+          <div class="field"><label for="turbulence">Turbulence <output id="turbulenceValue" for="turbulence">1.00</output></label><input id="turbulence" type="range" min="0" max="1.5" step="0.01" value="1"><p class="field-note">Calm movement to irregular flow.</p></div>
+          <div class="field"><label for="destruction">Collapse breakup <output id="destructionValue" for="destruction">1.00</output></label><input id="destruction" type="range" min="0" max="1.5" step="0.01" value="1"><p class="field-note">How matter breaks late in the story.</p><button type="button" class="chapter-shortcut" data-chapter="4">View at Consumption ↗</button></div>
+          <div class="field"><label for="memory">Spectral memory <output id="memoryValue" for="memory">1.00</output></label><input id="memory" type="range" min="0" max="1.5" step="0.01" value="1"><p class="field-note">The last colour held at O's edge.</p><button type="button" class="chapter-shortcut" data-chapter="5">View at Nothing ↗</button></div>
+          </details>
+        </section>
+        <details class="technical"><summary>Technical details</summary><p id="ledger"></p><p id="renderer-details"></p><p><a href="../../index.html">Open the SVG Press</a> for plotter strokes.</p></details>
+      </div>
+      <div class="control-footer"><button id="reset" type="button">Reset</button><button id="save-open" type="button">Save universe</button></div>
+    </aside>
+    <section class="workspace" aria-label="Artwork workspace">
+      <div class="workspace-top"><div class="view-tabs" role="group" aria-label="View"><button id="single-tab" class="active" type="button" aria-pressed="true">Single artwork</button><button id="collection-tab" type="button" aria-pressed="false">Six-print collection</button></div><div class="view-tools"><button id="fit" type="button">Fit</button><button id="detail" type="button" aria-pressed="false">Inspect detail</button></div></div>
+      <div id="single-view" class="single-view"><div class="artwrap"><canvas id="art" width="420" height="594" role="img" aria-label="Generated artwork: coloured matter around O"></canvas><p id="canvas-fallback" role="alert" hidden>This browser could not render the raster artwork. Try a browser with WebGL2 and hardware graphics enabled. <a href="../../index.html">Open the SVG Press</a>.</p></div></div>
+      <div id="collection-view" class="collection-view collection-overview" hidden><div class="collection-heading"><div><span class="eyebrow">One universe · six moments</span><h2>Collection</h2></div><div class="collection-tools" role="group" aria-label="Collection layout"><button id="overview-mode" type="button" aria-pressed="true">Overview</button><button id="detail-mode" type="button" aria-pressed="false">Detail &amp; edit</button><button id="moments-reset" type="button">Restore moments</button></div></div><div id="collection-grid" class="collection-grid"></div></div>
+      <section class="timeline" aria-labelledby="timeline-heading"><div class="timeline-title"><div><span class="eyebrow">One universe · <span id="seed-caption">Seed 04</span></span><h2 id="timeline-heading">Time <span id="stage-label">IV — Everything</span></h2><span id="art-stage" class="visually-hidden">IV — Everything</span></div><output id="timeValue" for="time">0.52</output></div><div class="transport"><button id="restart" type="button" aria-label="Restart from Existence">↺</button><button id="play" type="button" aria-label="Play timeline">Play</button><label class="visually-hidden" for="time">Seek through time</label><input id="time" type="range" min="0" max="1" step="0.001" value="0.52"></div><div id="chapters" class="chapters" role="group" aria-label="Selected print moments; jump to a chapter"></div></section>
+      <div class="workspace-bottom"><div class="palette-readout"><span class="eyebrow">Pigments in this universe</span><div id="palette-swatches" class="swatches"></div></div><div class="consumption"><span>Material consumed</span><progress id="consumption-progress" max="100" value="0" aria-label="Material consumed"></progress><output id="consumption-value" for="consumption-progress">0%</output></div><div class="world-readout"><span id="harmony-caption"></span><span id="composition-caption"></span></div></div>
+      <p id="live-status" class="visually-hidden" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <button id="exit-present" type="button" hidden>Exit presentation · Esc</button>
+  <dialog id="about-dialog" class="dialog"><form method="dialog"><button class="dialog-close" aria-label="Close about">×</button></form><span class="eyebrow">About the Press</span><h2>One universe.<br>Six moments.</h2><p>Set a seed and shape the movement of a finite inventory of matter around O. Move through time to see what remains, then select six moments to inspect and print.</p><p>This Press shows a designed behaviour, not a physical simulation. The separate <a href="../../index.html">SVG Press</a> makes plotter strokes.</p></dialog>
+  <dialog id="save-dialog" class="dialog"><form id="save-form"><button class="dialog-close" type="button" data-close="save-dialog" aria-label="Close save dialog">×</button><span class="eyebrow">Local collection</span><h2>Keep this universe</h2><label for="save-name">Name</label><input id="save-name" maxlength="80" value="Untitled universe"><p class="small">Saved in this browser with all settings and six print moments.</p><button type="submit" class="primary">Save</button></form><p id="save-status" role="status" aria-live="polite"></p><h3>Saved here</h3><div id="saved-list"></div><button id="settings-export" type="button">Download settings JSON</button><label class="import-label" for="settings-import">Import settings JSON</label><input id="settings-import" type="file" accept="application/json,.json"></dialog>
+  <dialog id="origin-dialog" class="dialog origin-dialog"><form method="dialog"><button class="dialog-close" aria-label="Close origin record">×</button></form><span class="eyebrow">O — Origin Record</span><h2>A recorded beginning</h2><dl id="origin-summary"></dl><button id="origin-copy" type="button">Copy complete record</button><p id="origin-copy-status" class="small" role="status" aria-live="polite"></p><details><summary>Complete reproduction data</summary><pre id="origin-json"></pre></details><p class="small">This record describes a reproducible configuration. It does not establish ownership or guarantee identical pixels on every device.</p></dialog>
+  <dialog id="export-dialog" class="dialog export-dialog"><form method="dialog"><button class="dialog-close" aria-label="Close export dialog">×</button></form><span class="eyebrow">Native raster output</span><h2>Export artwork</h2><label for="export-scope">Selection</label><select id="export-scope"><option value="single">Current artwork</option><option value="collection">All six collection moments</option></select><label for="export-size">Size</label><select id="export-size"><option value="review">Review · 420 × 594 px</option><option value="high">High resolution · 1260 × 1782 px</option><option value="a4">A4 · 2480 × 3508 px</option><option value="a2">A2 · 4961 × 7016 px</option></select><p id="export-info" class="small"></p><button id="download" class="primary" type="button">Download PNG</button><button id="download-reproduction" type="button">Download reproduction JSON</button><p id="export-status" role="status" aria-live="polite"></p><p class="small">The PNG contains only artwork. Download its reproduction record separately. A4 and A2 carry 300 PPI metadata. Physical colour and paper results require a print test.</p></dialog>
+  <script type="module" src="./boot-visual.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+{
+  "files": [
+    "01-existence.png",
+    "02-desire.png",
+    "03-attraction.png",
+    "04-everything.png",
+    "05-consumption.png",
+    "06-nothing.png",
+    "reproduction-settings.json"
+  ],
+  "pngDimensions": [
+    [
+      420,
+      594
+    ],
+    [
+      420,
+      594
+    ],
+    [
+      420,
+      594
+    ],
+    [
+      420,
+      594
+    ],
+    [
+      420,
+      594
+    ],
+    [
+      420,
+      594
+    ]
+  ],
+  "settingsPresent": true,
+  "badFile": null
+}

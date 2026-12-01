@@ -1,0 +1,306 @@
+{
+  "a4": {
+    "archiveBytes": 31014954,
+    "files": [
+      "01-existence.png",
+      "02-desire.png",
+      "03-attraction.png",
+      "04-everything.png",
+      "05-consumption.png",
+      "06-nothing.png",
+      "reproduction-settings.json"
+    ],
+    "settings": {
+      "rendererVersion": "039",
+      "config": {
+        "seed": 4,
+        "time": 0.52,
+        "composition": "asymmetric",
+        "harmony": "vermilion-cobalt",
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1
+      },
+      "moments": [
+        0,
+        0.14,
+        0.22,
+        0.52,
+        0.81,
+        1
+      ]
+    },
+    "entries": [
+      {
+        "name": "01-existence.png",
+        "dimensions": [
+          2480,
+          3508
+        ],
+        "bitDepth": 8,
+        "pngColorType": 6,
+        "mode": "RGBA",
+        "embeddedColorProfile": false,
+        "pixelsPerMeter": [
+          11811,
+          11811
+        ],
+        "nearestPreview": "existence",
+        "meanDifference": 0.01,
+        "byteSize": 232670
+      },
+      {
+        "name": "02-desire.png",
+        "dimensions": [
+          2480,
+          3508
+        ],
+        "bitDepth": 8,
+        "pngColorType": 6,
+        "mode": "RGBA",
+        "embeddedColorProfile": false,
+        "pixelsPerMeter": [
+          11811,
+          11811
+        ],
+        "nearestPreview": "desire",
+        "meanDifference": 0.95,
+        "byteSize": 2138818
+      },
+      {
+        "name": "03-attraction.png",
+        "dimensions": [
+          2480,
+          3508
+        ],
+        "bitDepth": 8,
+        "pngColorType": 6,
+        "mode": "RGBA",
+        "embeddedColorProfile": false,
+        "pixelsPerMeter": [
+          11811,
+          11811
+        ],
+        "nearestPreview": "attraction",
+        "meanDifference": 5.65,
+        "byteSize": 8255079
+      },
+      {
+        "name": "04-everything.png",
+        "dimensions": [
+          2480,
+          3508
+        ],
+        "bitDepth": 8,
+        "pngColorType": 6,
+        "mode": "RGBA",
+        "embeddedColorProfile": false,
+        "pixelsPerMeter": [
+          11811,
+          11811
+        ],
+        "nearestPreview": "everything",
+        "meanDifference": 1.62,
+        "byteSize": 10341416
+      },
+      {
+        "name": "05-consumption.png",
+        "dimensions": [
+          2480,
+          3508
+        ],
+        "bitDepth": 8,
+        "pngColorType": 6,
+        "mode": "RGBA",
+        "embeddedColorProfile": false,
+        "pixelsPerMeter": [
+          11811,
+          11811
+        ],
+        "nearestPreview": "consumption",
+        "meanDifference": 6.99,
+        "byteSize": 9603562
+      },
+      {
+        "name": "06-nothing.png",
+        "dimensions": [
+          2480,
+          3508
+        ],
+        "bitDepth": 8,
+        "pngColorType": 6,
+        "mode": "RGBA",
+        "embeddedColorProfile": false,
+        "pixelsPerMeter": [
+          11811,
+          11811
+        ],
+        "nearestPreview": "nothing",
+        "meanDifference": 0.08,
+        "byteSize": 442139
+      }
+    ],
+    "archiveCorruption": null
+  },
+  "a2": {
+    "archiveBytes": 94428581,
+    "files": [
+      "01-existence.png",
+      "02-desire.png",
+      "03-attraction.png",
+      "04-everything.png",
+      "05-consumption.png",
+      "06-nothing.png",
+      "reproduction-settings.json"
+    ],
+    "settings": {
+      "rendererVersion": "039",
+      "config": {
+        "seed": 4,
+        "time": 0.52,
+        "composition": "asymmetric",
+        "harmony": "vermilion-cobalt",
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1
+      },
+      "moments": [
+        0,
+        0.14,
+        0.22,
+        0.52,
+        0.81,
+        1
+      ]
+    },
+    "entries": [
+      {
+        "name": "01-existence.png",
+        "dimensions": [
+          4961,
+          7016
+        ],
+        "bitDepth": 8,
+        "pngColorType": 6,
+        "mode": "RGBA",
+        "embeddedColorProfile": false,
+        "pixelsPerMeter": [
+          11811,
+          11811
+        ],
+        "nearestPreview": "existence",
+        "meanDifference": 0.01,
+        "byteSize": 833342
+      },
+      {
+        "name": "02-desire.png",
+        "dimensions": [
+          4961,
+          7016
+        ],
+        "bitDepth": 8,
+        "pngColorType": 6,
+        "mode": "RGBA",
+        "embeddedColorProfile": false,
+        "pixelsPerMeter": [
+          11811,
+          11811
+        ],
+        "nearestPreview": "desire",
+        "meanDifference": 0.95,
+        "byteSize": 6746194
+      },
+      {
+        "name": "03-attraction.png",
+        "dimensions": [
+          4961,
+          7016
+        ],
+        "bitDepth": 8,
+        "pngColorType": 6,
+        "mode": "RGBA",
+        "embeddedColorProfile": false,
+        "pixelsPerMeter": [
+          11811,
+          11811
+        ],
+        "nearestPreview": "attraction",
+        "meanDifference": 5.65,
+        "byteSize": 25332880
+      },
+      {
+        "name": "04-everything.png",
+        "dimensions": [
+          4961,
+          7016
+        ],
+        "bitDepth": 8,
+        "pngColorType": 6,
+        "mode": "RGBA",
+        "embeddedColorProfile": false,
+        "pixelsPerMeter": [
+          11811,
+          11811
+        ],
+        "nearestPreview": "everything",
+        "meanDifference": 1.61,
+        "byteSize": 30480041
+      },
+      {
+        "name": "05-consumption.png",
+        "dimensions": [
+          4961,
+          7016
+        ],
+        "bitDepth": 8,
+        "pngColorType": 6,
+        "mode": "RGBA",
+        "embeddedColorProfile": false,
+        "pixelsPerMeter": [
+          11811,
+          11811
+        ],
+        "nearestPreview": "consumption",
+        "meanDifference": 6.99,
+        "byteSize": 29532650
+      },
+      {
+        "name": "06-nothing.png",
+        "dimensions": [
+          4961,
+          7016
+        ],
+        "bitDepth": 8,
+        "pngColorType": 6,
+        "mode": "RGBA",
+        "embeddedColorProfile": false,
+        "pixelsPerMeter": [
+          11811,
+          11811
+        ],
+        "nearestPreview": "nothing",
+        "meanDifference": 0.08,
+        "byteSize": 1502204
+      }
+    ],
+    "archiveCorruption": null
+  }
+}

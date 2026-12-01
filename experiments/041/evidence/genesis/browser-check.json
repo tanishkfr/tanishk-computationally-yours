@@ -1,0 +1,18 @@
+{
+  "baseline": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8",
+  "moment": {
+    "originId": "6026cfa0ecd123d2c3de57d7ec6c86512694368f599553a0e7328e74232649d9",
+    "timestampUtc": "2026-12-01T17:29:42.541Z",
+    "seed": 696556
+  },
+  "adjustedOriginStable": true,
+  "daily": {
+    "originId": "32f6024d89b12c407da44827baba7b4496f6096d6dd6b1d4680232ff113b064d",
+    "dateUtc": "2026-12-01",
+    "seed": 733556
+  },
+  "reproductionDownloaded": true,
+  "shareRestored": true,
+  "saved": true,
+  "errors": []
+}

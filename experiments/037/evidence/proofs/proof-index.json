@@ -1,0 +1,129 @@
+{
+  "results": [
+    {
+      "name": "A4-collection-A",
+      "file": "experiments/037/evidence/proofs/A4-collection-A.png",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 4,
+        "composition": "asymmetric",
+        "harmony": "vermilion-cobalt"
+      },
+      "width": 2480,
+      "height": 3508,
+      "ppm": [
+        11811,
+        11811,
+        1
+      ],
+      "ppi": 300,
+      "bytes": 10262622
+    },
+    {
+      "name": "A4-contrasting-seed-14",
+      "file": "experiments/037/evidence/proofs/A4-contrasting-seed-14.png",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "composition": "auto",
+        "harmony": "auto",
+        "seed": 14
+      },
+      "width": 2480,
+      "height": 3508,
+      "ppm": [
+        11811,
+        11811,
+        1
+      ],
+      "ppi": 300,
+      "bytes": 10886170
+    },
+    {
+      "name": "A4-opening-void",
+      "file": "experiments/037/evidence/proofs/A4-opening-void.png",
+      "config": {
+        "time": 0,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 4,
+        "composition": "asymmetric",
+        "harmony": "vermilion-cobalt"
+      },
+      "width": 2480,
+      "height": 3508,
+      "ppm": [
+        11811,
+        11811,
+        1
+      ],
+      "ppi": 300,
+      "bytes": 232670
+    },
+    {
+      "name": "A4-spectral-halo",
+      "file": "experiments/037/evidence/proofs/A4-spectral-halo.png",
+      "config": {
+        "time": 1,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 4,
+        "composition": "asymmetric",
+        "harmony": "vermilion-cobalt"
+      },
+      "width": 2480,
+      "height": 3508,
+      "ppm": [
+        11811,
+        11811,
+        1
+      ],
+      "ppi": 300,
+      "bytes": 442139
+    }
+  ],
+  "errors": []
+}

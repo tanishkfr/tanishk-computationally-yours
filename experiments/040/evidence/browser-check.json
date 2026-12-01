@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Chrome",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "webgl2Rendered": true,
+    "fallbackVisible": false,
+    "exportDisabled": false,
+    "documentWidth": 1366,
+    "viewportWidth": 1366,
+    "renderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+    "collectionImages": 6,
+    "errors": []
+  },
+  {
+    "name": "Edge",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "webgl2Rendered": true,
+    "fallbackVisible": false,
+    "exportDisabled": false,
+    "documentWidth": 1366,
+    "viewportWidth": 1366,
+    "renderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+    "collectionImages": 6,
+    "errors": []
+  },
+  {
+    "name": "Firefox",
+    "launchOrLoadError": "Installed Firefox binary is incompatible with this Playwright runner (download protocol mismatch).",
+    "state": null,
+    "errors": []
+  },
+  {
+    "name": "WebKit",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+    "webgl2Rendered": false,
+    "fallbackVisible": true,
+    "exportDisabled": true,
+    "documentWidth": 1366,
+    "viewportWidth": 1366,
+    "renderer": null,
+    "fallbackLinkWorks": true,
+    "errors": []
+  }
+]

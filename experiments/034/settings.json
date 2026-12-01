@@ -1,0 +1,157 @@
+{
+  "experiment": "034",
+  "title": "O — Chromatic Materiality",
+  "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+  "isSoftwareGpu": false,
+  "primaryHero": {
+    "seed": 4,
+    "time": 0.52,
+    "composition": "asymmetric",
+    "harmony": "vermilion-cobalt",
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 1,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1
+  },
+  "refinedHeroes": [
+    {
+      "label": "Refined Seed 4 · Vermilion & Cobalt",
+      "config": {
+        "seed": 4,
+        "time": 0.52,
+        "composition": "asymmetric",
+        "harmony": "vermilion-cobalt",
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1
+      }
+    },
+    {
+      "label": "Refined Seed 11 · Solar & Violet",
+      "config": {
+        "seed": 11,
+        "time": 0.52,
+        "composition": "asymmetric",
+        "harmony": "solar-violet",
+        "regionScale": 1.1,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.5,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1
+      }
+    },
+    {
+      "label": "Refined Seed 9 · Harmonic Spectrum",
+      "config": {
+        "seed": 9,
+        "time": 0.52,
+        "composition": "strata",
+        "harmony": "spectral-balanced",
+        "regionScale": 1.12,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1
+      }
+    }
+  ],
+  "narrativeLedgers": [
+    {
+      "roman": "I",
+      "name": "Existence",
+      "t": 0,
+      "total": 24272,
+      "active": 0,
+      "consumed": 0,
+      "waiting": 24272,
+      "horizon": 22,
+      "consumedPct": 0
+    },
+    {
+      "roman": "II",
+      "name": "Desire",
+      "t": 0.14,
+      "total": 24272,
+      "active": 1114,
+      "consumed": 2,
+      "waiting": 23156,
+      "horizon": 22.01,
+      "consumedPct": 0
+    },
+    {
+      "roman": "III",
+      "name": "Attraction",
+      "t": 0.22,
+      "total": 24272,
+      "active": 8418,
+      "consumed": 34,
+      "waiting": 15820,
+      "horizon": 22.1,
+      "consumedPct": 0.1
+    },
+    {
+      "roman": "IV",
+      "name": "Everything",
+      "t": 0.52,
+      "total": 24272,
+      "active": 23850,
+      "consumed": 422,
+      "waiting": 0,
+      "horizon": 23.45,
+      "consumedPct": 1.7
+    },
+    {
+      "roman": "V",
+      "name": "Consumption",
+      "t": 0.81,
+      "total": 24272,
+      "active": 18581,
+      "consumed": 5691,
+      "waiting": 0,
+      "horizon": 44.24,
+      "consumedPct": 23.4
+    },
+    {
+      "roman": "VI",
+      "name": "Nothing",
+      "t": 1,
+      "total": 24272,
+      "active": 0,
+      "consumed": 24272,
+      "waiting": 0,
+      "horizon": 124,
+      "consumedPct": 100
+    }
+  ]
+}

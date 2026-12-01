@@ -1,0 +1,76 @@
+{
+  "size": "a2",
+  "download": "O_seed-4_six-prints_a2.zip",
+  "seconds": 11.5,
+  "previewRestored": true,
+  "previewHash": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8",
+  "progress": [
+    {
+      "time": 3024.39999999851,
+      "text": "Rendering 1 of 6: Existence…"
+    },
+    {
+      "time": 3599.2000000029802,
+      "text": "Rendering 2 of 6: Desire…"
+    },
+    {
+      "time": 4186.30000000447,
+      "text": "Rendering 3 of 6: Attraction…"
+    },
+    {
+      "time": 5439.30000000447,
+      "text": "Rendering 4 of 6: Everything…"
+    },
+    {
+      "time": 6924.10000000149,
+      "text": "Rendering 5 of 6: Consumption…"
+    },
+    {
+      "time": 8649.80000000447,
+      "text": "Rendering 6 of 6: Nothing…"
+    },
+    {
+      "time": 9056.30000000447,
+      "text": "Packaging six prints…"
+    },
+    {
+      "time": 13993.60000000149,
+      "text": "Six prints and settings saved."
+    }
+  ],
+  "memory": [
+    {
+      "time": 1796138492076,
+      "jsHeapMB": 16,
+      "browserWorkingSetMB": 382
+    },
+    {
+      "time": 1796138496632,
+      "jsHeapMB": 41,
+      "browserWorkingSetMB": 1010
+    },
+    {
+      "time": 1796138498966,
+      "jsHeapMB": 70,
+      "browserWorkingSetMB": 912
+    },
+    {
+      "time": 1796138505009,
+      "jsHeapMB": 104,
+      "browserWorkingSetMB": 878
+    },
+    {
+      "time": 1796138505027,
+      "jsHeapMB": 104,
+      "browserWorkingSetMB": 878
+    },
+    {
+      "time": 1796138505582,
+      "jsHeapMB": 104,
+      "browserWorkingSetMB": 878
+    }
+  ],
+  "peakBrowserWorkingSetMB": 1010,
+  "peakJSHeapMB": 104,
+  "errors": []
+}

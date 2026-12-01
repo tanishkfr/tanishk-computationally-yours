@@ -1,0 +1,61 @@
+{
+  "size": "a4",
+  "download": "O_seed-4_six-prints_a4.zip",
+  "seconds": 4.4,
+  "previewRestored": true,
+  "previewHash": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8",
+  "progress": [
+    {
+      "time": 3280.2999999970198,
+      "text": "Rendering 1 of 6: Existence…"
+    },
+    {
+      "time": 3553.10000000149,
+      "text": "Rendering 2 of 6: Desire…"
+    },
+    {
+      "time": 3788.10000000149,
+      "text": "Rendering 3 of 6: Attraction…"
+    },
+    {
+      "time": 4280.29999999702,
+      "text": "Rendering 4 of 6: Everything…"
+    },
+    {
+      "time": 4848.5,
+      "text": "Rendering 5 of 6: Consumption…"
+    },
+    {
+      "time": 5417.39999999851,
+      "text": "Rendering 6 of 6: Nothing…"
+    },
+    {
+      "time": 5552,
+      "text": "Packaging six prints…"
+    },
+    {
+      "time": 7277.79999999702,
+      "text": "Six prints and settings saved."
+    }
+  ],
+  "memory": [
+    {
+      "time": 1796138479091,
+      "jsHeapMB": 15,
+      "browserWorkingSetMB": 374
+    },
+    {
+      "time": 1796138484904,
+      "jsHeapMB": 55,
+      "browserWorkingSetMB": 595
+    },
+    {
+      "time": 1796138485124,
+      "jsHeapMB": 55,
+      "browserWorkingSetMB": 595
+    }
+  ],
+  "peakBrowserWorkingSetMB": 595,
+  "peakJSHeapMB": 55,
+  "errors": []
+}

@@ -44,3 +44,12 @@ experiments/025/pass*.png
 
 # 8-second motion study for experiment 032 (9.1 MB).
 !experiments/032/motion-study.mp4
+
+# Compact 3-second motion study for experiment 036 (under 2 MB).
+!experiments/036/motion-study.mp4
+
+# Full-resolution 040 print files stay local; compact validation sheets are tracked.
+experiments/040/evidence/proofs/
+
+# Full-resolution 041 collection archives stay local; review sheets are tracked.
+experiments/041/evidence/proofs/

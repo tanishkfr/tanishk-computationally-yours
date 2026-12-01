@@ -1,0 +1,485 @@
+{
+  "errors": [],
+  "observations": [
+    {
+      "preset": "hero-collection-A",
+      "time": 0.22,
+      "treatment": "baseline",
+      "hash": "8471a1af0f7fb8917bd34a4c6d1860b566ac2334f7c23b7b26ddc9d46cd4244c",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-collection-A-0.22-baseline.png"
+    },
+    {
+      "preset": "hero-collection-A",
+      "time": 0.22,
+      "treatment": "depth",
+      "hash": "ed1f8f9da1ea3c701dccbdae7388c4cffc62abe23ab225eba73d7a262773e238",
+      "drawMs": 0.19999999552965164,
+      "file": "experiments/041/evidence/visual/hero-collection-A-0.22-depth.png"
+    },
+    {
+      "preset": "hero-collection-A",
+      "time": 0.22,
+      "treatment": "relief",
+      "hash": "43f6da7b8fce89ca0dbcf5749336db0cd722e5fc54b8b8b277eb53f056d989eb",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-collection-A-0.22-relief.png"
+    },
+    {
+      "preset": "hero-collection-A",
+      "time": 0.22,
+      "treatment": "combined",
+      "hash": "d80ea3aa66cfb2cd201e9d051b05abad610409920c58fbb18b9e48329ec9987f",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-collection-A-0.22-combined.png"
+    },
+    {
+      "preset": "hero-collection-A",
+      "time": 0.52,
+      "treatment": "baseline",
+      "hash": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-collection-A-0.52-baseline.png"
+    },
+    {
+      "preset": "hero-collection-A",
+      "time": 0.52,
+      "treatment": "depth",
+      "hash": "5e032b2fe7bc4df0655ba0a5b3f61133433c1bb5e002faa0a200ebbee42c2d92",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-collection-A-0.52-depth.png"
+    },
+    {
+      "preset": "hero-collection-A",
+      "time": 0.52,
+      "treatment": "relief",
+      "hash": "37fb3d2f67fd4df388fbc1b07b665f331474c8553d14af80b9f3ec8fd2459985",
+      "drawMs": 0.19999999552965164,
+      "file": "experiments/041/evidence/visual/hero-collection-A-0.52-relief.png"
+    },
+    {
+      "preset": "hero-collection-A",
+      "time": 0.52,
+      "treatment": "combined",
+      "hash": "48f2eb584616bb68d3f24c5ab2f12df5304f55035129887d922b6cae8749cc96",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-collection-A-0.52-combined.png"
+    },
+    {
+      "preset": "hero-collection-A",
+      "time": 0.81,
+      "treatment": "baseline",
+      "hash": "c00c52f36a8bb18623b6afca1c89cc970ccc871062e684f32ab950c4d2f0ee4f",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-collection-A-0.81-baseline.png"
+    },
+    {
+      "preset": "hero-collection-A",
+      "time": 0.81,
+      "treatment": "depth",
+      "hash": "8c553ccd32aa0e4f0bde66eef86b4b1ec3f33561f8cbcbb55886e8b04ddf43aa",
+      "drawMs": 0.09999999403953552,
+      "file": "experiments/041/evidence/visual/hero-collection-A-0.81-depth.png"
+    },
+    {
+      "preset": "hero-collection-A",
+      "time": 0.81,
+      "treatment": "relief",
+      "hash": "dc6f2b7f6cb25d4d945b47f389dabcd28fbccde09011c94cf0117eb146ecfed7",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-collection-A-0.81-relief.png"
+    },
+    {
+      "preset": "hero-collection-A",
+      "time": 0.81,
+      "treatment": "combined",
+      "hash": "1d52701ab5b2a78abb16746016a157b049ff410a8d43a44192a38d1b592fc0ae",
+      "drawMs": 0.19999999552965164,
+      "file": "experiments/041/evidence/visual/hero-collection-A-0.81-combined.png"
+    },
+    {
+      "preset": "hero-diagonal-1",
+      "time": 0.22,
+      "treatment": "baseline",
+      "hash": "904ca72e03a52200fda861a2081a90de706b9d720da10d72a9b43f5e0161e3cc",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-diagonal-1-0.22-baseline.png"
+    },
+    {
+      "preset": "hero-diagonal-1",
+      "time": 0.22,
+      "treatment": "depth",
+      "hash": "cac7347f8dfbdca0dd5560975bf11d9086f79e9c5db686b7015b856317229498",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-diagonal-1-0.22-depth.png"
+    },
+    {
+      "preset": "hero-diagonal-1",
+      "time": 0.22,
+      "treatment": "relief",
+      "hash": "9a36b96bb56f5bc2227988974a0942d24bb639f600a74987b55cb43524be1755",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-diagonal-1-0.22-relief.png"
+    },
+    {
+      "preset": "hero-diagonal-1",
+      "time": 0.22,
+      "treatment": "combined",
+      "hash": "1c793fa59ca4c64455ae3120309d98dfab340a19f3083870137a755868b60704",
+      "drawMs": 0.29999999701976776,
+      "file": "experiments/041/evidence/visual/hero-diagonal-1-0.22-combined.png"
+    },
+    {
+      "preset": "hero-diagonal-1",
+      "time": 0.52,
+      "treatment": "baseline",
+      "hash": "631e0100f20565d91162aa84a1fa86afabf2e2092b5e23a687a14ed3d6fdf3f8",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-diagonal-1-0.52-baseline.png"
+    },
+    {
+      "preset": "hero-diagonal-1",
+      "time": 0.52,
+      "treatment": "depth",
+      "hash": "8971c321d088636cb518d3acd4369895e61adafe6410f19fa767ff3c13e80dea",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-diagonal-1-0.52-depth.png"
+    },
+    {
+      "preset": "hero-diagonal-1",
+      "time": 0.52,
+      "treatment": "relief",
+      "hash": "c4db40f57e50b1059021046495b852bad11662894e225ee1e60c11530feb85f3",
+      "drawMs": 0.19999999552965164,
+      "file": "experiments/041/evidence/visual/hero-diagonal-1-0.52-relief.png"
+    },
+    {
+      "preset": "hero-diagonal-1",
+      "time": 0.52,
+      "treatment": "combined",
+      "hash": "b9684942c630ab006626ec704445ebcf20065dd6a75e6e5703b47772ed0281ed",
+      "drawMs": 0.29999999701976776,
+      "file": "experiments/041/evidence/visual/hero-diagonal-1-0.52-combined.png"
+    },
+    {
+      "preset": "hero-diagonal-1",
+      "time": 0.81,
+      "treatment": "baseline",
+      "hash": "08f4fb84eed05a7da1e6a0ee65ead1d137c7550d1d24db49ab6f8851d4d25538",
+      "drawMs": 0,
+      "file": "experiments/041/evidence/visual/hero-diagonal-1-0.81-baseline.png"
+    },
+    {
+      "preset": "hero-diagonal-1",
+      "time": 0.81,
+      "treatment": "depth",
+      "hash": "8b573fdf7d86c72ffcec5bf1773f190de484abb2044efc4b2cc9b3d3d4e1e1e0",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-diagonal-1-0.81-depth.png"
+    },
+    {
+      "preset": "hero-diagonal-1",
+      "time": 0.81,
+      "treatment": "relief",
+      "hash": "a3324dd2b5b6e2080cbdf72273b48349eb409d0b48fc5ede61e5047481cfe1ea",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-diagonal-1-0.81-relief.png"
+    },
+    {
+      "preset": "hero-diagonal-1",
+      "time": 0.81,
+      "treatment": "combined",
+      "hash": "ed871ab3676579d8ce5612241dd3af4b456a0428a400cc86d450a2fd3de95311",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-diagonal-1-0.81-combined.png"
+    },
+    {
+      "preset": "hero-nested-6",
+      "time": 0.22,
+      "treatment": "baseline",
+      "hash": "a4fc4dca84bd999b9988b6311240f5d018221a47fd2f8b8f1dbf2245fdc631b0",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-nested-6-0.22-baseline.png"
+    },
+    {
+      "preset": "hero-nested-6",
+      "time": 0.22,
+      "treatment": "depth",
+      "hash": "88196bb31bb33d878512ddb73e25582c874b1453db7a4473c9510e3de89f01f5",
+      "drawMs": 0.19999999552965164,
+      "file": "experiments/041/evidence/visual/hero-nested-6-0.22-depth.png"
+    },
+    {
+      "preset": "hero-nested-6",
+      "time": 0.22,
+      "treatment": "relief",
+      "hash": "f97d3393f3db0b6e8a17d7e3bca12efb1c8cc6a5811bf5203a739b0a08215352",
+      "drawMs": 0.19999999552965164,
+      "file": "experiments/041/evidence/visual/hero-nested-6-0.22-relief.png"
+    },
+    {
+      "preset": "hero-nested-6",
+      "time": 0.22,
+      "treatment": "combined",
+      "hash": "8524a0ba592351f10ac790151423eccf573bfb75e0bee20efbce72a15b264a21",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-nested-6-0.22-combined.png"
+    },
+    {
+      "preset": "hero-nested-6",
+      "time": 0.52,
+      "treatment": "baseline",
+      "hash": "fbee7a690ae41692e0fb9bdf631466e091b085dcb96e2a0d9cf62c396d9c62ea",
+      "drawMs": 0.30000000447034836,
+      "file": "experiments/041/evidence/visual/hero-nested-6-0.52-baseline.png"
+    },
+    {
+      "preset": "hero-nested-6",
+      "time": 0.52,
+      "treatment": "depth",
+      "hash": "57df356e1dcc159ed1aeada8ce00aa02a61cce001d663d61a32336f8a26218c3",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-nested-6-0.52-depth.png"
+    },
+    {
+      "preset": "hero-nested-6",
+      "time": 0.52,
+      "treatment": "relief",
+      "hash": "32d3e8a052e07e69ab9a6beca5cfbf8c645b01f180b67e4097dc56f74734138a",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-nested-6-0.52-relief.png"
+    },
+    {
+      "preset": "hero-nested-6",
+      "time": 0.52,
+      "treatment": "combined",
+      "hash": "51c13eb47164a513539712d135d8eab8ba6af52d419b3a4082b1d7e799904a08",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-nested-6-0.52-combined.png"
+    },
+    {
+      "preset": "hero-nested-6",
+      "time": 0.81,
+      "treatment": "baseline",
+      "hash": "fe06f82c31a5d1909cf0802072534157d69791b5198713f65534be539fe4b305",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-nested-6-0.81-baseline.png"
+    },
+    {
+      "preset": "hero-nested-6",
+      "time": 0.81,
+      "treatment": "depth",
+      "hash": "e1c01945fcc07d7a6dcbc4e3b45c810e5d3c3e3d0e21af941a21a3d341febe71",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-nested-6-0.81-depth.png"
+    },
+    {
+      "preset": "hero-nested-6",
+      "time": 0.81,
+      "treatment": "relief",
+      "hash": "8c29634b1e58a982e80bd1e07bf98b39c4f8ad5be7f2cd964878529ba93ab878",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-nested-6-0.81-relief.png"
+    },
+    {
+      "preset": "hero-nested-6",
+      "time": 0.81,
+      "treatment": "combined",
+      "hash": "d34ace61725ba140a82cf997ebb498e9729f35234c275fa817323001d8fa0f60",
+      "drawMs": 0.7000000029802322,
+      "file": "experiments/041/evidence/visual/hero-nested-6-0.81-combined.png"
+    },
+    {
+      "preset": "hero-strata-14",
+      "time": 0.22,
+      "treatment": "baseline",
+      "hash": "4b91a16e4032914b3de023619605ee8ab90edc5d7a4c36d6157f0dd9b097aa35",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-strata-14-0.22-baseline.png"
+    },
+    {
+      "preset": "hero-strata-14",
+      "time": 0.22,
+      "treatment": "depth",
+      "hash": "e73df8fd932b1131b3c4fa9d3b67e011a96a3582962b3cbf57cb0ddfe4fa0798",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-strata-14-0.22-depth.png"
+    },
+    {
+      "preset": "hero-strata-14",
+      "time": 0.22,
+      "treatment": "relief",
+      "hash": "6389532f46469c10f2ddf21e20cc5a506c5b52fd57f476cd08e266e7e1c8d8ce",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-strata-14-0.22-relief.png"
+    },
+    {
+      "preset": "hero-strata-14",
+      "time": 0.22,
+      "treatment": "combined",
+      "hash": "505b7fe7e9ad153d13e4c40210e42ea75a3b809c19f28bedbccbb196da9981e9",
+      "drawMs": 0.09999999403953552,
+      "file": "experiments/041/evidence/visual/hero-strata-14-0.22-combined.png"
+    },
+    {
+      "preset": "hero-strata-14",
+      "time": 0.52,
+      "treatment": "baseline",
+      "hash": "189e86ce0b5f9d520b81fd38b9d61dd37b93ed6e100f55cf959c84446894b229",
+      "drawMs": 0,
+      "file": "experiments/041/evidence/visual/hero-strata-14-0.52-baseline.png"
+    },
+    {
+      "preset": "hero-strata-14",
+      "time": 0.52,
+      "treatment": "depth",
+      "hash": "2be7f3b2aca166e501a0229974d6ae2849ed2d9f910125d9b18374342d99da31",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-strata-14-0.52-depth.png"
+    },
+    {
+      "preset": "hero-strata-14",
+      "time": 0.52,
+      "treatment": "relief",
+      "hash": "ae3f79afdd60b4bb354ca0268c4c1bb415b06643ee5f0cfdf4622d50ecf07400",
+      "drawMs": 0.09999999403953552,
+      "file": "experiments/041/evidence/visual/hero-strata-14-0.52-relief.png"
+    },
+    {
+      "preset": "hero-strata-14",
+      "time": 0.52,
+      "treatment": "combined",
+      "hash": "6aadc964a540cdae3f839035c2a8cf1f0321c2b55ad06adad5af65d795111005",
+      "drawMs": 0.19999999552965164,
+      "file": "experiments/041/evidence/visual/hero-strata-14-0.52-combined.png"
+    },
+    {
+      "preset": "hero-strata-14",
+      "time": 0.81,
+      "treatment": "baseline",
+      "hash": "462bbd9e5812684c62174187694a5ee17c7c7528a0235c47968ec44e0b41d2d7",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-strata-14-0.81-baseline.png"
+    },
+    {
+      "preset": "hero-strata-14",
+      "time": 0.81,
+      "treatment": "depth",
+      "hash": "7d515548de6a331a688c0152c0c330ec32dd5866ff1d5722d06dfc9011c74059",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-strata-14-0.81-depth.png"
+    },
+    {
+      "preset": "hero-strata-14",
+      "time": 0.81,
+      "treatment": "relief",
+      "hash": "ca6c3de2e75534ceaf488f7b5b0bce3dd9c277baab6163c8f7e1de521909b284",
+      "drawMs": 0.09999999403953552,
+      "file": "experiments/041/evidence/visual/hero-strata-14-0.81-relief.png"
+    },
+    {
+      "preset": "hero-strata-14",
+      "time": 0.81,
+      "treatment": "combined",
+      "hash": "cdc408843066fa4e82f245357693c5ec25d63c9a0b459041a0fb346f6ec8da65",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-strata-14-0.81-combined.png"
+    },
+    {
+      "preset": "hero-currents-23",
+      "time": 0.22,
+      "treatment": "baseline",
+      "hash": "c32c7adbee4042a0e04c6ca0d440c85ff11856d1474d568fff1c2aa3b1b88000",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-currents-23-0.22-baseline.png"
+    },
+    {
+      "preset": "hero-currents-23",
+      "time": 0.22,
+      "treatment": "depth",
+      "hash": "c1c67528ce7501b8959501fc64a68b6225e1e8da2ec3cc91033be121cc9cd60e",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-currents-23-0.22-depth.png"
+    },
+    {
+      "preset": "hero-currents-23",
+      "time": 0.22,
+      "treatment": "relief",
+      "hash": "d99f9bdff76cfaf8d8e2f827c9b3ccbafee3c1738b939503052c3c64cf5745ae",
+      "drawMs": 0.29999999701976776,
+      "file": "experiments/041/evidence/visual/hero-currents-23-0.22-relief.png"
+    },
+    {
+      "preset": "hero-currents-23",
+      "time": 0.22,
+      "treatment": "combined",
+      "hash": "ad0bfeaa02038db1d3f16e2a3a166baf34a3e085073482e46d9d323a1ba77b10",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-currents-23-0.22-combined.png"
+    },
+    {
+      "preset": "hero-currents-23",
+      "time": 0.52,
+      "treatment": "baseline",
+      "hash": "7d2d6fe43c4a068a3b3c9e00b4cf542306a85530af4505f6ce420cdbcd3850f5",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-currents-23-0.52-baseline.png"
+    },
+    {
+      "preset": "hero-currents-23",
+      "time": 0.52,
+      "treatment": "depth",
+      "hash": "a964e3f666862db79f1113479c72cf07c558f694064c09f9ea50deea1829a422",
+      "drawMs": 0.29999999701976776,
+      "file": "experiments/041/evidence/visual/hero-currents-23-0.52-depth.png"
+    },
+    {
+      "preset": "hero-currents-23",
+      "time": 0.52,
+      "treatment": "relief",
+      "hash": "a776b55c361745a59c20ba2e220cf5efdb9896a4a88543fcaa733d1438568352",
+      "drawMs": 0.19999999552965164,
+      "file": "experiments/041/evidence/visual/hero-currents-23-0.52-relief.png"
+    },
+    {
+      "preset": "hero-currents-23",
+      "time": 0.52,
+      "treatment": "combined",
+      "hash": "9966da69e2c5e957d2684d3a77f6223def4dbbded8132e7ffea6a9d80b479cc1",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-currents-23-0.52-combined.png"
+    },
+    {
+      "preset": "hero-currents-23",
+      "time": 0.81,
+      "treatment": "baseline",
+      "hash": "c47ed3f1c6c91263bd2467eb794c71b9782bcd0e1a2bb5e477a7215a4076c2d7",
+      "drawMs": 0.10000000149011612,
+      "file": "experiments/041/evidence/visual/hero-currents-23-0.81-baseline.png"
+    },
+    {
+      "preset": "hero-currents-23",
+      "time": 0.81,
+      "treatment": "depth",
+      "hash": "a7e8f77005ef9294650c9845cbbf891cb389a9ddcefc4e5af1ecd726c4efea28",
+      "drawMs": 0.20000000298023224,
+      "file": "experiments/041/evidence/visual/hero-currents-23-0.81-depth.png"
+    },
+    {
+      "preset": "hero-currents-23",
+      "time": 0.81,
+      "treatment": "relief",
+      "hash": "5c018acf1b8a09b114e1071f0e4be5865aa8d42f994da61cb3dd4a9c8dd6fe1e",
+      "drawMs": 0.09999999403953552,
+      "file": "experiments/041/evidence/visual/hero-currents-23-0.81-relief.png"
+    },
+    {
+      "preset": "hero-currents-23",
+      "time": 0.81,
+      "treatment": "combined",
+      "hash": "f7c3921bbd9a0593db437f2c5bbad28479735c9f18d573116b0303d4bd4ed9b0",
+      "drawMs": 0.29999999701976776,
+      "file": "experiments/041/evidence/visual/hero-currents-23-0.81-combined.png"
+    }
+  ]
+}
