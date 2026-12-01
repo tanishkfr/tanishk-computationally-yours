@@ -41,3 +41,6 @@ experiments/025/pass*.png
 
 # 8-second motion study for experiment 031 (7.6 MB).
 !experiments/031/motion-study.mp4
+
+# 8-second motion study for experiment 032 (9.1 MB).
+!experiments/032/motion-study.mp4
