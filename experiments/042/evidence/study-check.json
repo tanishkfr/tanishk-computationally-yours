@@ -1,0 +1,376 @@
+{
+  "baselineHash": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8",
+  "treatments": [
+    {
+      "treatment": 0,
+      "repeatable": true,
+      "seeking": true,
+      "nothingMatches041": true,
+      "tiled": {
+        "meanChannelDiff": 0.0004,
+        "maxChannelDiff": 32
+      },
+      "loop": {
+        "avgFrameMs": 12.67,
+        "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "software": false
+      }
+    },
+    {
+      "treatment": 1,
+      "repeatable": true,
+      "seeking": true,
+      "nothingMatches041": true,
+      "tiled": {
+        "meanChannelDiff": 0.0004,
+        "maxChannelDiff": 32
+      },
+      "loop": {
+        "avgFrameMs": 12.58,
+        "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "software": false
+      }
+    },
+    {
+      "treatment": 2,
+      "repeatable": true,
+      "seeking": true,
+      "nothingMatches041": true,
+      "tiled": {
+        "meanChannelDiff": 0.0004,
+        "maxChannelDiff": 32
+      },
+      "loop": {
+        "avgFrameMs": 12.35,
+        "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "software": false
+      }
+    },
+    {
+      "treatment": 3,
+      "repeatable": true,
+      "seeking": true,
+      "nothingMatches041": true,
+      "tiled": {
+        "meanChannelDiff": 0.0004,
+        "maxChannelDiff": 32
+      },
+      "loop": {
+        "avgFrameMs": 12.52,
+        "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "software": false
+      }
+    },
+    {
+      "treatment": 4,
+      "repeatable": true,
+      "seeking": true,
+      "nothingMatches041": true,
+      "tiled": {
+        "meanChannelDiff": 0.0004,
+        "maxChannelDiff": 49
+      },
+      "loop": {
+        "avgFrameMs": 13.95,
+        "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "software": false
+      }
+    },
+    {
+      "treatment": 5,
+      "repeatable": true,
+      "seeking": true,
+      "nothingMatches041": true,
+      "tiled": {
+        "meanChannelDiff": 0.0003,
+        "maxChannelDiff": 35
+      },
+      "loop": {
+        "avgFrameMs": 12.28,
+        "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "software": false
+      }
+    },
+    {
+      "treatment": 6,
+      "repeatable": true,
+      "seeking": true,
+      "nothingMatches041": true,
+      "tiled": {
+        "meanChannelDiff": 0.0004,
+        "maxChannelDiff": 32
+      },
+      "loop": {
+        "avgFrameMs": 12.56,
+        "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "software": false
+      }
+    },
+    {
+      "treatment": 7,
+      "repeatable": true,
+      "seeking": true,
+      "nothingMatches041": true,
+      "tiled": {
+        "meanChannelDiff": 0.0004,
+        "maxChannelDiff": 32
+      },
+      "loop": {
+        "avgFrameMs": 12.74,
+        "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "software": false
+      }
+    }
+  ],
+  "errors": [],
+  "approvedLoop": {
+    "avgFrameMs": 13.33,
+    "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+    "software": false
+  },
+  "studyBaselineLoop": {
+    "avgFrameMs": 12.23,
+    "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+    "software": false
+  },
+  "sliderOrder": [
+    {
+      "treatment": 0,
+      "invariant": true
+    },
+    {
+      "treatment": 3,
+      "invariant": true
+    },
+    {
+      "treatment": 5,
+      "invariant": true
+    }
+  ],
+  "inventory": [
+    {
+      "seed": 1,
+      "valid": true,
+      "exhausted": true,
+      "total": 24272
+    },
+    {
+      "seed": 2,
+      "valid": true,
+      "exhausted": true,
+      "total": 24272
+    },
+    {
+      "seed": 3,
+      "valid": true,
+      "exhausted": true,
+      "total": 24272
+    },
+    {
+      "seed": 4,
+      "valid": true,
+      "exhausted": true,
+      "total": 24272
+    },
+    {
+      "seed": 5,
+      "valid": true,
+      "exhausted": true,
+      "total": 24272
+    },
+    {
+      "seed": 6,
+      "valid": true,
+      "exhausted": true,
+      "total": 24272
+    },
+    {
+      "seed": 7,
+      "valid": true,
+      "exhausted": true,
+      "total": 24272
+    },
+    {
+      "seed": 8,
+      "valid": true,
+      "exhausted": true,
+      "total": 24272
+    },
+    {
+      "seed": 9,
+      "valid": true,
+      "exhausted": true,
+      "total": 24272
+    },
+    {
+      "seed": 10,
+      "valid": true,
+      "exhausted": true,
+      "total": 24272
+    },
+    {
+      "seed": 11,
+      "valid": true,
+      "exhausted": true,
+      "total": 24272
+    },
+    {
+      "seed": 12,
+      "valid": true,
+      "exhausted": true,
+      "total": 24272
+    }
+  ],
+  "extremes": [
+    {
+      "treatment": 0,
+      "variation": {
+        "density": 0.2,
+        "markScale": 0.6
+      },
+      "hash": "7424cca8ec248d10be298e217870684be746cfe9332e769d49636964e7ed00be"
+    },
+    {
+      "treatment": 3,
+      "variation": {
+        "density": 0.2,
+        "markScale": 0.6
+      },
+      "hash": "a7bcdac355e5f3db931d1667fe2c6cfe7c773a85106b8c2b3f480651bdb6b8ad"
+    },
+    {
+      "treatment": 5,
+      "variation": {
+        "density": 0.2,
+        "markScale": 0.6
+      },
+      "hash": "62e9d90e539b94b350698d5ed564e29f29a1e10548c0b5edff0fdc8ad72f6e0a"
+    },
+    {
+      "treatment": 0,
+      "variation": {
+        "density": 1.1,
+        "markScale": 1.5
+      },
+      "hash": "1903e3c7cfd5f7fbd2ef327f06c8229ec93c381b125ee772fc1bdc035e772dcd"
+    },
+    {
+      "treatment": 3,
+      "variation": {
+        "density": 1.1,
+        "markScale": 1.5
+      },
+      "hash": "e3e27509d2c7480ee0ee8d68bde144207f86e2533c716e3be4961a9de44f2599"
+    },
+    {
+      "treatment": 5,
+      "variation": {
+        "density": 1.1,
+        "markScale": 1.5
+      },
+      "hash": "f93e2ff9f46e4c0be41bdbb1e88fa42fad663d8aaa0b81c561d6197fd6c7d4b3"
+    },
+    {
+      "treatment": 0,
+      "variation": {
+        "attraction": 0.65,
+        "distortion": 0,
+        "turbulence": 0
+      },
+      "hash": "26bfba114436edb2a77480ad5fd1dd58420ce75b309b14a68b114dae679c2090"
+    },
+    {
+      "treatment": 3,
+      "variation": {
+        "attraction": 0.65,
+        "distortion": 0,
+        "turbulence": 0
+      },
+      "hash": "1932afb2630b5782dab9f41f2cb5cdc4c48464db57fe601d8293de0a90e5b50f"
+    },
+    {
+      "treatment": 5,
+      "variation": {
+        "attraction": 0.65,
+        "distortion": 0,
+        "turbulence": 0
+      },
+      "hash": "c469fd957db8a7fefbc7ef8247435fe6adfc79035c9e4daed8c59172212aacb1"
+    },
+    {
+      "treatment": 0,
+      "variation": {
+        "attraction": 1.35,
+        "distortion": 1.5,
+        "turbulence": 1.5
+      },
+      "hash": "7b7983ea87285ac5fd1c0ac4bd27be1bfe92c00f4f2992be99599b69de17390f"
+    },
+    {
+      "treatment": 3,
+      "variation": {
+        "attraction": 1.35,
+        "distortion": 1.5,
+        "turbulence": 1.5
+      },
+      "hash": "c5900b34b05db4cc405bba2a5f288f8a1f7b064632159c85caf9b7e4ee7ba8b1"
+    },
+    {
+      "treatment": 5,
+      "variation": {
+        "attraction": 1.35,
+        "distortion": 1.5,
+        "turbulence": 1.5
+      },
+      "hash": "cc32d368a4846f1755de7237293fc1aca87fb72a48c6fdc71c04b683fcfee69a"
+    },
+    {
+      "treatment": 0,
+      "variation": {
+        "depth": 0,
+        "destruction": 0.5
+      },
+      "hash": "21bd0589e1e1515b3fa379810fd539663b20a5bb94681fc1e257477ba9d4869f"
+    },
+    {
+      "treatment": 3,
+      "variation": {
+        "depth": 0,
+        "destruction": 0.5
+      },
+      "hash": "0cab64f8594ab9684c9e3e0333c65ac133ab1f99dcf5db5df50d6d7b1a95f31f"
+    },
+    {
+      "treatment": 5,
+      "variation": {
+        "depth": 0,
+        "destruction": 0.5
+      },
+      "hash": "428ca0b785cf20f03257467875f172b6ef7a76be0839666cdf65460aa0549344"
+    },
+    {
+      "treatment": 0,
+      "variation": {
+        "depth": 1.25,
+        "destruction": 1.5
+      },
+      "hash": "0b0fb71ec1bc199ef539cddaa5a9ad17bfac746c6beee93f579c8044ca87327c"
+    },
+    {
+      "treatment": 3,
+      "variation": {
+        "depth": 1.25,
+        "destruction": 1.5
+      },
+      "hash": "988c7c2279c29563af0a6c118e9e440607ded7798f88d0764019404c704eebed"
+    },
+    {
+      "treatment": 5,
+      "variation": {
+        "depth": 1.25,
+        "destruction": 1.5
+      },
+      "hash": "201a738e7ef83087208d285d21852bfef235035a93c50f764b05f1437c432d2d"
+    }
+  ]
+}

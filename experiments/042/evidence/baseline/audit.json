@@ -1,0 +1,103 @@
+{
+  "materials": [
+    {
+      "id": 0,
+      "name": "mineral",
+      "stage": "Everything",
+      "seed": 4
+    },
+    {
+      "id": 1,
+      "name": "engraved",
+      "stage": "Everything",
+      "seed": 4
+    },
+    {
+      "id": 2,
+      "name": "granular",
+      "stage": "Everything",
+      "seed": 4
+    },
+    {
+      "id": 3,
+      "name": "cellular",
+      "stage": "Everything",
+      "seed": 4
+    },
+    {
+      "id": 4,
+      "name": "pigment",
+      "stage": "Everything",
+      "seed": 4
+    },
+    {
+      "id": 5,
+      "name": "dendritic",
+      "stage": "Everything",
+      "seed": 4
+    }
+  ],
+  "automatic": [
+    {
+      "seed": 1,
+      "composition": "diagonal",
+      "harmony": "Generated · Solar Emerald"
+    },
+    {
+      "seed": 2,
+      "composition": "asymmetric",
+      "harmony": "Generated · Warm Spectral"
+    },
+    {
+      "seed": 3,
+      "composition": "streams",
+      "harmony": "Generated · Cool Split"
+    },
+    {
+      "seed": 4,
+      "composition": "diagonal",
+      "harmony": "Generated · Triadic Mineral"
+    },
+    {
+      "seed": 5,
+      "composition": "strata",
+      "harmony": "Generated · Cool Split"
+    },
+    {
+      "seed": 6,
+      "composition": "cellular",
+      "harmony": "Generated · Full Spectrum"
+    },
+    {
+      "seed": 7,
+      "composition": "cellular",
+      "harmony": "Generated · Warm Spectral"
+    },
+    {
+      "seed": 8,
+      "composition": "streams",
+      "harmony": "Generated · Triadic Mineral"
+    },
+    {
+      "seed": 9,
+      "composition": "strata",
+      "harmony": "Generated · Emerald Triad"
+    },
+    {
+      "seed": 10,
+      "composition": "streams",
+      "harmony": "Generated · Solar Emerald"
+    },
+    {
+      "seed": 11,
+      "composition": "streams",
+      "harmony": "Generated · Warm Split"
+    },
+    {
+      "seed": 12,
+      "composition": "strata",
+      "harmony": "Generated · Cool Spectral"
+    }
+  ],
+  "errors": []
+}

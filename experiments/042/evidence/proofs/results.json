@@ -1,0 +1,51 @@
+{
+  "results": [
+    {
+      "name": "041-baseline-a4",
+      "file": "experiments/042/evidence/proofs/041-baseline-a4.png",
+      "width": 2480,
+      "height": 3508,
+      "treatment": null,
+      "wallMs": 726.4202999999998,
+      "pngSha256": "4fab7a11db6189cf39213b0a4627ffffe4a244e41a07a21dcece7953da258a14",
+      "ppi": [
+        299.9994,
+        299.9994
+      ],
+      "dimensions": [
+        2480,
+        3508
+      ]
+    },
+    {
+      "name": "042-engraved-research-a4",
+      "file": "experiments/042/evidence/proofs/042-engraved-research-a4.png",
+      "width": 2480,
+      "height": 3508,
+      "treatment": 3,
+      "wallMs": 656.491,
+      "pngSha256": "13289fd55a16638d0ddc3aa89d5cd74596299d662af970330b072c55fee33267",
+      "ppi": [
+        299.9994,
+        299.9994
+      ],
+      "dimensions": [
+        2480,
+        3508
+      ]
+    }
+  ],
+  "errors": [],
+  "materialProof": {
+    "file": "experiments\\042\\evidence\\proofs\\a4-material-comparison.png",
+    "dimensions": [
+      2480,
+      3508
+    ],
+    "ppi": [
+      299.9994,
+      299.9994
+    ],
+    "pngSha256": "9d9189256aba20d67811e522fee57eeedca102bca441898ad722c245f2e545d4"
+  }
+}

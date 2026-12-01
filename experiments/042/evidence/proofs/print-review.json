@@ -1,0 +1,98 @@
+[
+  {
+    "proof": "041-baseline-a4",
+    "dimensions": [
+      2480,
+      3508
+    ],
+    "ppi": [
+      299.9994,
+      299.9994
+    ],
+    "seams": [
+      {
+        "axis": "x",
+        "position": 1024,
+        "mean": 1.19,
+        "nearby": 1.139,
+        "ratio": 1.045
+      },
+      {
+        "axis": "x",
+        "position": 2048,
+        "mean": 0.488,
+        "nearby": 0.502,
+        "ratio": 0.971
+      },
+      {
+        "axis": "y",
+        "position": 1024,
+        "mean": 0.962,
+        "nearby": 0.954,
+        "ratio": 1.009
+      },
+      {
+        "axis": "y",
+        "position": 2048,
+        "mean": 1.114,
+        "nearby": 1.138,
+        "ratio": 0.979
+      },
+      {
+        "axis": "y",
+        "position": 3072,
+        "mean": 0.396,
+        "nearby": 0.39,
+        "ratio": 1.015
+      }
+    ]
+  },
+  {
+    "proof": "042-engraved-research-a4",
+    "dimensions": [
+      2480,
+      3508
+    ],
+    "ppi": [
+      299.9994,
+      299.9994
+    ],
+    "seams": [
+      {
+        "axis": "x",
+        "position": 1024,
+        "mean": 1.19,
+        "nearby": 1.139,
+        "ratio": 1.045
+      },
+      {
+        "axis": "x",
+        "position": 2048,
+        "mean": 0.488,
+        "nearby": 0.502,
+        "ratio": 0.971
+      },
+      {
+        "axis": "y",
+        "position": 1024,
+        "mean": 0.961,
+        "nearby": 0.952,
+        "ratio": 1.01
+      },
+      {
+        "axis": "y",
+        "position": 2048,
+        "mean": 1.012,
+        "nearby": 1.027,
+        "ratio": 0.985
+      },
+      {
+        "axis": "y",
+        "position": 3072,
+        "mean": 0.396,
+        "nearby": 0.39,
+        "ratio": 1.015
+      }
+    ]
+  }
+]

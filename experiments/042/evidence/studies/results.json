@@ -1,0 +1,215 @@
+{
+  "records": [
+    {
+      "name": "hero-collection-A",
+      "treatment": 0,
+      "file": "experiments/042/evidence/studies/hero-collection-A-0.png",
+      "hash": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8",
+      "drawMs": 0.19999999552965164
+    },
+    {
+      "name": "hero-collection-A",
+      "treatment": 1,
+      "file": "experiments/042/evidence/studies/hero-collection-A-1.png",
+      "hash": "d7fe1055bf35be4f8357eb923a3ca95cc007966cb20daed9337d902e0fe08041",
+      "drawMs": 0.20000000298023224
+    },
+    {
+      "name": "hero-collection-A",
+      "treatment": 2,
+      "file": "experiments/042/evidence/studies/hero-collection-A-2.png",
+      "hash": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8",
+      "drawMs": 0.20000000298023224
+    },
+    {
+      "name": "hero-collection-A",
+      "treatment": 3,
+      "file": "experiments/042/evidence/studies/hero-collection-A-3.png",
+      "hash": "d2066e760ce4e9bb27cab523830d2efa09f85d22dcdfdad00f9cbbc00b29cd6c",
+      "drawMs": 0.20000000298023224
+    },
+    {
+      "name": "hero-collection-A",
+      "treatment": 4,
+      "file": "experiments/042/evidence/studies/hero-collection-A-4.png",
+      "hash": "c4a080b6897075dcffa4cebb9c6f2adc2ef5ea165c0067f6ce40209399df9190",
+      "drawMs": 0.10000000149011612
+    },
+    {
+      "name": "hero-collection-A",
+      "treatment": 5,
+      "file": "experiments/042/evidence/studies/hero-collection-A-5.png",
+      "hash": "e2b1e0dcba48994255fd8745fd9c90e981d715036ad5b453093b4a04aeda1007",
+      "drawMs": 0.09999999403953552
+    },
+    {
+      "name": "hero-diagonal-1",
+      "treatment": 0,
+      "file": "experiments/042/evidence/studies/hero-diagonal-1-0.png",
+      "hash": "631e0100f20565d91162aa84a1fa86afabf2e2092b5e23a687a14ed3d6fdf3f8",
+      "drawMs": 0.10000000149011612
+    },
+    {
+      "name": "hero-diagonal-1",
+      "treatment": 1,
+      "file": "experiments/042/evidence/studies/hero-diagonal-1-1.png",
+      "hash": "e03e8f42ca9b2731311bebe6f50f19948cc4534ff8784ca099c4437e5e98dd52",
+      "drawMs": 0.20000000298023224
+    },
+    {
+      "name": "hero-diagonal-1",
+      "treatment": 2,
+      "file": "experiments/042/evidence/studies/hero-diagonal-1-2.png",
+      "hash": "473192bddac53dd631498550d50391707688845a16ae1b4f89d01bc8adaeccb3",
+      "drawMs": 0.10000000149011612
+    },
+    {
+      "name": "hero-diagonal-1",
+      "treatment": 3,
+      "file": "experiments/042/evidence/studies/hero-diagonal-1-3.png",
+      "hash": "d632100ec231bad1185a95802afcd6740644d9293ad1995f02ed77af3b20edb5",
+      "drawMs": 0.10000000149011612
+    },
+    {
+      "name": "hero-diagonal-1",
+      "treatment": 4,
+      "file": "experiments/042/evidence/studies/hero-diagonal-1-4.png",
+      "hash": "13e7aa2ddf5b44f8cf07e242a36053502f7c65723434266425c224a29358ff1c",
+      "drawMs": 0.20000000298023224
+    },
+    {
+      "name": "hero-diagonal-1",
+      "treatment": 5,
+      "file": "experiments/042/evidence/studies/hero-diagonal-1-5.png",
+      "hash": "1e69f28fd07b21d758707b0cba326c5b98b7b932f932a391b26bf01d98ec8a2e",
+      "drawMs": 0.19999999552965164
+    },
+    {
+      "name": "hero-nested-6",
+      "treatment": 0,
+      "file": "experiments/042/evidence/studies/hero-nested-6-0.png",
+      "hash": "fbee7a690ae41692e0fb9bdf631466e091b085dcb96e2a0d9cf62c396d9c62ea",
+      "drawMs": 0.09999999403953552
+    },
+    {
+      "name": "hero-nested-6",
+      "treatment": 1,
+      "file": "experiments/042/evidence/studies/hero-nested-6-1.png",
+      "hash": "3608002d3be0b3f2611e50288e50cc0fa135ff13e9b05f8a8891196b2ac45e95",
+      "drawMs": 0.10000000149011612
+    },
+    {
+      "name": "hero-nested-6",
+      "treatment": 2,
+      "file": "experiments/042/evidence/studies/hero-nested-6-2.png",
+      "hash": "40ed7c62020bf0c7b2df33d49f13846cdc62328a6af63fba7863542a900c0605",
+      "drawMs": 0.09999999403953552
+    },
+    {
+      "name": "hero-nested-6",
+      "treatment": 3,
+      "file": "experiments/042/evidence/studies/hero-nested-6-3.png",
+      "hash": "5a6dd667fbf89fa09e79da9ff7a41e79b78112c88a4767fedcb0711667d7eec4",
+      "drawMs": 0.20000000298023224
+    },
+    {
+      "name": "hero-nested-6",
+      "treatment": 4,
+      "file": "experiments/042/evidence/studies/hero-nested-6-4.png",
+      "hash": "0cc86ed7094da13aaa555dc77dfa58815ccf691707e5993f688d0f6f98990ee5",
+      "drawMs": 0.10000000149011612
+    },
+    {
+      "name": "hero-nested-6",
+      "treatment": 5,
+      "file": "experiments/042/evidence/studies/hero-nested-6-5.png",
+      "hash": "f559a00d7e58b2ecd5342b3cacb7242f0337b689a7c4f4f1f7101e618a1b7ab8",
+      "drawMs": 0.20000000298023224
+    },
+    {
+      "name": "hero-strata-14",
+      "treatment": 0,
+      "file": "experiments/042/evidence/studies/hero-strata-14-0.png",
+      "hash": "189e86ce0b5f9d520b81fd38b9d61dd37b93ed6e100f55cf959c84446894b229",
+      "drawMs": 0.19999999552965164
+    },
+    {
+      "name": "hero-strata-14",
+      "treatment": 1,
+      "file": "experiments/042/evidence/studies/hero-strata-14-1.png",
+      "hash": "09db6335abce75ff3b670be7e7d96306380c5c8e46e61ff220667a08599ddbda",
+      "drawMs": 0.20000000298023224
+    },
+    {
+      "name": "hero-strata-14",
+      "treatment": 2,
+      "file": "experiments/042/evidence/studies/hero-strata-14-2.png",
+      "hash": "189e86ce0b5f9d520b81fd38b9d61dd37b93ed6e100f55cf959c84446894b229",
+      "drawMs": 0.20000000298023224
+    },
+    {
+      "name": "hero-strata-14",
+      "treatment": 3,
+      "file": "experiments/042/evidence/studies/hero-strata-14-3.png",
+      "hash": "3ca0f83f0974894764e65813d728a8cb24e285a488ae01fba418a0ea7f997923",
+      "drawMs": 0.20000000298023224
+    },
+    {
+      "name": "hero-strata-14",
+      "treatment": 4,
+      "file": "experiments/042/evidence/studies/hero-strata-14-4.png",
+      "hash": "4a15e53319afbe22e67f5d83cb0b6986261b8d1ecc843e823d91f1a23073420f",
+      "drawMs": 0.19999999552965164
+    },
+    {
+      "name": "hero-strata-14",
+      "treatment": 5,
+      "file": "experiments/042/evidence/studies/hero-strata-14-5.png",
+      "hash": "9b8ae3c4906dfe0a5957af677f37e90c68bfddebf9785a97042c5fa9c1de6f90",
+      "drawMs": 0.09999999403953552
+    },
+    {
+      "name": "hero-currents-23",
+      "treatment": 0,
+      "file": "experiments/042/evidence/studies/hero-currents-23-0.png",
+      "hash": "7d2d6fe43c4a068a3b3c9e00b4cf542306a85530af4505f6ce420cdbcd3850f5",
+      "drawMs": 0.09999999403953552
+    },
+    {
+      "name": "hero-currents-23",
+      "treatment": 1,
+      "file": "experiments/042/evidence/studies/hero-currents-23-1.png",
+      "hash": "4f36cc611aa09ca2fcab2700cd9674f2334a75ecb46cbe536d204fb2bd064e4f",
+      "drawMs": 0.19999999552965164
+    },
+    {
+      "name": "hero-currents-23",
+      "treatment": 2,
+      "file": "experiments/042/evidence/studies/hero-currents-23-2.png",
+      "hash": "74ed57308963e256944e2df41876afa90c7be14f2fd3f2f7ddb495de76f7b0da",
+      "drawMs": 0.09999999403953552
+    },
+    {
+      "name": "hero-currents-23",
+      "treatment": 3,
+      "file": "experiments/042/evidence/studies/hero-currents-23-3.png",
+      "hash": "4f4ae9356158337c39597aa5601db85dce000d0c9dc83a420a2e61105ffda09d",
+      "drawMs": 0.20000000298023224
+    },
+    {
+      "name": "hero-currents-23",
+      "treatment": 4,
+      "file": "experiments/042/evidence/studies/hero-currents-23-4.png",
+      "hash": "d5bf6a15244c7d6b7bda81e1dc25c4ae172fd29f821484e74e01bb48a3109730",
+      "drawMs": 0.09999999403953552
+    },
+    {
+      "name": "hero-currents-23",
+      "treatment": 5,
+      "file": "experiments/042/evidence/studies/hero-currents-23-5.png",
+      "hash": "f13d7e4a68354ba96bd4de72f8243f0347d567c3165b59bd0c3b1d247d4e773f",
+      "drawMs": 0.20000000298023224
+    }
+  ],
+  "errors": []
+}

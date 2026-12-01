@@ -1,0 +1,9 @@
+evidence/motion-frames/
+evidence/baseline/*.png
+evidence/studies/*.png
+!evidence/studies/native-cyan-*.png
+evidence/review/*.png
+!evidence/review/native-*.png
+evidence/genesis-check/*.png
+evidence/genesis-check/reproduction-example.json
+evidence/strength/*.png
