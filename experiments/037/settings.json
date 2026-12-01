@@ -1,0 +1,292 @@
+{
+  "experiment": "037",
+  "basedOn": "036 @ 5d86dc8c30b40b3b3389172f926a5f89b660b847",
+  "baseCfg": {
+    "time": 0.52,
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 1,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1
+  },
+  "collectionA": {
+    "time": 0.52,
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 1,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1,
+    "seed": 4,
+    "composition": "asymmetric",
+    "harmony": "vermilion-cobalt"
+  },
+  "automaticSheet": {
+    "seeds": "1-24",
+    "config": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "composition": "auto",
+      "harmony": "auto"
+    },
+    "scale": 0.74
+  },
+  "heroes": [
+    {
+      "name": "hero-collection-A",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 4,
+        "composition": "asymmetric",
+        "harmony": "vermilion-cobalt"
+      },
+      "gesture": "asymmetric",
+      "harmony": "Vermilion & Cobalt"
+    },
+    {
+      "name": "hero-diagonal-1",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "composition": "auto",
+        "harmony": "auto",
+        "seed": 1
+      },
+      "gesture": "diagonal",
+      "harmony": "Generated · Solar Emerald"
+    },
+    {
+      "name": "hero-nested-6",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "composition": "auto",
+        "harmony": "auto",
+        "seed": 6
+      },
+      "gesture": "cellular",
+      "harmony": "Generated · Full Spectrum"
+    },
+    {
+      "name": "hero-strata-14",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "composition": "auto",
+        "harmony": "auto",
+        "seed": 14
+      },
+      "gesture": "strata",
+      "harmony": "Generated · Emerald Triad"
+    },
+    {
+      "name": "hero-currents-23",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "composition": "auto",
+        "harmony": "auto",
+        "seed": 23
+      },
+      "gesture": "streams",
+      "harmony": "Generated · Warm Split"
+    }
+  ],
+  "moments": [
+    0,
+    0.14,
+    0.22,
+    0.52,
+    0.81,
+    1
+  ],
+  "proofConfigs": {
+    "A4CollectionA": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 4,
+      "composition": "asymmetric",
+      "harmony": "vermilion-cobalt"
+    },
+    "A4ContrastingUniverse": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "composition": "auto",
+      "harmony": "auto",
+      "seed": 14
+    },
+    "A4Opening": {
+      "time": 0,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 4,
+      "composition": "asymmetric",
+      "harmony": "vermilion-cobalt"
+    },
+    "A4MemoryHalo": {
+      "time": 1,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 4,
+      "composition": "asymmetric",
+      "harmony": "vermilion-cobalt"
+    }
+  },
+  "nativeCropSpace": [
+    4961,
+    7016
+  ],
+  "nativeCropSize": [
+    900,
+    900
+  ],
+  "nativeCrops": {
+    "blue": [
+      1700,
+      760
+    ],
+    "red": [
+      1250,
+      5300
+    ],
+    "orange": [
+      3400,
+      3500
+    ],
+    "cyan": [
+      350,
+      2800
+    ],
+    "matchedSeed5Orange": [
+      1450,
+      4750
+    ],
+    "matchedSeed9Emerald": [
+      1650,
+      850
+    ]
+  },
+  "errors": []
+}
