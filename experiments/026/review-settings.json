@@ -1,0 +1,189 @@
+[
+  {
+    "name": "depth-0",
+    "seed": 1,
+    "time": 0.6,
+    "depth": 0,
+    "scale": 1,
+    "active": 14852,
+    "consumed": 315,
+    "horizon": 26.120828849965662,
+    "renderMs": 1859.0999999940395
+  },
+  {
+    "name": "depth-1",
+    "seed": 1,
+    "time": 0.6,
+    "depth": 1,
+    "scale": 1,
+    "active": 14852,
+    "consumed": 315,
+    "horizon": 26.120828849965662,
+    "renderMs": 1912.5
+  },
+  {
+    "name": "depth-1.6",
+    "seed": 1,
+    "time": 0.6,
+    "depth": 1.6,
+    "scale": 1,
+    "active": 14852,
+    "consumed": 315,
+    "horizon": 26.120828849965662,
+    "renderMs": 2002.2999999970198
+  },
+  {
+    "name": "seed-1",
+    "seed": 1,
+    "time": 0.6,
+    "depth": 1,
+    "scale": 1,
+    "active": 14852,
+    "consumed": 315,
+    "horizon": 26.120828849965662,
+    "renderMs": 1935.8999999910593
+  },
+  {
+    "name": "seed-2",
+    "seed": 2,
+    "time": 0.6,
+    "depth": 1,
+    "scale": 1,
+    "active": 18330,
+    "consumed": 302,
+    "horizon": 25.496737547172813,
+    "renderMs": 1995.4000000059605
+  },
+  {
+    "name": "seed-3",
+    "seed": 3,
+    "time": 0.6,
+    "depth": 1,
+    "scale": 1,
+    "active": 15617,
+    "consumed": 313,
+    "horizon": 25.968902102921696,
+    "renderMs": 1904.7999999970198
+  },
+  {
+    "name": "seed-4",
+    "seed": 4,
+    "time": 0.6,
+    "depth": 1,
+    "scale": 1,
+    "active": 15989,
+    "consumed": 309,
+    "horizon": 25.87502695713487,
+    "renderMs": 1941.4000000059605
+  },
+  {
+    "name": "seed-5",
+    "seed": 5,
+    "time": 0.6,
+    "depth": 1,
+    "scale": 1,
+    "active": 14964,
+    "consumed": 314,
+    "horizon": 26.09155516179904,
+    "renderMs": 1873.300000011921
+  },
+  {
+    "name": "seed-6",
+    "seed": 6,
+    "time": 0.6,
+    "depth": 1,
+    "scale": 1,
+    "active": 20343,
+    "consumed": 310,
+    "horizon": 25.329919229105204,
+    "renderMs": 1864.199999988079
+  },
+  {
+    "name": "seed-7",
+    "seed": 7,
+    "time": 0.6,
+    "depth": 1,
+    "scale": 1,
+    "active": 16393,
+    "consumed": 313,
+    "horizon": 25.84449284830331,
+    "renderMs": 2040
+  },
+  {
+    "name": "seed-8",
+    "seed": 8,
+    "time": 0.6,
+    "depth": 1,
+    "scale": 1,
+    "active": 13240,
+    "consumed": 316,
+    "horizon": 26.462582597346483,
+    "renderMs": 2032.4000000059605
+  },
+  {
+    "name": "material-membrane",
+    "seed": 1,
+    "time": 0.6,
+    "depth": 1,
+    "scale": 1.5,
+    "active": 14852,
+    "consumed": 315,
+    "horizon": 26.120828849965662,
+    "renderMs": 4499.600000008941
+  },
+  {
+    "name": "material-crystal",
+    "seed": 1,
+    "time": 0.6,
+    "depth": 1,
+    "scale": 1.5,
+    "active": 14852,
+    "consumed": 315,
+    "horizon": 26.120828849965662,
+    "renderMs": 4565.70000000298
+  },
+  {
+    "name": "material-pigment",
+    "seed": 1,
+    "time": 0.6,
+    "depth": 1,
+    "scale": 1.5,
+    "active": 14852,
+    "consumed": 315,
+    "horizon": 26.120828849965662,
+    "renderMs": 4471.399999991059
+  },
+  {
+    "name": "material-network",
+    "seed": 1,
+    "time": 0.6,
+    "depth": 1,
+    "scale": 1.5,
+    "active": 14852,
+    "consumed": 315,
+    "horizon": 26.120828849965662,
+    "renderMs": 4500.20000000298
+  },
+  {
+    "name": "light-left",
+    "seed": 1,
+    "time": 0.6,
+    "depth": 1,
+    "scale": 1,
+    "active": 14852,
+    "consumed": 315,
+    "horizon": 26.120828849965662,
+    "renderMs": 2020.2999999970198
+  },
+  {
+    "name": "light-right",
+    "seed": 1,
+    "time": 0.6,
+    "depth": 1,
+    "scale": 1,
+    "active": 14852,
+    "consumed": 315,
+    "horizon": 26.120828849965662,
+    "renderMs": 2017.1000000089407
+  }
+]

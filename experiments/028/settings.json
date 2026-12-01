@@ -1,0 +1,150 @@
+{
+  "experiment": "028",
+  "title": "O — The Final Universe",
+  "generatedAt": "2026-11-30T18:55:19.348Z",
+  "renderer": {
+    "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+    "isSoftwareGpu": false,
+    "approach": "C (Procedural 3D Displaced Surface)",
+    "sourceBakeResolutionPrint": 4096,
+    "sourceBakeResolutionInteractive": 2048,
+    "colourSpaceAssumption": "8-bit sRGB JPEG/PNG (unprofiled display sRGB; not hardware printer-proofed)"
+  },
+  "universeDefaults": {
+    "seed": 1,
+    "composition": "auto (sweep)",
+    "palette": "full",
+    "abundance": 1,
+    "attraction": 1,
+    "distortion": 1,
+    "turbulence": 1,
+    "diversity": 1,
+    "complexity": 1,
+    "richness": 1,
+    "depth": 1,
+    "lightAngle": -42,
+    "memory": 1,
+    "tilt": 0.24,
+    "passMode": 2
+  },
+  "tiledVsUntiled": {
+    "resolution": "1260x1782",
+    "tileSize": 640,
+    "untiledMs": 79.3,
+    "tiledMs": 102.6,
+    "mae": 0.0022,
+    "rmse": 0.0594,
+    "psnrDb": 72.66,
+    "maxChannelDiff": 43
+  },
+  "primarySeries": [
+    {
+      "index": 1,
+      "title": "I — Existence",
+      "time": 0,
+      "a2Path": "experiments/028/a2-primary-01.jpg",
+      "reviewPath": "experiments/028/primary-01.jpg",
+      "dimensions": "4961x7016",
+      "dpi": 300,
+      "bytes": 210449,
+      "exportSeconds": 1.53,
+      "ledger": {
+        "active": 0,
+        "consumed": 0,
+        "waiting": 17244,
+        "total": 17244,
+        "horizon": 22
+      }
+    },
+    {
+      "index": 2,
+      "title": "II — Desire",
+      "time": 0.13,
+      "a2Path": "experiments/028/a2-primary-02.jpg",
+      "reviewPath": "experiments/028/primary-02.jpg",
+      "dimensions": "4961x7016",
+      "dpi": 300,
+      "bytes": 2320902,
+      "exportSeconds": 0.88,
+      "ledger": {
+        "active": 870,
+        "consumed": 9,
+        "waiting": 16365,
+        "total": 17244,
+        "horizon": 22.02
+      }
+    },
+    {
+      "index": 3,
+      "title": "III — Attraction",
+      "time": 0.27,
+      "a2Path": "experiments/028/a2-primary-03.jpg",
+      "reviewPath": "experiments/028/primary-03.jpg",
+      "dimensions": "4961x7016",
+      "dpi": 300,
+      "bytes": 10298357,
+      "exportSeconds": 1.33,
+      "ledger": {
+        "active": 9522,
+        "consumed": 90,
+        "waiting": 7632,
+        "total": 17244,
+        "horizon": 22.24
+      }
+    },
+    {
+      "index": 4,
+      "title": "IV — Everything",
+      "time": 0.56,
+      "a2Path": "experiments/028/a2-primary-04.jpg",
+      "reviewPath": "experiments/028/primary-04.jpg",
+      "dimensions": "4961x7016",
+      "dpi": 300,
+      "bytes": 7018992,
+      "exportSeconds": 2.08,
+      "ledger": {
+        "active": 16633,
+        "consumed": 611,
+        "waiting": 0,
+        "total": 17244,
+        "horizon": 24.19
+      }
+    },
+    {
+      "index": 5,
+      "title": "V — Consumption",
+      "time": 0.8,
+      "a2Path": "experiments/028/a2-primary-05.jpg",
+      "reviewPath": "experiments/028/primary-05.jpg",
+      "dimensions": "4961x7016",
+      "dpi": 300,
+      "bytes": 6577401,
+      "exportSeconds": 1.04,
+      "ledger": {
+        "active": 13744,
+        "consumed": 3500,
+        "waiting": 0,
+        "total": 17244,
+        "horizon": 38.3
+      }
+    },
+    {
+      "index": 6,
+      "title": "VI — Nothing",
+      "time": 1,
+      "a2Path": "experiments/028/a2-primary-06.jpg",
+      "reviewPath": "experiments/028/primary-06.jpg",
+      "dimensions": "4961x7016",
+      "dpi": 300,
+      "bytes": 276650,
+      "exportSeconds": 0.57,
+      "ledger": {
+        "active": 0,
+        "consumed": 17244,
+        "waiting": 0,
+        "total": 17244,
+        "horizon": 124
+      }
+    }
+  ]
+}

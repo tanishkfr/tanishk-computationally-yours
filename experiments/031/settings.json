@@ -1,0 +1,79 @@
+{
+  "experiment": "031",
+  "title": "O — Controlled Complexity",
+  "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+  "isSoftwareGpu": false,
+  "defaults": {
+    "seed": 1,
+    "time": 0.56,
+    "composition": "diagonal",
+    "abundance": 1,
+    "density": 0.7,
+    "markScale": 1,
+    "depth": 1,
+    "richness": 1,
+    "attraction": 1,
+    "distortion": 1,
+    "turbulence": 1,
+    "memory": 1,
+    "passMode": 2
+  },
+  "narrativeLedgers": [
+    {
+      "label": "I · Existence (t=0.00)",
+      "time": 0,
+      "total": 16533,
+      "active": 0,
+      "consumed": 0,
+      "waiting": 16533,
+      "horizon": 22
+    },
+    {
+      "label": "II · Desire (t=0.14)",
+      "time": 0.14,
+      "total": 16533,
+      "active": 615,
+      "consumed": 1,
+      "waiting": 15917,
+      "horizon": 22
+    },
+    {
+      "label": "III · Attraction (t=0.22)",
+      "time": 0.22,
+      "total": 16533,
+      "active": 5489,
+      "consumed": 29,
+      "waiting": 11015,
+      "horizon": 22.07
+    },
+    {
+      "label": "IV · Everything (t=0.56)",
+      "time": 0.56,
+      "total": 16533,
+      "active": 15920,
+      "consumed": 613,
+      "waiting": 0,
+      "horizon": 24.31
+    },
+    {
+      "label": "V · Consumption (t=0.78)",
+      "time": 0.78,
+      "total": 16533,
+      "active": 13623,
+      "consumed": 2910,
+      "waiting": 0,
+      "horizon": 35.83
+    },
+    {
+      "label": "VI · Nothing (t=1.00)",
+      "time": 1,
+      "total": 16533,
+      "active": 0,
+      "consumed": 16533,
+      "waiting": 0,
+      "horizon": 124
+    }
+  ],
+  "previewDrawMs": 0.1,
+  "previewTotalMs": 5.7
+}

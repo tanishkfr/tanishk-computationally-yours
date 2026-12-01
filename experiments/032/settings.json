@@ -1,0 +1,278 @@
+{
+  "experiment": "032",
+  "title": "O — The Final Composition",
+  "recommendedCollection": "A",
+  "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+  "isSoftwareGpu": false,
+  "previewDrawMs": 0.1,
+  "previewTotalMs": 5.5,
+  "defaults": {
+    "seed": 4,
+    "time": 0.52,
+    "composition": "asymmetric",
+    "abundance": 1.08,
+    "density": 0.76,
+    "markScale": 1,
+    "depth": 1,
+    "richness": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1
+  },
+  "collections": {
+    "A": {
+      "name": "Collection A · Seed 4 (Asymmetric Plunge)",
+      "config": {
+        "seed": 4,
+        "abundance": 1.08,
+        "depth": 1,
+        "density": 0.76,
+        "distortion": 1.05,
+        "markScale": 1,
+        "richness": 1,
+        "attraction": 1,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1
+      },
+      "ledgers": [
+        {
+          "roman": "I",
+          "name": "Existence",
+          "t": 0,
+          "total": 18816,
+          "active": 0,
+          "consumed": 0,
+          "waiting": 18816,
+          "horizon": 22,
+          "consumedPct": 0
+        },
+        {
+          "roman": "II",
+          "name": "Desire",
+          "t": 0.14,
+          "total": 18816,
+          "active": 1008,
+          "consumed": 4,
+          "waiting": 17804,
+          "horizon": 22.01,
+          "consumedPct": 0
+        },
+        {
+          "roman": "III",
+          "name": "Attraction",
+          "t": 0.22,
+          "total": 18816,
+          "active": 5869,
+          "consumed": 36,
+          "waiting": 12911,
+          "horizon": 22.14,
+          "consumedPct": 0.2
+        },
+        {
+          "roman": "IV",
+          "name": "Everything",
+          "t": 0.52,
+          "total": 18816,
+          "active": 18393,
+          "consumed": 423,
+          "waiting": 0,
+          "horizon": 23.9,
+          "consumedPct": 2.2
+        },
+        {
+          "roman": "V",
+          "name": "Consumption",
+          "t": 0.81,
+          "total": 18816,
+          "active": 12537,
+          "consumed": 6279,
+          "waiting": 0,
+          "horizon": 54.22,
+          "consumedPct": 33.4
+        },
+        {
+          "roman": "VI",
+          "name": "Nothing",
+          "t": 1,
+          "total": 18816,
+          "active": 0,
+          "consumed": 18816,
+          "waiting": 0,
+          "horizon": 124,
+          "consumedPct": 100
+        }
+      ]
+    },
+    "B": {
+      "name": "Collection B · Seed 9 (Chromatic Vortex)",
+      "config": {
+        "seed": 9,
+        "abundance": 1.05,
+        "depth": 1.02,
+        "density": 0.76,
+        "distortion": 1.05,
+        "markScale": 1,
+        "richness": 1,
+        "attraction": 1,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1
+      },
+      "ledgers": [
+        {
+          "roman": "I",
+          "name": "Existence",
+          "t": 0,
+          "total": 19111,
+          "active": 0,
+          "consumed": 0,
+          "waiting": 19111,
+          "horizon": 22,
+          "consumedPct": 0
+        },
+        {
+          "roman": "II",
+          "name": "Desire",
+          "t": 0.14,
+          "total": 19111,
+          "active": 909,
+          "consumed": 5,
+          "waiting": 18197,
+          "horizon": 22.02,
+          "consumedPct": 0
+        },
+        {
+          "roman": "III",
+          "name": "Attraction",
+          "t": 0.22,
+          "total": 19111,
+          "active": 5948,
+          "consumed": 36,
+          "waiting": 13127,
+          "horizon": 22.14,
+          "consumedPct": 0.2
+        },
+        {
+          "roman": "IV",
+          "name": "Everything",
+          "t": 0.54,
+          "total": 19111,
+          "active": 18631,
+          "consumed": 480,
+          "waiting": 0,
+          "horizon": 24.13,
+          "consumedPct": 2.5
+        },
+        {
+          "roman": "V",
+          "name": "Consumption",
+          "t": 0.8,
+          "total": 19111,
+          "active": 13780,
+          "consumed": 5331,
+          "waiting": 0,
+          "horizon": 48.69,
+          "consumedPct": 27.9
+        },
+        {
+          "roman": "VI",
+          "name": "Nothing",
+          "t": 1,
+          "total": 19111,
+          "active": 0,
+          "consumed": 19111,
+          "waiting": 0,
+          "horizon": 124,
+          "consumedPct": 100
+        }
+      ]
+    },
+    "C": {
+      "name": "Collection C · Seed 5 (Mineral Strata)",
+      "config": {
+        "seed": 5,
+        "abundance": 1.05,
+        "depth": 1.02,
+        "density": 0.76,
+        "distortion": 1.05,
+        "markScale": 1,
+        "richness": 1,
+        "attraction": 1,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1
+      },
+      "ledgers": [
+        {
+          "roman": "I",
+          "name": "Existence",
+          "t": 0,
+          "total": 21267,
+          "active": 0,
+          "consumed": 0,
+          "waiting": 21267,
+          "horizon": 22,
+          "consumedPct": 0
+        },
+        {
+          "roman": "II",
+          "name": "Desire",
+          "t": 0.14,
+          "total": 21267,
+          "active": 1164,
+          "consumed": 9,
+          "waiting": 20094,
+          "horizon": 22.03,
+          "consumedPct": 0
+        },
+        {
+          "roman": "III",
+          "name": "Attraction",
+          "t": 0.22,
+          "total": 21267,
+          "active": 8243,
+          "consumed": 50,
+          "waiting": 12974,
+          "horizon": 22.18,
+          "consumedPct": 0.2
+        },
+        {
+          "roman": "IV",
+          "name": "Everything",
+          "t": 0.54,
+          "total": 21267,
+          "active": 20794,
+          "consumed": 473,
+          "waiting": 0,
+          "horizon": 23.88,
+          "consumedPct": 2.2
+        },
+        {
+          "roman": "V",
+          "name": "Consumption",
+          "t": 0.8,
+          "total": 21267,
+          "active": 16136,
+          "consumed": 5131,
+          "waiting": 0,
+          "horizon": 44.92,
+          "consumedPct": 24.1
+        },
+        {
+          "roman": "VI",
+          "name": "Nothing",
+          "t": 1,
+          "total": 21267,
+          "active": 0,
+          "consumed": 21267,
+          "waiting": 0,
+          "horizon": 124,
+          "consumedPct": 100
+        }
+      ]
+    }
+  }
+}

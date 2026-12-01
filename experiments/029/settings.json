@@ -1,0 +1,33 @@
+{
+  "experiment": "029",
+  "title": "O — Return to the Artwork",
+  "principle": "Three-dimensional composition. Two-dimensional mark-making. Colour as material.",
+  "selectedStudy": "C (Spatially Projected Abstraction)",
+  "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+  "isSoftwareGpu": false,
+  "defaults": {
+    "seed": 1,
+    "time": 0.56,
+    "composition": "sweep",
+    "studyMode": "C",
+    "tilt": 0.26,
+    "abundance": 1,
+    "attraction": 1,
+    "distortion": 1,
+    "turbulence": 1,
+    "complexity": 1,
+    "diversity": 1,
+    "richness": 1,
+    "depth": 1,
+    "memory": 1
+  },
+  "heroLedger": {
+    "total": 17885,
+    "active": 17275,
+    "consumed": 610,
+    "waiting": 0,
+    "horizon": 24.1
+  },
+  "previewDrawMs": 0,
+  "previewTotalMs": 5.5
+}

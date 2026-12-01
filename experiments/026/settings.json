@@ -1,0 +1,84 @@
+{
+  "artwork": "026",
+  "seed": 1,
+  "canvasMm": [
+    420,
+    594
+  ],
+  "palette": "full",
+  "composition": "auto",
+  "controls": {
+    "abundance": 1,
+    "attraction": 1,
+    "distortion": 1,
+    "turbulence": 1,
+    "complexity": 1,
+    "erosion": 1,
+    "diversity": 1,
+    "richness": 1,
+    "depth": 1,
+    "memory": 1
+  },
+  "prints": [
+    {
+      "name": "Existence",
+      "time": 0,
+      "file": "primary-01.jpg",
+      "active": 0,
+      "consumed": 0,
+      "waiting": 15167,
+      "horizonMm": 23,
+      "renderMs": 81.19999998807907
+    },
+    {
+      "name": "Desire",
+      "time": 0.12,
+      "file": "primary-02.jpg",
+      "active": 657,
+      "consumed": 5,
+      "waiting": 14505,
+      "horizonMm": 23.074965847923714,
+      "renderMs": 1301.2000000029802
+    },
+    {
+      "name": "Attraction",
+      "time": 0.27,
+      "file": "primary-03.jpg",
+      "active": 8947,
+      "consumed": 38,
+      "waiting": 6182,
+      "horizonMm": 23.46515285470842,
+      "renderMs": 1906.9000000059605
+    },
+    {
+      "name": "Everything",
+      "time": 0.6,
+      "file": "primary-04.jpg",
+      "active": 14852,
+      "consumed": 315,
+      "waiting": 0,
+      "horizonMm": 26.120828849965662,
+      "renderMs": 2101.699999988079
+    },
+    {
+      "name": "Consumption",
+      "time": 0.84,
+      "file": "primary-05.jpg",
+      "active": 12688,
+      "consumed": 2479,
+      "waiting": 0,
+      "horizonMm": 42.98201716771968,
+      "renderMs": 1798.699999988079
+    },
+    {
+      "name": "Nothing",
+      "time": 1,
+      "file": "primary-06.jpg",
+      "active": 0,
+      "consumed": 15167,
+      "waiting": 0,
+      "horizonMm": 125,
+      "renderMs": 74
+    }
+  ]
+}

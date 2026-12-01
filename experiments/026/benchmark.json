@@ -1,0 +1,65 @@
+[
+  {
+    "label": "025 baseline",
+    "timings": [
+      {
+        "scale": 1,
+        "ms": 1638
+      },
+      {
+        "scale": 0.5,
+        "ms": 433
+      },
+      {
+        "scale": 1.5,
+        "ms": 3646
+      },
+      {
+        "scale": 1,
+        "ms": 1523
+      }
+    ]
+  },
+  {
+    "label": "026 exact",
+    "timings": [
+      {
+        "scale": 1,
+        "ms": 2288
+      },
+      {
+        "scale": 0.5,
+        "ms": 587
+      },
+      {
+        "scale": 1.5,
+        "ms": 4457
+      },
+      {
+        "scale": 1,
+        "ms": 1921
+      }
+    ]
+  },
+  {
+    "label": "026 approximate",
+    "timings": [
+      {
+        "scale": 1,
+        "ms": 1577
+      },
+      {
+        "scale": 0.5,
+        "ms": 452
+      },
+      {
+        "scale": 1.5,
+        "ms": 3571
+      },
+      {
+        "scale": 1,
+        "ms": 1562
+      }
+    ]
+  }
+]

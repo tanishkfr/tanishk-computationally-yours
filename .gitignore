@@ -16,3 +16,31 @@ __pycache__/
 *.mp4
 *.zip
 raw/
+
+# local full-resolution PNG and intermediate raster passes for experiment 025
+experiments/025/a2-seed-*.png
+experiments/025/pass*.png
+
+# compact, curated motion preview; the 40 MB original encode stays local
+!experiments/025/primary-motion-review.mp4
+
+# Curated 026 motion review; the larger original encode stays local.
+!experiments/026/primary-motion-review.mp4
+
+# Compact 8-second motion test for experiment 027 (6.8 MB).
+!experiments/027/motion-test.mp4
+
+# 24-second 630x890 30fps exhibition motion artwork for experiment 028 (20.0 MB).
+!experiments/028/motion-24s-30fps.mp4
+
+# 8-second motion study for experiment 029 (14.3 MB).
+!experiments/029/motion-study.mp4
+
+# 8-second motion test for experiment 030 (4.6 MB).
+!experiments/030/motion-test.mp4
+
+# 8-second motion study for experiment 031 (7.6 MB).
+!experiments/031/motion-study.mp4
+
+# 8-second motion study for experiment 032 (9.1 MB).
+!experiments/032/motion-study.mp4

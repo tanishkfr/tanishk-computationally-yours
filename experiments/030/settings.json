@@ -1,0 +1,31 @@
+{
+  "experiment": "030",
+  "title": "O — The Art of Everything",
+  "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+  "isSoftwareGpu": false,
+  "defaults": {
+    "seed": 1,
+    "time": 0.56,
+    "composition": "diagonal",
+    "abundance": 1,
+    "hierarchy": 1,
+    "markScale": 1,
+    "depth": 1,
+    "richness": 1,
+    "attraction": 1,
+    "distortion": 1,
+    "turbulence": 1,
+    "memory": 1,
+    "passMode": 2,
+    "throatMode": 2
+  },
+  "heroLedger": {
+    "total": 16533,
+    "active": 15920,
+    "consumed": 613,
+    "waiting": 0,
+    "horizon": 24.31
+  },
+  "previewDrawMs": 0.2,
+  "previewTotalMs": 5.4
+}
