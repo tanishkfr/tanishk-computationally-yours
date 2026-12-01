@@ -678,7 +678,7 @@ Collection A remains the artistic benchmark; 037 preserves its harmony and obliq
 
 # Round 21 — 038: The Universe Press candidate
 
-**Scope:** A new, separate raster Press built on the approved 037 artwork. Collection A remains the exact starting image. The root SVG Press and all earlier experiments are unchanged. See [038 source and usage](https://github.com/tanishkfr/tanishk-computationally-yours/tree/o/visual-development/experiments/038) and [exact settings](https://github.com/tanishkfr/tanishk-computationally-yours/blob/o/visual-development/experiments/038/settings.json). These branch links resolve once this local checkpoint is explicitly authorized for push.
+**Scope:** A new, separate raster Press built on the approved 037 artwork. Collection A remains the exact starting image. The root SVG Press and all earlier experiments are unchanged. See [038 source and usage](https://github.com/tanishkfr/tanishk-computationally-yours/tree/o/visual-development/experiments/038) and [exact settings](https://github.com/tanishkfr/tanishk-computationally-yours/blob/o/visual-development/experiments/038/settings.json).
 
 ### Interface and interaction
 
