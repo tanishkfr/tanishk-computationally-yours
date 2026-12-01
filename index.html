@@ -1,63 +1,98 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Press · Computationally Yours</title>
-<meta name="description" content="A generative press: set the parameters, choose a seed, and print.">
-<link rel="stylesheet" href="press/press.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111110'/%3E%3Crect x='3' y='3' width='14' height='26' fill='%23f7f4ea'/%3E%3Crect x='19' y='3' width='10' height='12' fill='%23db261f'/%3E%3Crect x='19' y='17' width='10' height='12' fill='%23f7f4ea'/%3E%3C/svg%3E">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>O — The Final Composition · Press</title>
+  <meta name="description" content="Oblique gravitational perspective, matte polarized-mineral pigment, multi-scale hyperspeed trajectories, and material-specific consumption drawn into O.">
+  <link rel="stylesheet" href="./experiments/032/press.css">
 </head>
 <body>
-<header class="top">
-  <div class="id"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><div><b id="identity">Loading…</b><span id="title"></span></div></div>
-  <nav class="tabs" role="tablist">
-    <button role="tab" data-tab="press" aria-selected="true">Press</button>
-    <button role="tab" data-tab="sheet" aria-selected="false">Sheet</button>
-    <button role="tab" data-tab="about" aria-selected="false">About</button>
-  </nav>
-</header>
-
-<main>
-  <section id="tab-press" class="tab press">
-    <aside class="controls">
+  <header>
+    <div>
+      <b class="mark">O</b>
+      <span><strong>The Final Composition</strong><small>Computationally Yours · Experiment 032</small></span>
+    </div>
+    <p>Everything held. Everything lost.</p>
+  </header>
+  <main>
+    <aside class="controls" aria-label="Artwork controls">
+      <h2>Universe</h2>
       <div class="seedbox">
         <label for="seed">Seed</label>
         <div class="seedrow">
-          <button type="button" id="seed-prev" aria-label="Previous seed">←</button>
-          <input id="seed" type="text" inputmode="numeric" spellcheck="false">
-          <button type="button" id="seed-next" aria-label="Next seed">→</button>
-          <button type="button" id="seed-rand" aria-label="Random seed" title="Random seed">⚄</button>
+          <input id="seed" type="number" value="4" min="1" max="999999">
+          <button id="seed-rand" type="button">Random</button>
         </div>
       </div>
-      <div id="params"></div>
-      <button type="button" class="ghost" id="reset">Reset to defaults</button>
-    </aside>
-    <div class="stage-wrap">
-      <div class="stage" id="stage" aria-live="polite"></div>
-      <div class="bar">
-        <span class="status" id="status"></span>
-        <span class="actions">
-          <button type="button" class="primary" id="dl-svg">Download SVG</button>
-          <span class="png"><button type="button" id="dl-png">Download PNG</button><select id="ppi" aria-label="PNG resolution"><option value="72">screen</option><option value="150">150 PPI</option><option value="300" selected>300 PPI</option></select></span>
-          <button type="button" id="copy-link">Copy link</button>
-        </span>
+      <div class="param">
+        <label for="time">Time <output id="timeValue">0.52</output></label>
+        <input id="time" type="range" min="0" max="1" step="0.001" value="0.52">
+        <div class="transport">
+          <button id="play" type="button">Play</button>
+          <button id="restart" type="button">Restart</button>
+          <span id="stage-label">Everything</span>
+        </div>
       </div>
-    </div>
-  </section>
+      <div class="param">
+        <label for="composition">Gesture</label>
+        <select id="composition">
+          <option value="auto">Seeded</option>
+          <option value="diagonal">Diagonal Current</option>
+          <option value="streams">Interlocking Streams</option>
+          <option value="cellular">Converging Strata</option>
+          <option value="asymmetric">Asymmetric Collapse</option>
+          <option value="strata">Overlapping Planes</option>
+        </select>
+      </div>
+      <div class="param"><label for="abundance">Abundance <output id="abundanceValue">1.08</output></label><input id="abundance" type="range" min="0.6" max="1.4" step="0.05" value="1.08"></div>
 
-  <section id="tab-sheet" class="tab sheet" hidden>
-    <div class="sheet-head"><p>Twenty seeds with the current parameters. Choose one to open it in the press.</p><span><button type="button" id="sheet-prev">← Previous 20</button><button type="button" id="sheet-next">Next 20 →</button></span></div>
-    <div class="grid" id="grid"></div>
-  </section>
+      <h2>Material &amp; Depth</h2>
+      <div class="param"><label for="density">Texture density <output id="densityValue">0.76</output></label><input id="density" type="range" min="0.25" max="1.25" step="0.05" value="0.76"></div>
+      <div class="param"><label for="markScale">Mark scale <output id="markScaleValue">1.00</output></label><input id="markScale" type="range" min="0.6" max="1.5" step="0.05" value="1"></div>
+      <div class="param"><label for="depth">Gravitational perspective <output id="depthValue">1.00</output></label><input id="depth" type="range" min="0" max="1.5" step="0.05" value="1.00"></div>
+      <div class="param"><label for="richness">Colour complexity <output id="richnessValue">1.00</output></label><input id="richness" type="range" min="0.3" max="1.4" step="0.05" value="1"></div>
 
-  <section id="tab-about" class="tab about" hidden>
-    <article id="about"></article>
-  </section>
-</main>
+      <h2>Gravity &amp; Collapse</h2>
+      <div class="param"><label for="attraction">Attraction <output id="attractionValue">1.00</output></label><input id="attraction" type="range" min="0.65" max="1.35" step="0.05" value="1"></div>
+      <div class="param"><label for="distortion">Angular distortion <output id="distortionValue">1.05</output></label><input id="distortion" type="range" min="0" max="1.5" step="0.05" value="1.05"></div>
+      <div class="param"><label for="turbulence">Turbulence <output id="turbulenceValue">1.00</output></label><input id="turbulence" type="range" min="0" max="1.5" step="0.1" value="1"></div>
+      <div class="param"><label for="destruction">Collapse breakup <output id="destructionValue">1.00</output></label><input id="destruction" type="range" min="0" max="1.5" step="0.05" value="1"></div>
+      <div class="param"><label for="memory">Spectral memory <output id="memoryValue">1.00</output></label><input id="memory" type="range" min="0" max="1.5" step="0.1" value="1"></div>
+      <button id="reset" type="button" class="reset">Reset settings</button>
+    </aside>
 
-<footer class="foot"><span>A generative press · Computationally Yours · Srishti Manipal Institute · Interim 2026</span><a id="repo-link" href="#">Repository</a></footer>
-
-<script type="module" src="press/press.js"></script>
+    <section class="stage" aria-label="Artwork preview">
+      <div class="artwrap">
+        <canvas id="art" width="420" height="594" role="img" aria-label="Matte procedural mineral, cellular, and printmaking artwork descending obliquely into a growing dark void"></canvas>
+      </div>
+      <div class="toolbar">
+        <div>
+          <strong id="art-stage">Everything</strong>
+          <small id="ledger"></small>
+        </div>
+        <div class="export">
+          <button id="present" type="button">Present</button>
+          <label for="resolution">Preview</label>
+          <select id="resolution">
+            <option value="1">420 × 594</option>
+            <option value="1.5">630 × 891</option>
+            <option value="2">840 × 1188</option>
+          </select>
+          <label for="export-size">Still</label>
+          <select id="export-size">
+            <option value="1">Review (420 × 594)</option>
+            <option value="3">High-Res (1260 × 1782)</option>
+            <option value="5.905">A4 · 300 PPI (2480 × 3508)</option>
+            <option value="11.811">A2 · 300 PPI (4961 × 7016)</option>
+          </select>
+          <button id="download" type="button" class="primary">Download PNG</button>
+        </div>
+      </div>
+      <p class="note"><span id="export-status">WebGL2 final-composition matte artwork.</span> · <a href="./svg-press.html" style="color:inherit">Original SVG Press</a></p>
+      <button id="exit-present" type="button">Exit presentation</button>
+    </section>
+  </main>
+  <script type="module" src="./experiments/032/study.js"></script>
 </body>
 </html>
