@@ -1,0 +1,412 @@
+{
+  "regionScale": [
+    {
+      "seed": 4,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        11.526,
+        10.714
+      ]
+    },
+    {
+      "seed": 1,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        7.091,
+        12.639
+      ]
+    },
+    {
+      "seed": 23,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        16.748,
+        12.257
+      ]
+    }
+  ],
+  "dominance": [
+    {
+      "seed": 4,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        2.009,
+        6.053
+      ]
+    },
+    {
+      "seed": 1,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        12.916,
+        22.891
+      ]
+    },
+    {
+      "seed": 23,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        10.918,
+        28.656
+      ]
+    }
+  ],
+  "richness": [
+    {
+      "seed": 4,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        12.235,
+        19.183
+      ]
+    },
+    {
+      "seed": 1,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        12.176,
+        18.672
+      ]
+    },
+    {
+      "seed": 23,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        10.543,
+        17.427
+      ]
+    }
+  ],
+  "density": [
+    {
+      "seed": 4,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        1.927,
+        2.469
+      ]
+    },
+    {
+      "seed": 1,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        2.878,
+        3.44
+      ]
+    },
+    {
+      "seed": 23,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        1.883,
+        2.415
+      ]
+    }
+  ],
+  "diversity": [
+    {
+      "seed": 4,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        3.397,
+        5.89
+      ]
+    },
+    {
+      "seed": 1,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        2.599,
+        5.504
+      ]
+    },
+    {
+      "seed": 23,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        2.637,
+        5.579
+      ]
+    }
+  ],
+  "markScale": [
+    {
+      "seed": 4,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        1.905,
+        2.197
+      ]
+    },
+    {
+      "seed": 1,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        3.166,
+        3.251
+      ]
+    },
+    {
+      "seed": 23,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        1.774,
+        1.917
+      ]
+    }
+  ],
+  "depth": [
+    {
+      "seed": 4,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        6.083,
+        8.225
+      ]
+    },
+    {
+      "seed": 1,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        6.895,
+        9.578
+      ]
+    },
+    {
+      "seed": 23,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        7.208,
+        11.304
+      ]
+    }
+  ],
+  "attraction": [
+    {
+      "seed": 4,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        13.744,
+        18.021
+      ]
+    },
+    {
+      "seed": 1,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        17.553,
+        23.707
+      ]
+    },
+    {
+      "seed": 23,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        11.587,
+        15.922
+      ]
+    }
+  ],
+  "distortion": [
+    {
+      "seed": 4,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        2.833,
+        5.091
+      ]
+    },
+    {
+      "seed": 1,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        3.244,
+        6.502
+      ]
+    },
+    {
+      "seed": 23,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        2.602,
+        5.148
+      ]
+    }
+  ],
+  "turbulence": [
+    {
+      "seed": 4,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        2.066,
+        4.985
+      ]
+    },
+    {
+      "seed": 1,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        2.317,
+        5.313
+      ]
+    },
+    {
+      "seed": 23,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        2.34,
+        5.589
+      ]
+    }
+  ],
+  "destruction": [
+    {
+      "seed": 4,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        9.323,
+        31.267
+      ]
+    },
+    {
+      "seed": 1,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        13.639,
+        40.398
+      ]
+    },
+    {
+      "seed": 23,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        9.754,
+        32.479
+      ]
+    }
+  ],
+  "memory": [
+    {
+      "seed": 4,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        0.219,
+        0.436
+      ]
+    },
+    {
+      "seed": 1,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        0.216,
+        0.429
+      ]
+    },
+    {
+      "seed": 23,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        0.179,
+        0.356
+      ]
+    }
+  ],
+  "time": [
+    {
+      "seed": 4,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        41.929,
+        0.598
+      ]
+    },
+    {
+      "seed": 1,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        54.237,
+        0.594
+      ]
+    },
+    {
+      "seed": 23,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        37.279,
+        0.543
+      ]
+    }
+  ],
+  "seed": [
+    {
+      "seed": 4,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        18.813,
+        34.67
+      ]
+    },
+    {
+      "seed": 1,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        30.411,
+        49.43
+      ]
+    },
+    {
+      "seed": 23,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        30.411,
+        49.43
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "seed": 4,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        11.201,
+        5.33,
+        15.628,
+        38.588,
+        27.837
+      ]
+    },
+    {
+      "seed": 1,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        21.933,
+        3.843,
+        24.531,
+        29.018,
+        25.113
+      ]
+    },
+    {
+      "seed": 23,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        18.817,
+        30.516,
+        0.0,
+        38.574,
+        23.981
+      ]
+    }
+  ],
+  "harmony": [
+    {
+      "seed": 4,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        28.222,
+        39.759,
+        30.791,
+        42.892,
+        27.563,
+        24.403,
+        43.55,
+        20.805,
+        20.382,
+        28.991,
+        43.382,
+        24.606,
+        42.705
+      ]
+    },
+    {
+      "seed": 1,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        27.473,
+        37.857,
+        28.196,
+        46.687,
+        25.478,
+        25.761,
+        45.745,
+        23.743,
+        21.14,
+        30.006,
+        37.584,
+        33.527,
+        38.406
+      ]
+    },
+    {
+      "seed": 23,
+      "meanAbsoluteChannelDifferencePctFromFirst": [
+        41.064,
+        24.823,
+        34.085,
+        26.781,
+        26.342,
+        25.933,
+        35.699,
+        34.605,
+        29.592,
+        32.546,
+        34.776,
+        33.425,
+        25.268
+      ]
+    }
+  ]
+}

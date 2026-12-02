@@ -1,0 +1,20 @@
+node --test --test-isolation=none tests/simulation.test.mjs experiments/041/genesis.test.mjs
+Exit code 0
+
+✔ canonical keys, UTC Moment, seed and origin are stable (16.8391ms)
+✔ Daily uses the UTC date and only changes on explicit construction (3.8987ms)
+✔ astronomical phase tracks reference new and full moons approximately (0.3587ms)
+✔ artwork and collection IDs change while origin stays fixed (2.428ms)
+✔ mass is conserved, radius grows, and matter reaches the horizon (417.2192ms)
+✔ line crossing the entire horizon is split at its boundary (0.3987ms)
+✔ fragmentation splits existing mass instead of adding mass (56.2802ms)
+✔ rendered matter segments stay outside the horizon (112.637ms)
+✔ seeking another time does not change a seeded render (135.3297ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 814.291

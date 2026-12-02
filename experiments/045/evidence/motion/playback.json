@@ -1,0 +1,74 @@
+[
+  {
+    "file": "experiments/045/evidence/motion/collection-A.webm",
+    "wallSeconds": 16.7842458,
+    "stages": [
+      {
+        "label": "I — Existence",
+        "time": 0,
+        "elapsedMs": 15
+      },
+      {
+        "label": "II — Desire",
+        "time": 0.06,
+        "elapsedMs": 1017
+      },
+      {
+        "label": "III — Attraction",
+        "time": 0.19,
+        "elapsedMs": 3179
+      },
+      {
+        "label": "IV — Everything",
+        "time": 0.36,
+        "elapsedMs": 6017
+      },
+      {
+        "label": "V — Consumption",
+        "time": 0.65,
+        "elapsedMs": 10858
+      },
+      {
+        "label": "VI — Nothing",
+        "time": 0.96,
+        "elapsedMs": 16031
+      }
+    ]
+  },
+  {
+    "file": "experiments/045/evidence/motion/diagonal-1.webm",
+    "wallSeconds": 16.781034400000003,
+    "stages": [
+      {
+        "label": "I — Existence",
+        "time": 0,
+        "elapsedMs": 13
+      },
+      {
+        "label": "II — Desire",
+        "time": 0.06,
+        "elapsedMs": 1023
+      },
+      {
+        "label": "III — Attraction",
+        "time": 0.19,
+        "elapsedMs": 3190
+      },
+      {
+        "label": "IV — Everything",
+        "time": 0.36,
+        "elapsedMs": 6023
+      },
+      {
+        "label": "V — Consumption",
+        "time": 0.65,
+        "elapsedMs": 10854
+      },
+      {
+        "label": "VI — Nothing",
+        "time": 0.96,
+        "elapsedMs": 16020
+      }
+    ]
+  }
+]

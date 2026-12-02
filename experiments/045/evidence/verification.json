@@ -1,0 +1,83 @@
+{
+  "browserErrors": [],
+  "baselineHash": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8",
+  "accessibility": {
+    "view": [],
+    "create": [],
+    "print": [],
+    "collection": []
+  },
+  "deterministicSeeking": true,
+  "keyboardChapterFocus": true,
+  "Moment": {
+    "seed": 690046,
+    "originId": "d671d43e50163a56ef94da1b5a9bcbd9ccbb51d290d47a037fe172b0a75017c6",
+    "timestampUtc": "2026-12-03T05:24:18.500Z"
+  },
+  "Daily": {
+    "seed": 401552,
+    "originId": "b653986088cab41aa0074b7ca511a195607d875f707545875698ea9dd203d6b0",
+    "dateUtc": "2026-12-03"
+  },
+  "historicalReproduction": {
+    "originId": "32f6024d89b12c407da44827baba7b4496f6096d6dd6b1d4680232ff113b064d",
+    "artworkId": "6427a3657cffe3f833f81dc5582c993b12f5a35f54da647a7d26434745b79640",
+    "collectionId": "2e7cb3d0da9b66e9a60badf2335e2f0d53a5f79d45d9437a44f3fcab99f1b066",
+    "printArtworkIds": [
+      "cb314d8c65863338ceeb1e0f2957830272349287ee73fa0ad5362580e0e0b6f2",
+      "65a6ab814cbb515d3d94170203490ca773d8abb96b3af376f18424dbf8b64c30",
+      "393b318e7bf95d49136f99811e5e75321c57b51f13ee6866a4f3050fcc6f0a39",
+      "6427a3657cffe3f833f81dc5582c993b12f5a35f54da647a7d26434745b79640",
+      "f6dd1fe57acb9887582c9b5e92878bc42f093448931e591b5dcfbaf47f4240cc",
+      "0710967614c1948d86a6e6facc4975258ffdacf95bf135b0cbad453dd75fdf2d"
+    ]
+  },
+  "exportFailureRecovery": true,
+  "legacySave": true,
+  "collectionZip": {
+    "filename": "O_seed-19_six-prints_review.zip",
+    "zipEntries": [
+      "01-existence.png",
+      "02-desire.png",
+      "03-attraction.png",
+      "04-everything.png",
+      "05-consumption.png",
+      "06-nothing.png",
+      "reproduction-settings.json",
+      "origin-record.txt"
+    ]
+  },
+  "presentation": true,
+  "rendering": {
+    "inventorySamples": 1212,
+    "finalNothingMatches": 12,
+    "tiledExactlyMatches": false,
+    "tiledMeanMaxChannelDifference": 0.0005812089145422479,
+    "previewMedianRenderMs": 11,
+    "previewP95RenderMs": 13,
+    "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+  },
+  "reflow": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "view": true,
+      "create": true,
+      "collection": true,
+      "print": true
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "view": true,
+      "create": true,
+      "collection": true,
+      "print": true
+    }
+  ],
+  "webglFallbackAndCatalogueRetry": true
+}

@@ -1,5 +1,7 @@
 # O / Experiment 044 — Gravitational spatial deformation
 
+Archived as artistic research by [Experiment 045](../045/README.md). [B expressive / Diagonal 1](./?preset=hero-diagonal-1&variant=B-expressive&time=0.52) remains an individual study alongside its [A4 proof](evidence/print/diagonal-1-B-expressive-a4.png) and [motion comparison](evidence/motion-diagonal-1.webm). The Final Edition uses 041.
+
 Study renderer on `o/visual-development`, based on the approved Experiment 041 at `63f4ced`. The recommendation is to retain 041 for the complete collection and review **B expressive / Diagonal 1** as the strongest isolated gravitational study. **D expressive / Collection A** and **D expressive / Currents 23** show what a structural gap can do, and where it can overwhelm the opening.
 
 ## Five studies at three strengths

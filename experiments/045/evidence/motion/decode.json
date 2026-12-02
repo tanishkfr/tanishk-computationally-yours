@@ -1,0 +1,50 @@
+[
+  {
+    "file": "experiments/045/evidence/motion/collection-A.webm",
+    "sampledVideoSeconds": [
+      0.72,
+      2.3,
+      4.8,
+      8.64,
+      13.64,
+      17.06
+    ],
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "vp9",
+        "width": 1280,
+        "height": 800,
+        "nb_read_frames": "450"
+      }
+    ],
+    "format": {
+      "duration": "18.000000"
+    }
+  },
+  {
+    "file": "experiments/045/evidence/motion/diagonal-1.webm",
+    "sampledVideoSeconds": [
+      0.72,
+      2.31,
+      4.81,
+      8.64,
+      13.64,
+      17.05
+    ],
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "vp9",
+        "width": 1280,
+        "height": 800,
+        "nb_read_frames": "451"
+      }
+    ],
+    "format": {
+      "duration": "18.040000"
+    }
+  }
+]

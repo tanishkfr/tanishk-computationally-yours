@@ -1,0 +1,167 @@
+[
+  {
+    "file": "experiments/045/evidence/artworks/O_b2bbd53ec447_seed-4_t-0.52_4961x7016.png",
+    "size": [
+      4961,
+      7016
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "mode": "RGBA",
+    "opaque": true,
+    "profileEmbedded": false,
+    "sRGBChunk": true
+  },
+  {
+    "file": "experiments/045/evidence/artworks/O_8b9d0879873e_seed-1_t-0.52_4961x7016.png",
+    "size": [
+      4961,
+      7016
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "mode": "RGBA",
+    "opaque": true,
+    "profileEmbedded": false,
+    "sRGBChunk": true
+  },
+  {
+    "file": "experiments/045/evidence/artworks/O_ab97693eb54c_seed-19_t-0.52_4961x7016.png",
+    "size": [
+      4961,
+      7016
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "mode": "RGBA",
+    "opaque": true,
+    "profileEmbedded": false,
+    "sRGBChunk": true
+  },
+  {
+    "file": "experiments/045/evidence/artworks/O_7de39defcf4c_seed-305572_t-0.52_4961x7016.png",
+    "size": [
+      4961,
+      7016
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "mode": "RGBA",
+    "opaque": true,
+    "profileEmbedded": false,
+    "sRGBChunk": true
+  },
+  {
+    "file": "experiments/045/evidence/artworks/O_6b103fa4a5b1_seed-6_t-0.52_4961x7016.png",
+    "size": [
+      4961,
+      7016
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "mode": "RGBA",
+    "opaque": true,
+    "profileEmbedded": false,
+    "sRGBChunk": true
+  },
+  {
+    "file": "experiments/045/evidence/artworks/O_7160ce5ab473_seed-26_t-0.52_4961x7016.png",
+    "size": [
+      4961,
+      7016
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "mode": "RGBA",
+    "opaque": true,
+    "profileEmbedded": false,
+    "sRGBChunk": true
+  },
+  {
+    "file": "experiments/045/evidence/artworks/O_c80927cd88f3_seed-13_t-0.52_4961x7016.png",
+    "size": [
+      4961,
+      7016
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "mode": "RGBA",
+    "opaque": true,
+    "profileEmbedded": false,
+    "sRGBChunk": true
+  },
+  {
+    "file": "experiments/045/evidence/artworks/O_0d3460b2f623_seed-968840_t-0.52_4961x7016.png",
+    "size": [
+      4961,
+      7016
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "mode": "RGBA",
+    "opaque": true,
+    "profileEmbedded": false,
+    "sRGBChunk": true
+  },
+  {
+    "file": "experiments/045/evidence/proofs/O_b2bbd53ec447_seed-4_t-0.52_2480x3508.png",
+    "size": [
+      2480,
+      3508
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "mode": "RGBA",
+    "opaque": true,
+    "profileEmbedded": false,
+    "sRGBChunk": true
+  },
+  {
+    "file": "experiments/045/evidence/proofs/O_8b9d0879873e_seed-1_t-0.52_2480x3508.png",
+    "size": [
+      2480,
+      3508
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "mode": "RGBA",
+    "opaque": true,
+    "profileEmbedded": false,
+    "sRGBChunk": true
+  },
+  {
+    "file": "experiments/045/evidence/proofs/O_7160ce5ab473_seed-26_t-0.52_2480x3508.png",
+    "size": [
+      2480,
+      3508
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "mode": "RGBA",
+    "opaque": true,
+    "profileEmbedded": false,
+    "sRGBChunk": true
+  }
+]

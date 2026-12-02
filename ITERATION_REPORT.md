@@ -914,3 +914,29 @@ The same six times were used for three matched narratives. The early approach ma
 - The five recorded Genesis origins regenerated with the same settings and full Origin IDs. The approved 041 browser restored a legacy save, imported and re-exported the archived reproduction record with the same Artwork, Collection, and six print IDs, and downloaded its review PNG under the recorded naming rules. 044 uses study labels. The Press and 041, 042, and 043 files match their respective branch checkpoints. Nine existing simulation and Genesis tests passed. [Browser compatibility](experiments/044/evidence/verification.json).
 
 The render and playback checks used Chromium with the local NVIDIA GPU. The A4 proofs are screen-reviewed digital files, so paper, ink and physical shadow separation remain untested. The most visible remaining problem is artistic. Engraved lines can still read as contours, and a convincing sense of descent depends on how each seed's material meets the opening. [Proofs and full-size artworks](experiments/044/README.md#matched-visual-review).
+
+## Round 28 — 045 Final Edition
+
+The Final Edition begins at the verified Experiment 044 checkpoint `69a68ae`. It runs the approved 041 renderer and Genesis code directly, retaining renderer version `039`, the 041 Collection A reference hash and the six-stage ledger. The additional spatial deformations close as research. [044 archive](experiments/044/README.md) · [B expressive / Diagonal 1 print comparison](experiments/044/evidence/print/diagonal-1-comparison.jpg) · [045 evidence index](experiments/045/README.md)
+
+### Press review
+
+View opens on Everything with the artwork occupying the height of the desktop, a serif stage label to its left and a thin timeline underneath. Create moves the controls to one group at a time. Collection gives the eight works their own gallery and keeps the existing six editable moments available. Print changes the interface to a light paper tone and shows the current seed, stage and output dimensions. A second review refined the slider weight, tightened the mobile control groups, reduced thumbnail payload and checked that the print dialog remained readable at 320 px. [Desktop comparison](experiments/045/README.md#press-review) · [Mobile View](experiments/045/evidence/after/mobile-390.png) · [Mobile collection](experiments/045/evidence/after/mobile-collection-390.png)
+
+### Parameter and curation checks
+
+The audit compared 16 artwork controls across three configurations. Inward pull is most legible at Attraction, breakup at Consumption and the thin spectral memory at Nothing. A native A2 comparison confirmed that texture scale changes engraving spacing. The visible turbulence control was retired because its edge waviness overlapped with Bend and Texture complexity. Reproduction still honours historical turbulence values. Numeric ranges, mappings and defaults keep their 041 meanings. [Parameter review](experiments/045/README.md#parameter-comparisons) · [A2 texture comparison](experiments/045/evidence/parameters/markScale-native-a2.jpg)
+
+The eight works were selected from 40 candidates, including the five established presets and five recorded Genesis origins. Collection A, Diagonal 1 and Nested 6 remain in the sequence. Teal Fault brings a narrow palette, Vermilion Plume leaves a larger field of blue, and Cold Deposit supplies the deepest cool shadows. Ochre Basin and Orange Descent conclude the sequence with different yellow and orange approaches to O. [Final contact sheet](experiments/045/evidence/curation/final-edition.jpg) · [Full-resolution works and reproduction records](experiments/045/README.md#finalist-collection)
+
+### Narrative and print checks
+
+The new replay action runs from Existence to the spectral trace of Nothing and pauses at the endpoint. The two recorded playbacks completed in about 16.8 seconds on the review machine. Consumption's quick fragmentation and the legibility of the final trace deserve an exhibition-scale viewing. [Narrative stills](experiments/045/evidence/narrative.jpg) · [Playback filmstrip](experiments/045/evidence/motion/playback-contact.jpg)
+
+Eight A2 files and three A4 test files decoded at native dimensions with 300 PPI and an explicit sRGB declaration. Diagonal 1's fine engraving and the low blue separation in Cold Deposit were reviewed with one-to-one digital crops. A2 and A4 placement proofs record proposed paper margins and identification outside the image. Physical paper, ink, shadow separation, size and colour remain for physical proofing. [Print verification and proofs](experiments/045/README.md#print-verification)
+
+### Technical checks and approval
+
+The browser reproduced the 041 reference image after seeking. All 1,212 sampled inventory states conserved matter and all 12 final Nothing images matched 041. The archived reproduction record retained its Origin, Artwork, Collection and all six print IDs. The UI opened legacy and current saves, generated Moment and Daily origins, recovered from simulated import, export, collection and WebGL failures, and produced a six-print ZIP. The four Axe-scanned desktop states reported no violations. Narrow reflow and keyboard interactions were exercised in Chromium. All nine existing simulation and Genesis tests passed. [Verification results](experiments/045/evidence/verification.json)
+
+The selection, titles and paper margins are review decisions for this edition. The public Press remains on its existing publication until the Final Edition is explicitly approved. Physical prints, additional browser engines, real phones and assistive technology review remain open.

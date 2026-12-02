@@ -1,0 +1,2463 @@
+{
+  "environment": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36",
+    "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+  },
+  "baseline": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8",
+  "audit": {
+    "regionScale": {
+      "time": 0.52,
+      "levels": [
+        0.6,
+        1.05,
+        1.5
+      ],
+      "rows": [
+        {
+          "case": "hero-collection-A",
+          "seed": 4,
+          "images": [
+            {
+              "file": "regionScale-hero-collection-A-0",
+              "value": 0.6,
+              "sha256": "eb89f2404cbb5112cb85eca1186fb47ab82d6259f67750a695b4a2e336b3e2ec"
+            },
+            {
+              "file": "regionScale-hero-collection-A-1",
+              "value": 1.05,
+              "sha256": "b3f0b53b7114d29c64ab1c02f992e8a3ee044e055fc8de9f1daa69cac3d4d82e"
+            },
+            {
+              "file": "regionScale-hero-collection-A-2",
+              "value": 1.5,
+              "sha256": "f32995ff24c67de0bd98f1db87dc574bfe76ef2f0c4267f24e7fb71e9e4a9a14"
+            }
+          ]
+        },
+        {
+          "case": "hero-diagonal-1",
+          "seed": 1,
+          "images": [
+            {
+              "file": "regionScale-hero-diagonal-1-0",
+              "value": 0.6,
+              "sha256": "4ce0f880ee351f088ec028edcf8734979b044d9817e6482783341aab4c4ffce5"
+            },
+            {
+              "file": "regionScale-hero-diagonal-1-1",
+              "value": 1.05,
+              "sha256": "c41c3692ce92d2dc5000293e8aa1c6896c71f37ff5b188e1787e03426ef63039"
+            },
+            {
+              "file": "regionScale-hero-diagonal-1-2",
+              "value": 1.5,
+              "sha256": "d3998851666569d60409bba1b134aa045c1f036669cda7a7f2f24c20090447a7"
+            }
+          ]
+        },
+        {
+          "case": "hero-currents-23",
+          "seed": 23,
+          "images": [
+            {
+              "file": "regionScale-hero-currents-23-0",
+              "value": 0.6,
+              "sha256": "12282009c59cd9956fefbcf93e1b4e7cd970bb11b7f16bb08ed6872089d3b088"
+            },
+            {
+              "file": "regionScale-hero-currents-23-1",
+              "value": 1.05,
+              "sha256": "97d99b5f3d2197603042c27443cabe7cb26af8b4187e8bfa025afa620577abe3"
+            },
+            {
+              "file": "regionScale-hero-currents-23-2",
+              "value": 1.5,
+              "sha256": "849df83ed226fd600ae2e1f4b7a9df400a025deb7719b4c1da9dcfb8bb643522"
+            }
+          ]
+        }
+      ]
+    },
+    "dominance": {
+      "time": 0.52,
+      "levels": [
+        0.3,
+        0.65,
+        1
+      ],
+      "rows": [
+        {
+          "case": "hero-collection-A",
+          "seed": 4,
+          "images": [
+            {
+              "file": "dominance-hero-collection-A-0",
+              "value": 0.3,
+              "sha256": "40d9a5496dff6bf423fa51baab4c04803d3ab0dcdfba823cc49be4f837a8c07c"
+            },
+            {
+              "file": "dominance-hero-collection-A-1",
+              "value": 0.65,
+              "sha256": "33d3aab1196bb5cd71159a383d8feadb73f0c447d2380d780e721239d8a1bcde"
+            },
+            {
+              "file": "dominance-hero-collection-A-2",
+              "value": 1,
+              "sha256": "816bf7c7616706b74cc9eeb3cccdc7b9a833e4665b373d11dc2eb6b8366a5369"
+            }
+          ]
+        },
+        {
+          "case": "hero-diagonal-1",
+          "seed": 1,
+          "images": [
+            {
+              "file": "dominance-hero-diagonal-1-0",
+              "value": 0.3,
+              "sha256": "26639f6757a704a48591687dac99fd2b665f3e4a4c88753b7d5ba7ac6690fb10"
+            },
+            {
+              "file": "dominance-hero-diagonal-1-1",
+              "value": 0.65,
+              "sha256": "b1951bd5776b04aa91a63837436cf03de11542aa6865bf713474779c31ad72a0"
+            },
+            {
+              "file": "dominance-hero-diagonal-1-2",
+              "value": 1,
+              "sha256": "3b7dcd9a8ed9c48b86c5b873d8839785bcacb3a2ac8fbe4628478fef41fcc358"
+            }
+          ]
+        },
+        {
+          "case": "hero-currents-23",
+          "seed": 23,
+          "images": [
+            {
+              "file": "dominance-hero-currents-23-0",
+              "value": 0.3,
+              "sha256": "9a12dda95990070531e14baa52d455959556038e9d7d443f23ca75d889dd5fd5"
+            },
+            {
+              "file": "dominance-hero-currents-23-1",
+              "value": 0.65,
+              "sha256": "33c9af2103ec9d35269e852c73353847c845293753c093975ceedf4afaf408f4"
+            },
+            {
+              "file": "dominance-hero-currents-23-2",
+              "value": 1,
+              "sha256": "b85a1b924c0bed3d022d6d2909e368c023d166ee825947e626eff4798c6d610a"
+            }
+          ]
+        }
+      ]
+    },
+    "richness": {
+      "time": 0.52,
+      "levels": [
+        0.4,
+        0.88,
+        1.35
+      ],
+      "rows": [
+        {
+          "case": "hero-collection-A",
+          "seed": 4,
+          "images": [
+            {
+              "file": "richness-hero-collection-A-0",
+              "value": 0.4,
+              "sha256": "05548e0b5dea5dba838ae5113cf3da2579317e43dd669312be6e18d9e8779170"
+            },
+            {
+              "file": "richness-hero-collection-A-1",
+              "value": 0.88,
+              "sha256": "d95952d0603e98a14039ac01826e3342f170201b0f0640e5727db8fd610bca1d"
+            },
+            {
+              "file": "richness-hero-collection-A-2",
+              "value": 1.35,
+              "sha256": "11011d5815464ad35adaa55bccc7eb6954e9ebd58e48513fb5cc4b62e20e8ebe"
+            }
+          ]
+        },
+        {
+          "case": "hero-diagonal-1",
+          "seed": 1,
+          "images": [
+            {
+              "file": "richness-hero-diagonal-1-0",
+              "value": 0.4,
+              "sha256": "2d5248de24e834856f797cea0a895ed71b1c5e13b1c75a90730c460dab182934"
+            },
+            {
+              "file": "richness-hero-diagonal-1-1",
+              "value": 0.88,
+              "sha256": "aa7b9c6c481405f5cccc9eb285072bea43d0a9896fed2e1ec3a98029d10fefb8"
+            },
+            {
+              "file": "richness-hero-diagonal-1-2",
+              "value": 1.35,
+              "sha256": "036cdf7681d23e8550b17800ed875dca0e69480bb8c9c43ac94fef4b9d97fd7f"
+            }
+          ]
+        },
+        {
+          "case": "hero-currents-23",
+          "seed": 23,
+          "images": [
+            {
+              "file": "richness-hero-currents-23-0",
+              "value": 0.4,
+              "sha256": "057c54c06eedd55b378137439666d072baa79771e4d0c5b91fd9c80a0d6fdc7d"
+            },
+            {
+              "file": "richness-hero-currents-23-1",
+              "value": 0.88,
+              "sha256": "78721097fe0b587cb95df170184f54cc00f8a7eddd7b5205c58b6374b3a95132"
+            },
+            {
+              "file": "richness-hero-currents-23-2",
+              "value": 1.35,
+              "sha256": "596958875578121ae1fb42526b242b6f4597de24c767471e12a8094f526a06bb"
+            }
+          ]
+        }
+      ]
+    },
+    "density": {
+      "time": 0.52,
+      "levels": [
+        0.2,
+        0.65,
+        1.1
+      ],
+      "rows": [
+        {
+          "case": "hero-collection-A",
+          "seed": 4,
+          "images": [
+            {
+              "file": "density-hero-collection-A-0",
+              "value": 0.2,
+              "sha256": "7bd21640556a58f4d4ed735ba8abc6b4d63e8affb373e857f27e37cb4e5563cd"
+            },
+            {
+              "file": "density-hero-collection-A-1",
+              "value": 0.65,
+              "sha256": "8fc7fc5e90d0a09845be8981f1bb505e6fa9eeb4126ad6e3c18e7286a5279d4a"
+            },
+            {
+              "file": "density-hero-collection-A-2",
+              "value": 1.1,
+              "sha256": "5a3c337bf2c9515109b2c10446d4c7fb222fb79c37de071cf669102879db011d"
+            }
+          ]
+        },
+        {
+          "case": "hero-diagonal-1",
+          "seed": 1,
+          "images": [
+            {
+              "file": "density-hero-diagonal-1-0",
+              "value": 0.2,
+              "sha256": "389bd7bba18537fd7101945cc71cbe2d667b7537fb1c3dfc274c9c799a43d3b4"
+            },
+            {
+              "file": "density-hero-diagonal-1-1",
+              "value": 0.65,
+              "sha256": "db00773539d6497b713beb60ce785cac76c818644b016af3825666ab0625d2aa"
+            },
+            {
+              "file": "density-hero-diagonal-1-2",
+              "value": 1.1,
+              "sha256": "2115d5b3b664a536fe6f22a10f1572df0b64f1d5dfbc39c53650f4a31264d38e"
+            }
+          ]
+        },
+        {
+          "case": "hero-currents-23",
+          "seed": 23,
+          "images": [
+            {
+              "file": "density-hero-currents-23-0",
+              "value": 0.2,
+              "sha256": "19e0b0dda91fb67202e7e6a9ec77556afffdfa71f5eb0e1aced664a716e42935"
+            },
+            {
+              "file": "density-hero-currents-23-1",
+              "value": 0.65,
+              "sha256": "69b86d3c2a4214e13eae9b7cafdb270dc3fb64a5bf725200fa531f997956b242"
+            },
+            {
+              "file": "density-hero-currents-23-2",
+              "value": 1.1,
+              "sha256": "9c556baef0539df8ef00d9c65cb6efbab7c78b92bba655d6abd2fcd9de522d39"
+            }
+          ]
+        }
+      ]
+    },
+    "diversity": {
+      "time": 0.52,
+      "levels": [
+        0,
+        0.5,
+        1
+      ],
+      "rows": [
+        {
+          "case": "hero-collection-A",
+          "seed": 4,
+          "images": [
+            {
+              "file": "diversity-hero-collection-A-0",
+              "value": 0,
+              "sha256": "175dae958239d1c32b7a1892745c0cdf2877b4b87cb391332c68b4b887ef363b"
+            },
+            {
+              "file": "diversity-hero-collection-A-1",
+              "value": 0.5,
+              "sha256": "1d154385de6968f427eafcd39428bb98a45d27ab9f008773c21696a53456a170"
+            },
+            {
+              "file": "diversity-hero-collection-A-2",
+              "value": 1,
+              "sha256": "0f9962c6c3057cd1653ef297a25afcc10a7144793de42faf1b4aeee92fd83cce"
+            }
+          ]
+        },
+        {
+          "case": "hero-diagonal-1",
+          "seed": 1,
+          "images": [
+            {
+              "file": "diversity-hero-diagonal-1-0",
+              "value": 0,
+              "sha256": "f31a1d35f7e8161f50d6e41f568c8b2760d6b3475bd45fac81f20880a3fd9001"
+            },
+            {
+              "file": "diversity-hero-diagonal-1-1",
+              "value": 0.5,
+              "sha256": "631e0100f20565d91162aa84a1fa86afabf2e2092b5e23a687a14ed3d6fdf3f8"
+            },
+            {
+              "file": "diversity-hero-diagonal-1-2",
+              "value": 1,
+              "sha256": "f1a3959684bc6dd19a2970ea1476e156b3defe09de4cc11fc4c7b0e516e92d4e"
+            }
+          ]
+        },
+        {
+          "case": "hero-currents-23",
+          "seed": 23,
+          "images": [
+            {
+              "file": "diversity-hero-currents-23-0",
+              "value": 0,
+              "sha256": "2852a8d6c3077c5a0c3e34db09cfea18da042b6b275fc9162d472c4a6206882a"
+            },
+            {
+              "file": "diversity-hero-currents-23-1",
+              "value": 0.5,
+              "sha256": "7d2d6fe43c4a068a3b3c9e00b4cf542306a85530af4505f6ce420cdbcd3850f5"
+            },
+            {
+              "file": "diversity-hero-currents-23-2",
+              "value": 1,
+              "sha256": "221ec7032ccf3a7c9911e89a13d19ceb89e1fc639401001ea6787fe5ca54fac9"
+            }
+          ]
+        }
+      ]
+    },
+    "markScale": {
+      "time": 0.52,
+      "levels": [
+        0.6,
+        1.05,
+        1.5
+      ],
+      "rows": [
+        {
+          "case": "hero-collection-A",
+          "seed": 4,
+          "images": [
+            {
+              "file": "markScale-hero-collection-A-0",
+              "value": 0.6,
+              "sha256": "2ac8fddac12ddf6f94d0fbbf196f6b448db4e8630a3860d0a5d8d7405b65997b"
+            },
+            {
+              "file": "markScale-hero-collection-A-1",
+              "value": 1.05,
+              "sha256": "9b11d943450b8b544c3c670a60c9f9c66884628dda5a00a94e64133d2d71056c"
+            },
+            {
+              "file": "markScale-hero-collection-A-2",
+              "value": 1.5,
+              "sha256": "c2738766d0010985eac683698b61bb840e2c5dbc0786dfd1a6620227515acad7"
+            }
+          ]
+        },
+        {
+          "case": "hero-diagonal-1",
+          "seed": 1,
+          "images": [
+            {
+              "file": "markScale-hero-diagonal-1-0",
+              "value": 0.6,
+              "sha256": "baea40de521a4360a8eced243cb63b14c019ef64ae35ad992ee9467da335afea"
+            },
+            {
+              "file": "markScale-hero-diagonal-1-1",
+              "value": 1.05,
+              "sha256": "b3c9428ab05dd7ed9d0692160d5ddd54531835b25a0b020d173adde5bd3e29fb"
+            },
+            {
+              "file": "markScale-hero-diagonal-1-2",
+              "value": 1.5,
+              "sha256": "404ef5d4eb1302a4b60c6347a3121cb00008cf6e212db6e44b52d78d56aedbc9"
+            }
+          ]
+        },
+        {
+          "case": "hero-currents-23",
+          "seed": 23,
+          "images": [
+            {
+              "file": "markScale-hero-currents-23-0",
+              "value": 0.6,
+              "sha256": "3baf5742039b59afcaaa0471812416919539b20ff0b5df943249c8755e4a7be7"
+            },
+            {
+              "file": "markScale-hero-currents-23-1",
+              "value": 1.05,
+              "sha256": "6badd0d32e586ab32e73ff6ea8790c9d046cddff7e0fb616f20dc3b652c97e26"
+            },
+            {
+              "file": "markScale-hero-currents-23-2",
+              "value": 1.5,
+              "sha256": "1379d8177bffaef5ad135c0378e563d67b854489bbf628f39cd37bf3d6f20f4f"
+            }
+          ]
+        }
+      ]
+    },
+    "depth": {
+      "time": 0.52,
+      "levels": [
+        0,
+        0.63,
+        1.25
+      ],
+      "rows": [
+        {
+          "case": "hero-collection-A",
+          "seed": 4,
+          "images": [
+            {
+              "file": "depth-hero-collection-A-0",
+              "value": 0,
+              "sha256": "21bd0589e1e1515b3fa379810fd539663b20a5bb94681fc1e257477ba9d4869f"
+            },
+            {
+              "file": "depth-hero-collection-A-1",
+              "value": 0.63,
+              "sha256": "c88372d034c6029679aea6c157c8f36c303a6b9330d4e93023c837fc6d4599c6"
+            },
+            {
+              "file": "depth-hero-collection-A-2",
+              "value": 1.25,
+              "sha256": "0b0fb71ec1bc199ef539cddaa5a9ad17bfac746c6beee93f579c8044ca87327c"
+            }
+          ]
+        },
+        {
+          "case": "hero-diagonal-1",
+          "seed": 1,
+          "images": [
+            {
+              "file": "depth-hero-diagonal-1-0",
+              "value": 0,
+              "sha256": "afc709ba1ec24bb852c3906f72f91ad9296a3e4672ce09c2b6e0a7ddb13942b9"
+            },
+            {
+              "file": "depth-hero-diagonal-1-1",
+              "value": 0.63,
+              "sha256": "af0c390564be0b167fcc91bc3844140a08e27535562cd746c24e80debd648cec"
+            },
+            {
+              "file": "depth-hero-diagonal-1-2",
+              "value": 1.25,
+              "sha256": "4947978563d5e4e6714bfadd632691cda51a0a89b373584b25aa2756833722d0"
+            }
+          ]
+        },
+        {
+          "case": "hero-currents-23",
+          "seed": 23,
+          "images": [
+            {
+              "file": "depth-hero-currents-23-0",
+              "value": 0,
+              "sha256": "90f2db355464dddadbf7d1c72577cbd4107ad5150d4eaa63f8954cbf3c009a3d"
+            },
+            {
+              "file": "depth-hero-currents-23-1",
+              "value": 0.63,
+              "sha256": "94ba78a6a2c919f7b59203efd90bac3e7b844116689ab05e78a59066ac303b90"
+            },
+            {
+              "file": "depth-hero-currents-23-2",
+              "value": 1.25,
+              "sha256": "e4d62034aeb09301defb8d884ec4e467c7b2aa8638034627e0fb2f4d3a97cddf"
+            }
+          ]
+        }
+      ]
+    },
+    "attraction": {
+      "time": 0.22,
+      "levels": [
+        0.65,
+        1,
+        1.35
+      ],
+      "rows": [
+        {
+          "case": "hero-collection-A",
+          "seed": 4,
+          "images": [
+            {
+              "file": "attraction-hero-collection-A-0",
+              "value": 0.65,
+              "sha256": "cae97db39fb383b593c2743ca6abac3b9f8c6a53834fcc32cfb17e57095c48c3"
+            },
+            {
+              "file": "attraction-hero-collection-A-1",
+              "value": 1,
+              "sha256": "8471a1af0f7fb8917bd34a4c6d1860b566ac2334f7c23b7b26ddc9d46cd4244c"
+            },
+            {
+              "file": "attraction-hero-collection-A-2",
+              "value": 1.35,
+              "sha256": "74bd1bf0be9a89444d6367b10b904e9e42c28cb160b524eb24b1e69268998fe9"
+            }
+          ]
+        },
+        {
+          "case": "hero-diagonal-1",
+          "seed": 1,
+          "images": [
+            {
+              "file": "attraction-hero-diagonal-1-0",
+              "value": 0.65,
+              "sha256": "d955b1634eba03124db677d505ac9117bff5572bff6278dccd2b22967447508a"
+            },
+            {
+              "file": "attraction-hero-diagonal-1-1",
+              "value": 1,
+              "sha256": "904ca72e03a52200fda861a2081a90de706b9d720da10d72a9b43f5e0161e3cc"
+            },
+            {
+              "file": "attraction-hero-diagonal-1-2",
+              "value": 1.35,
+              "sha256": "d24182a12d91a35271ffed01237007c5dee781659304a6147c819070a54846d9"
+            }
+          ]
+        },
+        {
+          "case": "hero-currents-23",
+          "seed": 23,
+          "images": [
+            {
+              "file": "attraction-hero-currents-23-0",
+              "value": 0.65,
+              "sha256": "dbfa6309795844dd41a26f93976f4eaab11e2c3f079e93def0b79ca634432a38"
+            },
+            {
+              "file": "attraction-hero-currents-23-1",
+              "value": 1,
+              "sha256": "c32c7adbee4042a0e04c6ca0d440c85ff11856d1474d568fff1c2aa3b1b88000"
+            },
+            {
+              "file": "attraction-hero-currents-23-2",
+              "value": 1.35,
+              "sha256": "22c4012d24fde838e65b222e5fb60fbff8a9380f3ac816b32f15816a6ed6e41a"
+            }
+          ]
+        }
+      ]
+    },
+    "distortion": {
+      "time": 0.52,
+      "levels": [
+        0,
+        0.75,
+        1.5
+      ],
+      "rows": [
+        {
+          "case": "hero-collection-A",
+          "seed": 4,
+          "images": [
+            {
+              "file": "distortion-hero-collection-A-0",
+              "value": 0,
+              "sha256": "20142d8a6a8a3a7c2705bbe29671dbac2d20cc24137c5967bb785b0abb7d09c0"
+            },
+            {
+              "file": "distortion-hero-collection-A-1",
+              "value": 0.75,
+              "sha256": "f5a20a1afc91773ffd4c54f0d12a69df77ae84ff629ae739c0c290c341a3206d"
+            },
+            {
+              "file": "distortion-hero-collection-A-2",
+              "value": 1.5,
+              "sha256": "609f72564e571442b3321d4197061fd7ebf90fd011a0d6e1e7d85d2375fb4d91"
+            }
+          ]
+        },
+        {
+          "case": "hero-diagonal-1",
+          "seed": 1,
+          "images": [
+            {
+              "file": "distortion-hero-diagonal-1-0",
+              "value": 0,
+              "sha256": "97909b44df2d12403782b30270ee85b64fc3472ac19533a1884ec101af46d8ea"
+            },
+            {
+              "file": "distortion-hero-diagonal-1-1",
+              "value": 0.75,
+              "sha256": "0b9fda60c7a1f893d6fe2596f3609bb294e559d32a190ebe338f96c614751f12"
+            },
+            {
+              "file": "distortion-hero-diagonal-1-2",
+              "value": 1.5,
+              "sha256": "1ccd0bb2e6de9e181bca12dc719d58659acf9b0e27d8448bdb7dbbb73708d33d"
+            }
+          ]
+        },
+        {
+          "case": "hero-currents-23",
+          "seed": 23,
+          "images": [
+            {
+              "file": "distortion-hero-currents-23-0",
+              "value": 0,
+              "sha256": "a629956a743c780c2642e87c723bc9b2234742dd8b2b6b5e3b0180b071b03b8a"
+            },
+            {
+              "file": "distortion-hero-currents-23-1",
+              "value": 0.75,
+              "sha256": "69534953624408a12d750702590eb0e180fb220824164730948b8aff75d362bd"
+            },
+            {
+              "file": "distortion-hero-currents-23-2",
+              "value": 1.5,
+              "sha256": "c3d00b5d1f7763c66909a7087e67e5e520d60095e21d27f62086e2a0c91e65dc"
+            }
+          ]
+        }
+      ]
+    },
+    "turbulence": {
+      "time": 0.52,
+      "levels": [
+        0,
+        0.75,
+        1.5
+      ],
+      "rows": [
+        {
+          "case": "hero-collection-A",
+          "seed": 4,
+          "images": [
+            {
+              "file": "turbulence-hero-collection-A-0",
+              "value": 0,
+              "sha256": "30acd0ec0bb653b4267820669886db6a757fde6361d000277ea71fe05a9d3486"
+            },
+            {
+              "file": "turbulence-hero-collection-A-1",
+              "value": 0.75,
+              "sha256": "1b4ab05313f4d5c64a0fe6f65b37bb456d1329c050aa394e535ecefd43c2fe53"
+            },
+            {
+              "file": "turbulence-hero-collection-A-2",
+              "value": 1.5,
+              "sha256": "ee5bd7e004969adb69fd6d4fb0cbb795eddc211480d0bd0504342f997a548bbb"
+            }
+          ]
+        },
+        {
+          "case": "hero-diagonal-1",
+          "seed": 1,
+          "images": [
+            {
+              "file": "turbulence-hero-diagonal-1-0",
+              "value": 0,
+              "sha256": "1c8072947297d80af39d6c088e84a237b65a4b204731f9c357464627eab7982d"
+            },
+            {
+              "file": "turbulence-hero-diagonal-1-1",
+              "value": 0.75,
+              "sha256": "98667f434fa54fba18bc9ad7af7195c6fcb512dc5486334743be583f629126ca"
+            },
+            {
+              "file": "turbulence-hero-diagonal-1-2",
+              "value": 1.5,
+              "sha256": "b69eca72ac9f94b4cd4d27b5eb0fa81a9af9f2f8675f271fb6bd298f42a56bae"
+            }
+          ]
+        },
+        {
+          "case": "hero-currents-23",
+          "seed": 23,
+          "images": [
+            {
+              "file": "turbulence-hero-currents-23-0",
+              "value": 0,
+              "sha256": "225d1759a48063b0333006443297c0b6929b4ec16ccd870a63a45f0d34b57403"
+            },
+            {
+              "file": "turbulence-hero-currents-23-1",
+              "value": 0.75,
+              "sha256": "0df6c3c72e0c4d36508db58b837c5074fca27fa96cbd4c32208258f2ea4c6128"
+            },
+            {
+              "file": "turbulence-hero-currents-23-2",
+              "value": 1.5,
+              "sha256": "9799a2a6074160a52b30c12cfdbc1d9b7822868ba5464ff6535135f838159ccd"
+            }
+          ]
+        }
+      ]
+    },
+    "destruction": {
+      "time": 0.81,
+      "levels": [
+        0,
+        0.75,
+        1.5
+      ],
+      "rows": [
+        {
+          "case": "hero-collection-A",
+          "seed": 4,
+          "images": [
+            {
+              "file": "destruction-hero-collection-A-0",
+              "value": 0,
+              "sha256": "02b20936c0101a23750178b65838aef900b12691a3120e335fdb51fe95b0f33a"
+            },
+            {
+              "file": "destruction-hero-collection-A-1",
+              "value": 0.75,
+              "sha256": "831676a07996f7826fa21f1fad6f24082bdffea34c07160a6b96f9968acd3d8e"
+            },
+            {
+              "file": "destruction-hero-collection-A-2",
+              "value": 1.5,
+              "sha256": "e0efcd9a7d36b096aa3a45b3bae32d3e48710ddc2c89f6ed9d33efb18c9ce10d"
+            }
+          ]
+        },
+        {
+          "case": "hero-diagonal-1",
+          "seed": 1,
+          "images": [
+            {
+              "file": "destruction-hero-diagonal-1-0",
+              "value": 0,
+              "sha256": "a2fb2133c46e60cc49b7bd4c21fd124b70344f4e5ecd98488a4179976cd5de3d"
+            },
+            {
+              "file": "destruction-hero-diagonal-1-1",
+              "value": 0.75,
+              "sha256": "40ef5bad3c5dacbb6eff5aa8271e6053c635c4f09ba439ae454c18c9bbb36ac9"
+            },
+            {
+              "file": "destruction-hero-diagonal-1-2",
+              "value": 1.5,
+              "sha256": "ce745ccdf7e7685a6a1a19dd0683027853d318790a11e6979fd1f37868bbec92"
+            }
+          ]
+        },
+        {
+          "case": "hero-currents-23",
+          "seed": 23,
+          "images": [
+            {
+              "file": "destruction-hero-currents-23-0",
+              "value": 0,
+              "sha256": "490f789435c794370c4dfa2cd37bf8ae7207d2f6b17fa4d292c872f4c5896667"
+            },
+            {
+              "file": "destruction-hero-currents-23-1",
+              "value": 0.75,
+              "sha256": "3e040d61fbdec2ce60a52ff0c68f1643b5a7827727f7ee48784798f92d0028fb"
+            },
+            {
+              "file": "destruction-hero-currents-23-2",
+              "value": 1.5,
+              "sha256": "4597e66c92b8c340bf488664a11265cc1ef24170f05bd9a929c8109e3660ca6d"
+            }
+          ]
+        }
+      ]
+    },
+    "memory": {
+      "time": 1,
+      "levels": [
+        0,
+        0.75,
+        1.5
+      ],
+      "rows": [
+        {
+          "case": "hero-collection-A",
+          "seed": 4,
+          "images": [
+            {
+              "file": "memory-hero-collection-A-0",
+              "value": 0,
+              "sha256": "413b1fd580af28d2119ae6d8707a3702692132839d618ecc0becac86a516cba0"
+            },
+            {
+              "file": "memory-hero-collection-A-1",
+              "value": 0.75,
+              "sha256": "c00cc10e20e3e53c5975e3aa9a232b5f2e8a755571186d0163da4d82f503885e"
+            },
+            {
+              "file": "memory-hero-collection-A-2",
+              "value": 1.5,
+              "sha256": "8e5bace13075c2d39032028380094326a7b3bf06e2ce771baef40cdbe368b2e0"
+            }
+          ]
+        },
+        {
+          "case": "hero-diagonal-1",
+          "seed": 1,
+          "images": [
+            {
+              "file": "memory-hero-diagonal-1-0",
+              "value": 0,
+              "sha256": "fea833a7275a1353dddb850f0a4da2abd4ef6227e3c4950368645ad75e0c51da"
+            },
+            {
+              "file": "memory-hero-diagonal-1-1",
+              "value": 0.75,
+              "sha256": "57c61cb4b8f59ac7c79f843d60279fca7d397e8f6bb6697b8d703de1ea34e04f"
+            },
+            {
+              "file": "memory-hero-diagonal-1-2",
+              "value": 1.5,
+              "sha256": "85015c5f4cf808e182d2be0117948ad01e53facac081b4c7e3253dec97809dc1"
+            }
+          ]
+        },
+        {
+          "case": "hero-currents-23",
+          "seed": 23,
+          "images": [
+            {
+              "file": "memory-hero-currents-23-0",
+              "value": 0,
+              "sha256": "b5e4317d3c7e7a3e834deae17dfe9baacf3fe8d88e2a8cf55e3ec9500e0b23d1"
+            },
+            {
+              "file": "memory-hero-currents-23-1",
+              "value": 0.75,
+              "sha256": "205b59c75c42dfead1986e6716095f1cbb7368334dffc9c5f706f3cdf8a3f9d4"
+            },
+            {
+              "file": "memory-hero-currents-23-2",
+              "value": 1.5,
+              "sha256": "17824327d59f0d4ae52a61c90099ff7204e414234439c5fc9d18abf0b31d36c0"
+            }
+          ]
+        }
+      ]
+    },
+    "time": {
+      "time": 0.52,
+      "levels": [
+        0,
+        0.5,
+        1
+      ],
+      "rows": [
+        {
+          "case": "hero-collection-A",
+          "seed": 4,
+          "images": [
+            {
+              "file": "time-hero-collection-A-0",
+              "value": 0,
+              "sha256": "a296db888bea0ffc20e51fdf0e7c8050a2b42b3afc1a7f29a18678fd8bb564a3"
+            },
+            {
+              "file": "time-hero-collection-A-1",
+              "value": 0.5,
+              "sha256": "9763796d2fb044bdc5e45824ea867190a0efcf4f6ccc38aeb14a3f7045be038d"
+            },
+            {
+              "file": "time-hero-collection-A-2",
+              "value": 1,
+              "sha256": "859de9c7a46ee861e09d31afdbdecac659f1d70dcb3ee7b97a365e1d48d87c2f"
+            }
+          ]
+        },
+        {
+          "case": "hero-diagonal-1",
+          "seed": 1,
+          "images": [
+            {
+              "file": "time-hero-diagonal-1-0",
+              "value": 0,
+              "sha256": "9df2716acd57e43d0c6d701f0eeb40ab8c7aac997be25343c970e7c1d249bf46"
+            },
+            {
+              "file": "time-hero-diagonal-1-1",
+              "value": 0.5,
+              "sha256": "c6dd57ab30819bd7f6047665061d12eb1bc96b667ca0b34bb560f70702f14394"
+            },
+            {
+              "file": "time-hero-diagonal-1-2",
+              "value": 1,
+              "sha256": "418f95e771b44f948fa3642a596fd17b294c47186ede26ed34e95cc1ec664905"
+            }
+          ]
+        },
+        {
+          "case": "hero-currents-23",
+          "seed": 23,
+          "images": [
+            {
+              "file": "time-hero-currents-23-0",
+              "value": 0,
+              "sha256": "2edb1eff7dc5d606d437cc81d2096ce20f4d0a25fe599266487da8debe81e72f"
+            },
+            {
+              "file": "time-hero-currents-23-1",
+              "value": 0.5,
+              "sha256": "1df8b7646f6fa6d14e001428cf33b8a6a151990a3f50534ea142f8296f5c46ae"
+            },
+            {
+              "file": "time-hero-currents-23-2",
+              "value": 1,
+              "sha256": "47b0fd2f7decf1eeb2db3fd8eb80869a2500b89935c0223fc0d9369d61ab7d7a"
+            }
+          ]
+        }
+      ]
+    },
+    "seed": {
+      "time": 0.52,
+      "levels": [
+        1,
+        500000,
+        999999
+      ],
+      "rows": [
+        {
+          "case": "hero-collection-A",
+          "seed": 4,
+          "images": [
+            {
+              "file": "seed-hero-collection-A-0",
+              "value": 1,
+              "sha256": "6988c91173cbc5f29860aab850a85b26a39085f2ac09b1d06b202a9f155aa3a1"
+            },
+            {
+              "file": "seed-hero-collection-A-1",
+              "value": 500000,
+              "sha256": "65b7bd283c67ff0e1f283364e1a8af774ac4a181e762146a8e67484da62f615b"
+            },
+            {
+              "file": "seed-hero-collection-A-2",
+              "value": 999999,
+              "sha256": "ff2fcc761a082a90853d01d0979bbede151050732105c72374f4837b1e629a89"
+            }
+          ]
+        },
+        {
+          "case": "hero-diagonal-1",
+          "seed": 1,
+          "images": [
+            {
+              "file": "seed-hero-diagonal-1-0",
+              "value": 1,
+              "sha256": "631e0100f20565d91162aa84a1fa86afabf2e2092b5e23a687a14ed3d6fdf3f8"
+            },
+            {
+              "file": "seed-hero-diagonal-1-1",
+              "value": 500000,
+              "sha256": "f1defab9979ef8c2ef379f4962bd9661b0b6195d5196780e5feae106657f70f1"
+            },
+            {
+              "file": "seed-hero-diagonal-1-2",
+              "value": 999999,
+              "sha256": "d2e7f6e43f40b8e5d39b3f164841e8d2d1f400f5b8bf58c11fc67fbdf413ddbf"
+            }
+          ]
+        },
+        {
+          "case": "hero-currents-23",
+          "seed": 23,
+          "images": [
+            {
+              "file": "seed-hero-currents-23-0",
+              "value": 1,
+              "sha256": "631e0100f20565d91162aa84a1fa86afabf2e2092b5e23a687a14ed3d6fdf3f8"
+            },
+            {
+              "file": "seed-hero-currents-23-1",
+              "value": 500000,
+              "sha256": "f1defab9979ef8c2ef379f4962bd9661b0b6195d5196780e5feae106657f70f1"
+            },
+            {
+              "file": "seed-hero-currents-23-2",
+              "value": 999999,
+              "sha256": "d2e7f6e43f40b8e5d39b3f164841e8d2d1f400f5b8bf58c11fc67fbdf413ddbf"
+            }
+          ]
+        }
+      ]
+    },
+    "composition": {
+      "time": 0.52,
+      "levels": [
+        "auto",
+        "asymmetric",
+        "diagonal",
+        "streams",
+        "strata",
+        "cellular"
+      ],
+      "rows": [
+        {
+          "case": "hero-collection-A",
+          "seed": 4,
+          "images": [
+            {
+              "file": "composition-hero-collection-A-0",
+              "value": "auto",
+              "sha256": "6779960209bdd7cb5847056db97c49c3b3f0cbc5f900f7e0a6131dd88da32132"
+            },
+            {
+              "file": "composition-hero-collection-A-1",
+              "value": "asymmetric",
+              "sha256": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8"
+            },
+            {
+              "file": "composition-hero-collection-A-2",
+              "value": "diagonal",
+              "sha256": "96b3cbe669e070ed3befd13d266928797b865ffaaf175b8c37dbe1cb8e8be5ca"
+            },
+            {
+              "file": "composition-hero-collection-A-3",
+              "value": "streams",
+              "sha256": "f36fa7ca9bedd1fbe39645aa0024f22b49ac4d76e8be4ad9aa24541e92fa6c92"
+            },
+            {
+              "file": "composition-hero-collection-A-4",
+              "value": "strata",
+              "sha256": "c03c36898945b7a11b09c9bcdb7df493febc0593b21f83015dc8d1c3ad0f3198"
+            },
+            {
+              "file": "composition-hero-collection-A-5",
+              "value": "cellular",
+              "sha256": "c1a3c272c60e9ffd98a8dd8d722feff4c819d5c5f04c6cca5a7600dfdda06770"
+            }
+          ]
+        },
+        {
+          "case": "hero-diagonal-1",
+          "seed": 1,
+          "images": [
+            {
+              "file": "composition-hero-diagonal-1-0",
+              "value": "auto",
+              "sha256": "631e0100f20565d91162aa84a1fa86afabf2e2092b5e23a687a14ed3d6fdf3f8"
+            },
+            {
+              "file": "composition-hero-diagonal-1-1",
+              "value": "asymmetric",
+              "sha256": "6bd66d801bca9ca7e6e92b33ab635c907d1f4fab513d6d59bbbeb706e918a84e"
+            },
+            {
+              "file": "composition-hero-diagonal-1-2",
+              "value": "diagonal",
+              "sha256": "e2d3c0b6a2185d527c19492c858ef5c9cec21a49643d8292fa2f3f10a57eede3"
+            },
+            {
+              "file": "composition-hero-diagonal-1-3",
+              "value": "streams",
+              "sha256": "e43b979a7eee62f613ac4edc2c53df37eb8806e33340ab824fb7600acbbbd7ea"
+            },
+            {
+              "file": "composition-hero-diagonal-1-4",
+              "value": "strata",
+              "sha256": "465859ed85dde891aa782528b0e23f14e1daad1e0367abb86c26bc102b0bf995"
+            },
+            {
+              "file": "composition-hero-diagonal-1-5",
+              "value": "cellular",
+              "sha256": "328546beb7397942640ee115336ce72549d3779b20da932851a87204647ea4e7"
+            }
+          ]
+        },
+        {
+          "case": "hero-currents-23",
+          "seed": 23,
+          "images": [
+            {
+              "file": "composition-hero-currents-23-0",
+              "value": "auto",
+              "sha256": "7d2d6fe43c4a068a3b3c9e00b4cf542306a85530af4505f6ce420cdbcd3850f5"
+            },
+            {
+              "file": "composition-hero-currents-23-1",
+              "value": "asymmetric",
+              "sha256": "fe35ab24b468ca5b3861f9edc57774986177e9c75e9996c5a4c89144d8cf5054"
+            },
+            {
+              "file": "composition-hero-currents-23-2",
+              "value": "diagonal",
+              "sha256": "85207e140ddb5a9cede75552e97edde9aa5887621ff0a3a63d2b040283493736"
+            },
+            {
+              "file": "composition-hero-currents-23-3",
+              "value": "streams",
+              "sha256": "7d2d6fe43c4a068a3b3c9e00b4cf542306a85530af4505f6ce420cdbcd3850f5"
+            },
+            {
+              "file": "composition-hero-currents-23-4",
+              "value": "strata",
+              "sha256": "e439bb94b2121fc212b3c95d77e1748a2cbf9e2db15f678e1a4862acf21410f7"
+            },
+            {
+              "file": "composition-hero-currents-23-5",
+              "value": "cellular",
+              "sha256": "9bdd78d728497b5d8c8cba9e475e7ae62442acb4e1a834e071693769a90e8234"
+            }
+          ]
+        }
+      ]
+    },
+    "harmony": {
+      "time": 0.52,
+      "levels": [
+        "auto",
+        "vermilion-cobalt",
+        "emerald-ultramarine",
+        "solar-violet",
+        "spectral-balanced",
+        "full-spectrum",
+        "gen-0",
+        "gen-1",
+        "gen-2",
+        "gen-3",
+        "gen-4",
+        "gen-5",
+        "gen-6",
+        "gen-7"
+      ],
+      "rows": [
+        {
+          "case": "hero-collection-A",
+          "seed": 4,
+          "images": [
+            {
+              "file": "harmony-hero-collection-A-0",
+              "value": "auto",
+              "sha256": "c0058a4955de1a874e1c08fe8e4e30414bcfa0e13e85709e2e68477b613a9530"
+            },
+            {
+              "file": "harmony-hero-collection-A-1",
+              "value": "vermilion-cobalt",
+              "sha256": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8"
+            },
+            {
+              "file": "harmony-hero-collection-A-2",
+              "value": "emerald-ultramarine",
+              "sha256": "17dc07c546bfb15d11173a99bb705be7528bbf2bff4ab2949a64cffdd2a1a777"
+            },
+            {
+              "file": "harmony-hero-collection-A-3",
+              "value": "solar-violet",
+              "sha256": "be99b94c7635f3297d516df44d1839dba78e2f186f14eaa4053738e078d48dd0"
+            },
+            {
+              "file": "harmony-hero-collection-A-4",
+              "value": "spectral-balanced",
+              "sha256": "d3be32bf9946e90976df04a9eb5da1512a5fa164f7a10e81265d8bc97fead6ad"
+            },
+            {
+              "file": "harmony-hero-collection-A-5",
+              "value": "full-spectrum",
+              "sha256": "e5d90b5713eb1c3672c96916bfca6b3c1729776befb90834d7c23193718416fd"
+            },
+            {
+              "file": "harmony-hero-collection-A-6",
+              "value": "gen-0",
+              "sha256": "13f4890cfb13eb287b73cac07092bacbb6607aa7e7178c853385d2e4ea2a6508"
+            },
+            {
+              "file": "harmony-hero-collection-A-7",
+              "value": "gen-1",
+              "sha256": "ae912a591b64c6dc1b5e6b0d05e09c7de80decaee532c4eaeffcbfdf47b79ed7"
+            },
+            {
+              "file": "harmony-hero-collection-A-8",
+              "value": "gen-2",
+              "sha256": "7bff9fc66e494ea563d5ae9e9799f6bd71385e436d8946496081298fffd19e8c"
+            },
+            {
+              "file": "harmony-hero-collection-A-9",
+              "value": "gen-3",
+              "sha256": "15fff2a92d00ccce06b3e6436d541ca4ac28debbc8d52aab799692d6bbb31793"
+            },
+            {
+              "file": "harmony-hero-collection-A-10",
+              "value": "gen-4",
+              "sha256": "4941bcd020da470c09023f38e269aa61a2d9c03fd36eb693ced80c0b4b0d6ee8"
+            },
+            {
+              "file": "harmony-hero-collection-A-11",
+              "value": "gen-5",
+              "sha256": "0b210ede2d3a18de44fa838731bb310fe392c58e607d45eeb162ab6667a1a1c8"
+            },
+            {
+              "file": "harmony-hero-collection-A-12",
+              "value": "gen-6",
+              "sha256": "663ea81447458749448d158559f7256768209ec131173e6c5d3da7f52820f8d0"
+            },
+            {
+              "file": "harmony-hero-collection-A-13",
+              "value": "gen-7",
+              "sha256": "d340ec14b38cab3a7e85fead681a8f6deb2b7193a4ab004a6f737e8b5ff49196"
+            }
+          ]
+        },
+        {
+          "case": "hero-diagonal-1",
+          "seed": 1,
+          "images": [
+            {
+              "file": "harmony-hero-diagonal-1-0",
+              "value": "auto",
+              "sha256": "631e0100f20565d91162aa84a1fa86afabf2e2092b5e23a687a14ed3d6fdf3f8"
+            },
+            {
+              "file": "harmony-hero-diagonal-1-1",
+              "value": "vermilion-cobalt",
+              "sha256": "da404ac698df7cd4896cb98d6b9744bc750c287e0c71a3f9153cfe7fb23e70c7"
+            },
+            {
+              "file": "harmony-hero-diagonal-1-2",
+              "value": "emerald-ultramarine",
+              "sha256": "cb7b7c2b5735e089bef86f0835b9408d1e2fa364e232e73f63b4ab6fbcf263cc"
+            },
+            {
+              "file": "harmony-hero-diagonal-1-3",
+              "value": "solar-violet",
+              "sha256": "d56592155e44ff58e104eebec966e441ad86a7f1dc92259d82c41ca2c42fbd93"
+            },
+            {
+              "file": "harmony-hero-diagonal-1-4",
+              "value": "spectral-balanced",
+              "sha256": "bd61b99e9fa62156f14e1d7ee9759b599e52860b0160903ef4a32edcebca3867"
+            },
+            {
+              "file": "harmony-hero-diagonal-1-5",
+              "value": "full-spectrum",
+              "sha256": "46d0ef643285e3381c541e5e41d804d6b7692256cbf70f4ab93fc46b6fd0ef56"
+            },
+            {
+              "file": "harmony-hero-diagonal-1-6",
+              "value": "gen-0",
+              "sha256": "53b6b647692b96d5c6ebe0614711a4d9d456ad30acc1db78629587ce351ca308"
+            },
+            {
+              "file": "harmony-hero-diagonal-1-7",
+              "value": "gen-1",
+              "sha256": "5f1a32acfa0cdc1f9d609c47bb2deb10310ab873c089db5dd2b37b11e44b730b"
+            },
+            {
+              "file": "harmony-hero-diagonal-1-8",
+              "value": "gen-2",
+              "sha256": "596adc74215a36c5fb6acca4f6871e0600a6c20357866f1297553204b2cc48de"
+            },
+            {
+              "file": "harmony-hero-diagonal-1-9",
+              "value": "gen-3",
+              "sha256": "d406151a54b2b5ef25bb03c521427215f9e410bac6ddd9054b8221672ae7a357"
+            },
+            {
+              "file": "harmony-hero-diagonal-1-10",
+              "value": "gen-4",
+              "sha256": "4c69925e91fb2acd3216af2bfa998a9a6a576aad46024992a380e98cc3fb7a33"
+            },
+            {
+              "file": "harmony-hero-diagonal-1-11",
+              "value": "gen-5",
+              "sha256": "ec54b995b006a130ed88d70230ee9edb66ae24aa2a48c887f977ebbbd18c05a3"
+            },
+            {
+              "file": "harmony-hero-diagonal-1-12",
+              "value": "gen-6",
+              "sha256": "67cd0c0612f2ec20d24cc399ef6e8a0351297281c904cdaf936ae3d30ea640ee"
+            },
+            {
+              "file": "harmony-hero-diagonal-1-13",
+              "value": "gen-7",
+              "sha256": "7994ea380c4aed6d1d287f8b948155f178e886a17a5bbf2f0734f69a4e90d33f"
+            }
+          ]
+        },
+        {
+          "case": "hero-currents-23",
+          "seed": 23,
+          "images": [
+            {
+              "file": "harmony-hero-currents-23-0",
+              "value": "auto",
+              "sha256": "7d2d6fe43c4a068a3b3c9e00b4cf542306a85530af4505f6ce420cdbcd3850f5"
+            },
+            {
+              "file": "harmony-hero-currents-23-1",
+              "value": "vermilion-cobalt",
+              "sha256": "514d934896f022738c077314976250802d443205809ffff3bceac06c352e8fa7"
+            },
+            {
+              "file": "harmony-hero-currents-23-2",
+              "value": "emerald-ultramarine",
+              "sha256": "959147ceda69457d0c8f5eeeb6fdc5463665bcd8a2d2286088bc2951be607912"
+            },
+            {
+              "file": "harmony-hero-currents-23-3",
+              "value": "solar-violet",
+              "sha256": "f1594b100aad15c3621a1d244f41325bf8c1f22d5b5f229b9139103b66a3c98a"
+            },
+            {
+              "file": "harmony-hero-currents-23-4",
+              "value": "spectral-balanced",
+              "sha256": "492e7b691a792a488502b6c51dd21f8bb17348294ac19594b789d8c492d34af1"
+            },
+            {
+              "file": "harmony-hero-currents-23-5",
+              "value": "full-spectrum",
+              "sha256": "d514b9e4bf43bb78117e477b950168f5001b4d04e3c661b62c32bdace44a6988"
+            },
+            {
+              "file": "harmony-hero-currents-23-6",
+              "value": "gen-0",
+              "sha256": "6460350cf2d103fea3c2c73dad56f0c1a0036cdfa70fc50f5dbf699ee2662dab"
+            },
+            {
+              "file": "harmony-hero-currents-23-7",
+              "value": "gen-1",
+              "sha256": "9389fa489072800f4e0a0bb6466744b5bf2e4d9ed569dc5a1d3cb200a5d00982"
+            },
+            {
+              "file": "harmony-hero-currents-23-8",
+              "value": "gen-2",
+              "sha256": "7e327af51bc91d961107d37d920eebef50f6322f386f248001d7d965dc1ce335"
+            },
+            {
+              "file": "harmony-hero-currents-23-9",
+              "value": "gen-3",
+              "sha256": "6b43cc2258ab8cb65b162cb397d2666fbd7b7052899e3c9ee1a5e728d5b1b02a"
+            },
+            {
+              "file": "harmony-hero-currents-23-10",
+              "value": "gen-4",
+              "sha256": "2d025ee65a8977507960d980a11ee7bcbd9fec64e865c8d0456dbdac6e8521ca"
+            },
+            {
+              "file": "harmony-hero-currents-23-11",
+              "value": "gen-5",
+              "sha256": "b3b7f67e35edbaa510e1dd7ee20f7c50df9120e7443e3a94df955ed93e1d0aad"
+            },
+            {
+              "file": "harmony-hero-currents-23-12",
+              "value": "gen-6",
+              "sha256": "1ee0844a1269b73067238e30ee7620a01f1abf6832156de45fbe054bd98026da"
+            },
+            {
+              "file": "harmony-hero-currents-23-13",
+              "value": "gen-7",
+              "sha256": "0bafb02e0eb3ed0081f6c2748af0b7d7d8f26fb2f114c362263cac66af50f175"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "key": "hero-collection-A",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 4,
+        "composition": "asymmetric",
+        "harmony": "vermilion-cobalt"
+      },
+      "sha256": "7b7ed9ae564beb8f0170b4d4f48562ee4ffce54fba38e98e7425f40db3dbcf10"
+    },
+    {
+      "key": "hero-diagonal-1",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "composition": "auto",
+        "harmony": "auto",
+        "seed": 1
+      },
+      "sha256": "8cbdd4b427a5a01a0d2bf91ef79861b106e00463bdd6cb1c5ad429801252ebe8"
+    },
+    {
+      "key": "hero-nested-6",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "composition": "auto",
+        "harmony": "auto",
+        "seed": 6
+      },
+      "sha256": "6418601361b6d9dcd706c5349afe4d200b4ebf6ca6ba475c67d06fd6d506f050"
+    },
+    {
+      "key": "hero-strata-14",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "composition": "auto",
+        "harmony": "auto",
+        "seed": 14
+      },
+      "sha256": "eedf0054b89f839d05685f84aaffbf18a2274a4ceae8946cb59feb0d17761d86"
+    },
+    {
+      "key": "hero-currents-23",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "composition": "auto",
+        "harmony": "auto",
+        "seed": 23
+      },
+      "sha256": "c1eea99e4574ae7a9b865c1f36a7601c22d6bfa3bbef544feff0a57bb31ac34b"
+    },
+    {
+      "key": "auto-01",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 1,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "8cbdd4b427a5a01a0d2bf91ef79861b106e00463bdd6cb1c5ad429801252ebe8"
+    },
+    {
+      "key": "auto-02",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 2,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "9db1e0ae61d730971214eb3978286a0a0aa68f09abcd3e8595b8b6c832bce1a3"
+    },
+    {
+      "key": "auto-03",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 3,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "88b0f2229b90c29d121f15b04f20aa3c26a340963d2ddc561001f3ba2bd16d98"
+    },
+    {
+      "key": "auto-04",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 4,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "5da1c26229b43c67aa565bd2500901416175cf07d540365ddd504b184a76b196"
+    },
+    {
+      "key": "auto-05",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 5,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "c21ecd8586aa232066446fcdbc9aa59921c8a70b5b3817e9d8e97e6f7acb1248"
+    },
+    {
+      "key": "auto-06",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 6,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "6418601361b6d9dcd706c5349afe4d200b4ebf6ca6ba475c67d06fd6d506f050"
+    },
+    {
+      "key": "auto-07",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 7,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "d971fda8d0db475d03d79d5b6662cb15ef8823e5e52c73c9dccbde5dcbe831e3"
+    },
+    {
+      "key": "auto-08",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 8,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "20447884a89ad9b1d2130e9b733941093776fa0725a39830e8b6b76bd1d027b3"
+    },
+    {
+      "key": "auto-09",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 9,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "e334d5edc1399a0377fe175979a5470ed6df113ca4bc60eecad03571af457caf"
+    },
+    {
+      "key": "auto-10",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 10,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "76ae5cec607e164dceda1b900ae218650e41b458da1372e8cb5b1c7130992757"
+    },
+    {
+      "key": "auto-11",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 11,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "3e9ee02f1fd7a220a5b2964798a294f553212ffdc1b584b0bab3fde6ad98ff0c"
+    },
+    {
+      "key": "auto-12",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 12,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "2648fb24de3db7cecd2f323ff7d0afdc3c4aade087749bd7a61eaa1ab95d8f43"
+    },
+    {
+      "key": "auto-13",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 13,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "3553d5afc0405816a8538f93359d2fd9066aff6f62cb9e246ea1a28d313edbe2"
+    },
+    {
+      "key": "auto-14",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 14,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "eedf0054b89f839d05685f84aaffbf18a2274a4ceae8946cb59feb0d17761d86"
+    },
+    {
+      "key": "auto-15",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 15,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "f8740ea7719618fffc3ec311016f3d276ff9037909b170a5eaab32c99e82aca7"
+    },
+    {
+      "key": "auto-16",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 16,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "6771f3ddbcd3aec181121fea13c1538f578003ca8c8fb5211761a8a54cdd2cf8"
+    },
+    {
+      "key": "auto-17",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 17,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "301a9c3ae556f20fbde0b69785cf2eed1f12c543ece53fd3272c73c0c3117953"
+    },
+    {
+      "key": "auto-18",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 18,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "1ea770fcf94228851d121e7a3d1a0911e4020c149610f7e2873e77c5fd421915"
+    },
+    {
+      "key": "auto-19",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 19,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "13cc7281e9bad80cc947e7655db430226cb962d392bdec1880421b6088857f3a"
+    },
+    {
+      "key": "auto-20",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 20,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "2184f29c05b6bab92c67b3ec06e236a613a11830a2a2247a64653918bf21c7bf"
+    },
+    {
+      "key": "auto-21",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 21,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "bb90354a60a3eba1bc86d344e404c94aa6a8a364d7e54656f741ca3a17967678"
+    },
+    {
+      "key": "auto-22",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 22,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "7ecaa7761b303cfe65c2d368f89fd39a096ca27bd9773d517f94811726edf68b"
+    },
+    {
+      "key": "auto-23",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 23,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "c1eea99e4574ae7a9b865c1f36a7601c22d6bfa3bbef544feff0a57bb31ac34b"
+    },
+    {
+      "key": "auto-24",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 24,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "a986787698a6715e30b63e26dc842ae0ac3403ee6cd940acad71414bb4d35eff"
+    },
+    {
+      "key": "auto-25",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 25,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "863361a3951f6fe7845218d7eae8b80049cf115ebc4b8a3bdf44ba63dde14abf"
+    },
+    {
+      "key": "auto-26",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 26,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "bd2783421678e84fb4081bb7a069e4482932536057f2f801b782b76a0ba0e6fc"
+    },
+    {
+      "key": "auto-27",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 27,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "b2960e1ea650a33fc85ac31f9b4db2d88cfdcd09ceed59c24bdd5557feb80c30"
+    },
+    {
+      "key": "auto-28",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 28,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "4ecafd8b6bc804e7a3d70adb1b740563d7afdfffca707e29f623646507a01145"
+    },
+    {
+      "key": "auto-29",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 29,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "a0678bcbe1fbc7346c234dda5e3a1625440801fc6ba77638e0a354132d3cc6e0"
+    },
+    {
+      "key": "auto-30",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 30,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "sha256": "83ab4ddf3949fef6883c6651dfb882384ab3f9366c8f0fe9f6be9a6ceb3a0c13"
+    },
+    {
+      "key": "moment-305572",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 305572,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd",
+      "sha256": "35bb113db240619ced2712930813787a8b2dd47d56eb2b9498acf72ec38f519c"
+    },
+    {
+      "key": "moment-20379",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 20379,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "originId": "f3d7b790a1c3c8c4b65013a97177473d8f41e5d9c6efcd75ae16a623fb1826dd",
+      "sha256": "3fc0b302dddbcbace39b8adae5e0073e6b2f13c80d616aeba58ea67a7e4273b5"
+    },
+    {
+      "key": "moment-39236",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 39236,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "originId": "5d95eae5b748b37dab2518fae30069d5c0e3c254b8478d5888ae7eeb4e3546c0",
+      "sha256": "1971a7be28088b30ae9ee2492f97a98af4f02eb328b13eadaa3262de0e0802b8"
+    },
+    {
+      "key": "daily-319178",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 319178,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "originId": "24791049d75ae2b0f21c98037603386047e31c696b20045c10c31f10e5c8452f",
+      "sha256": "8db9ce9d8d742fd550f6ac1975c3be78f04b9ee673d89fb97a4cb43695c3fd34"
+    },
+    {
+      "key": "daily-968840",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 968840,
+        "composition": "auto",
+        "harmony": "auto"
+      },
+      "originId": "10dc26804274303c98de3fc1899a9a37a5b1dc922605d7b6bd1c00b886501075",
+      "sha256": "e3fb1a047f30240b395e3cea52dbbad5a41583f5615d0a1d53383216f4ca0d72"
+    }
+  ],
+  "stages": [
+    {
+      "file": "stage-hero-collection-A-0",
+      "case": "hero-collection-A",
+      "time": 0,
+      "sha256": "18110f38e01d29044314b1d0ea18b5a70f3c9309c8c880494bcef708b6172dac"
+    },
+    {
+      "file": "stage-hero-collection-A-1",
+      "case": "hero-collection-A",
+      "time": 0.14,
+      "sha256": "d6e84d0f380c6c6d1cae9ed2fe78d396ab867661258cacdb986aa508e588c06d"
+    },
+    {
+      "file": "stage-hero-collection-A-2",
+      "case": "hero-collection-A",
+      "time": 0.22,
+      "sha256": "dbcb7fd4f4219069cfbcf4fba2858097ad3b95db3248af2ec28b0df3109bb012"
+    },
+    {
+      "file": "stage-hero-collection-A-3",
+      "case": "hero-collection-A",
+      "time": 0.52,
+      "sha256": "7b7ed9ae564beb8f0170b4d4f48562ee4ffce54fba38e98e7425f40db3dbcf10"
+    },
+    {
+      "file": "stage-hero-collection-A-4",
+      "case": "hero-collection-A",
+      "time": 0.81,
+      "sha256": "0513b4638424711a580e5db58b2fcd8b45cd086ca46896e38646c588f3007165"
+    },
+    {
+      "file": "stage-hero-collection-A-5",
+      "case": "hero-collection-A",
+      "time": 1,
+      "sha256": "6e2446541398d6430ebd13711981f237f95c8391a196d36992afb9c6941c5edb"
+    },
+    {
+      "file": "stage-hero-diagonal-1-0",
+      "case": "hero-diagonal-1",
+      "time": 0,
+      "sha256": "3ab1850fba85f98d019e9b776c1c44c8e732ae2350aec1bbf3b85ea8a453ede3"
+    },
+    {
+      "file": "stage-hero-diagonal-1-1",
+      "case": "hero-diagonal-1",
+      "time": 0.14,
+      "sha256": "bc151a978d5cda770b8f7471dae6bcc44237a0335c694424ece62bed37fb9af4"
+    },
+    {
+      "file": "stage-hero-diagonal-1-2",
+      "case": "hero-diagonal-1",
+      "time": 0.22,
+      "sha256": "cc72d8d9b2bb7205c8360efd3cccf4dedad4dfda95b5c38758806c23186f5e50"
+    },
+    {
+      "file": "stage-hero-diagonal-1-3",
+      "case": "hero-diagonal-1",
+      "time": 0.52,
+      "sha256": "8cbdd4b427a5a01a0d2bf91ef79861b106e00463bdd6cb1c5ad429801252ebe8"
+    },
+    {
+      "file": "stage-hero-diagonal-1-4",
+      "case": "hero-diagonal-1",
+      "time": 0.81,
+      "sha256": "78614c427ee4d9b399a921d3e96831116653f09eab55a721a1d1e973fc8037ca"
+    },
+    {
+      "file": "stage-hero-diagonal-1-5",
+      "case": "hero-diagonal-1",
+      "time": 1,
+      "sha256": "2c7f2c2c95f3bc02cb6d66f1dc5e4cb1a6d2165b11645f52446c7aad63b70c1f"
+    },
+    {
+      "file": "stage-hero-currents-23-0",
+      "case": "hero-currents-23",
+      "time": 0,
+      "sha256": "f063222cf1f69ccc75cf8ef294c1606d11da305cce2008f39c23171dbe6281d8"
+    },
+    {
+      "file": "stage-hero-currents-23-1",
+      "case": "hero-currents-23",
+      "time": 0.14,
+      "sha256": "87ba05f0bb95a6f348290ffa34dc52c40273c02f7b03cc0725c3fac14da5b53e"
+    },
+    {
+      "file": "stage-hero-currents-23-2",
+      "case": "hero-currents-23",
+      "time": 0.22,
+      "sha256": "0184be6e9941b7619252cc1c971eafd70acb9b7c2b64da38e223532a21b35feb"
+    },
+    {
+      "file": "stage-hero-currents-23-3",
+      "case": "hero-currents-23",
+      "time": 0.52,
+      "sha256": "c1eea99e4574ae7a9b865c1f36a7601c22d6bfa3bbef544feff0a57bb31ac34b"
+    },
+    {
+      "file": "stage-hero-currents-23-4",
+      "case": "hero-currents-23",
+      "time": 0.81,
+      "sha256": "7354315b6b5cf369579f7998b1185778c21aa48a36bd06c2ea906f47e5dc2cd7"
+    },
+    {
+      "file": "stage-hero-currents-23-5",
+      "case": "hero-currents-23",
+      "time": 1,
+      "sha256": "7200b9301dc2371f062907bfbf742870aa524849742a6f8419ab74a71d0d583e"
+    }
+  ],
+  "nativeTextureScale": [
+    {
+      "file": "native-markScale-0-0",
+      "seed": 4,
+      "value": 0.6,
+      "left": 1760,
+      "top": 3900
+    },
+    {
+      "file": "native-markScale-0-1",
+      "seed": 4,
+      "value": 1.05,
+      "left": 1760,
+      "top": 3900
+    },
+    {
+      "file": "native-markScale-0-2",
+      "seed": 4,
+      "value": 1.5,
+      "left": 1760,
+      "top": 3900
+    },
+    {
+      "file": "native-markScale-1-0",
+      "seed": 1,
+      "value": 0.6,
+      "left": 860,
+      "top": 2640
+    },
+    {
+      "file": "native-markScale-1-1",
+      "seed": 1,
+      "value": 1.05,
+      "left": 860,
+      "top": 2640
+    },
+    {
+      "file": "native-markScale-1-2",
+      "seed": 1,
+      "value": 1.5,
+      "left": 860,
+      "top": 2640
+    },
+    {
+      "file": "native-markScale-2-0",
+      "seed": 23,
+      "value": 0.6,
+      "left": 2450,
+      "top": 3450
+    },
+    {
+      "file": "native-markScale-2-1",
+      "seed": 23,
+      "value": 1.05,
+      "left": 2450,
+      "top": 3450
+    },
+    {
+      "file": "native-markScale-2-2",
+      "seed": 23,
+      "value": 1.5,
+      "left": 2450,
+      "top": 3450
+    }
+  ]
+}
