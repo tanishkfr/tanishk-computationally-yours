@@ -1,0 +1,240 @@
+[
+  {
+    "file": "artwork/collection-A-041.jpg",
+    "size": [
+      4961,
+      7016
+    ],
+    "format": "JPEG",
+    "dpi": null,
+    "sha256": "8c507005d796280e53479e9bedc71880bacea16ffa99d431b5b267adbc28a5ac"
+  },
+  {
+    "file": "artwork/collection-A-D-expressive.jpg",
+    "size": [
+      4961,
+      7016
+    ],
+    "format": "JPEG",
+    "dpi": null,
+    "sha256": "f28b2e4a0ac4e7333d5b92cbcb1eec51bc6470ec2cb4ad3e91d47c04c2ff3528"
+  },
+  {
+    "file": "artwork/currents-23-041.jpg",
+    "size": [
+      4961,
+      7016
+    ],
+    "format": "JPEG",
+    "dpi": null,
+    "sha256": "2f894420c4975db7f1f1d7970a4a7ea613d36f0986d553f7a6e3acc3520b9ecc"
+  },
+  {
+    "file": "artwork/currents-23-D-expressive.jpg",
+    "size": [
+      4961,
+      7016
+    ],
+    "format": "JPEG",
+    "dpi": null,
+    "sha256": "3bc49d312459f18e735e8a70405c52cbd4088c56438f366c667b77761c1b8dd2"
+  },
+  {
+    "file": "artwork/diagonal-1-041.jpg",
+    "size": [
+      4961,
+      7016
+    ],
+    "format": "JPEG",
+    "dpi": null,
+    "sha256": "0e8eedd978f9e8486730623f040f117342500f5b7478a13b5752a5fd556d187a"
+  },
+  {
+    "file": "artwork/diagonal-1-B-expressive.jpg",
+    "size": [
+      4961,
+      7016
+    ],
+    "format": "JPEG",
+    "dpi": null,
+    "sha256": "650545774645e5f745cfc68bd563baee7d3f8f218fd6277cbfae360b86c7b536"
+  },
+  {
+    "file": "artwork/strata-14-041.jpg",
+    "size": [
+      4961,
+      7016
+    ],
+    "format": "JPEG",
+    "dpi": null,
+    "sha256": "52b1e3bcdbc033986a344356f50b74d33dd2195851942361b0e56bfede37d6f6"
+  },
+  {
+    "file": "artwork/strata-14-E-extreme.jpg",
+    "size": [
+      4961,
+      7016
+    ],
+    "format": "JPEG",
+    "dpi": null,
+    "sha256": "ea34f50b2b4bcecebe2a9484898abe3dd69b4d60a28e8e738ae40dd27af2e5b0"
+  },
+  {
+    "file": "native/collection-A-041.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "format": "PNG",
+    "dpi": null,
+    "sha256": "f4c9f2aeb1d153a362daf4de7488fe390902ccfe1a61e7c5ef341cb354d97baa"
+  },
+  {
+    "file": "native/collection-A-D-expressive.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "format": "PNG",
+    "dpi": null,
+    "sha256": "df2b7057390e5414e28160c18d5c2fdf05ed75463cc33edd65b39583914a7018"
+  },
+  {
+    "file": "native/currents-23-041.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "format": "PNG",
+    "dpi": null,
+    "sha256": "815a465a178016f3b4964ad9a5eebb1e80cf384cd05539b11f887f7c4265bcd3"
+  },
+  {
+    "file": "native/currents-23-D-expressive.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "format": "PNG",
+    "dpi": null,
+    "sha256": "4c58d7dc3fad4942101b538894ece9c4cd05e39d0f378b468a7697bfd1664b4a"
+  },
+  {
+    "file": "native/diagonal-1-041.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "format": "PNG",
+    "dpi": null,
+    "sha256": "5326c507ba23f50fe3ef21d6a4ebae80f7c293ffe2d1f21c652bf04eb2f3036b"
+  },
+  {
+    "file": "native/diagonal-1-B-expressive.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "format": "PNG",
+    "dpi": null,
+    "sha256": "89bed8a75947b2ac7c879b3cbdb9486a424e01536c934788541b406a6e4b7730"
+  },
+  {
+    "file": "native/strata-14-041.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "format": "PNG",
+    "dpi": null,
+    "sha256": "99368e14499f6bbc4e6f61550030be2e42b111cbdac6ea76442d07651a1780d2"
+  },
+  {
+    "file": "native/strata-14-E-extreme.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "format": "PNG",
+    "dpi": null,
+    "sha256": "e127aa00c60c621242dca811caf68472acf9f543f30a14bc6b40d7057464df11"
+  },
+  {
+    "file": "print/collection-A-041-a4.png",
+    "size": [
+      2480,
+      3508
+    ],
+    "format": "PNG",
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "sha256": "13cc871496a7bc474550a2de01d89b938691cb4acb10be2b9221f459300ea5e7"
+  },
+  {
+    "file": "print/collection-A-D-expressive-a4.png",
+    "size": [
+      2480,
+      3508
+    ],
+    "format": "PNG",
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "sha256": "46a1dc28dcf42b48c83eaf3126b9e36e38eef9039ae2297fa047a956aae3e08a"
+  },
+  {
+    "file": "print/currents-23-041-a4.png",
+    "size": [
+      2480,
+      3508
+    ],
+    "format": "PNG",
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "sha256": "beb7566185c77ce6a69ac7781c8423878ab8013c1b89b538db7b249bc952abda"
+  },
+  {
+    "file": "print/currents-23-D-expressive-a4.png",
+    "size": [
+      2480,
+      3508
+    ],
+    "format": "PNG",
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "sha256": "5d5948add785a8db2ed1ba34c3f897e3cf9e1896f3076a0cb2a7ee25e32712dd"
+  },
+  {
+    "file": "print/diagonal-1-041-a4.png",
+    "size": [
+      2480,
+      3508
+    ],
+    "format": "PNG",
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "sha256": "955e1f9661925261c5e05efb891d2b0e6c298d34123a49c7c3952b6358c47c7a"
+  },
+  {
+    "file": "print/diagonal-1-B-expressive-a4.png",
+    "size": [
+      2480,
+      3508
+    ],
+    "format": "PNG",
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "sha256": "50970337e364978c568e06899eb74beeafdfefc6df120ad2cdb7149af88d4ad0"
+  }
+]

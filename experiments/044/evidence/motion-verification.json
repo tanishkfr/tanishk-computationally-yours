@@ -1,0 +1,39 @@
+{
+  "records": [
+    {
+      "filename": "motion-diagonal-1.webm",
+      "sha256": "0605937b9def2bf517abeab0af6d5b42cd09fa4f45bdadd2c5f2908c7824b017",
+      "stream": {
+        "codec_name": "vp9",
+        "width": 840,
+        "height": 620,
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "120"
+      },
+      "playback": {
+        "duration": 5,
+        "endTime": 5,
+        "total": 120,
+        "dropped": 5
+      }
+    },
+    {
+      "filename": "motion-currents-23.webm",
+      "sha256": "3c821933f1f652727382a2c30268d63d3be56d738e90c2d36a0b3cee02564764",
+      "stream": {
+        "codec_name": "vp9",
+        "width": 840,
+        "height": 620,
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "120"
+      },
+      "playback": {
+        "duration": 5,
+        "endTime": 5,
+        "total": 120,
+        "dropped": 0
+      }
+    }
+  ],
+  "errors": []
+}
