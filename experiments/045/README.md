@@ -77,7 +77,7 @@ The live Press rendered eight tiled A2 PNGs at 4961 × 7016 and three A4 test PN
 
 Collection A keeps the small blue and teal steps visible at the edge of O. Diagonal 1's yellow engraving resolves into fine lines, including discontinuities. Cold Deposit's navy and turquoise remain distinct on screen, with the lowest values more dependent on display and paper. These observations come from screen proofs and one-to-one A2 pixel crops. The unmarked A2 artwork fills the file. The placement proofs show a centred image with at least 10 mm on A4 and 15 mm on A2, and put the catalogue and reproduction references in the paper margin. Print stock, ink, physical scale, colour matching and shadow separation still need physical proofing.
 
-[A2 placement](evidence/proofs/collection-a-a2-placement.jpg) · [A4 placement, Collection A](evidence/proofs/collection-a-a4-placement.jpg) · [A4 placement, Diagonal 1](evidence/proofs/diagonal-1-a4-placement.jpg) · [A4 placement, Cold Deposit](evidence/proofs/auto-26-a4-placement.jpg) · [Native opening](evidence/proofs/collection-A-native-a2.png) · [Native engraving](evidence/proofs/diagonal-1-native-a2.png) · [Native cool shadows](evidence/proofs/auto-26-native-a2.png)
+[A2 placement](evidence/proofs/collection-a-a2-placement.jpg) · [A4 placement, Collection A](evidence/proofs/collection-A-a4-placement.jpg) · [A4 placement, Diagonal 1](evidence/proofs/diagonal-1-a4-placement.jpg) · [A4 placement, Cold Deposit](evidence/proofs/auto-26-a4-placement.jpg) · [Native opening](evidence/proofs/collection-A-native-a2.png) · [Native engraving](evidence/proofs/diagonal-1-native-a2.png) · [Native cool shadows](evidence/proofs/auto-26-native-a2.png)
 
 ## Technical verification
 
