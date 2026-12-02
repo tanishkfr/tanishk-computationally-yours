@@ -1,0 +1,1082 @@
+{
+  "records": [
+    {
+      "name": "hero-collection-A-0.22",
+      "treatment": 0,
+      "hash": "8471a1af0f7fb8917bd34a4c6d1860b566ac2334f7c23b7b26ddc9d46cd4244c",
+      "renderMs": 14.900000005960464
+    },
+    {
+      "name": "hero-collection-A-0.22",
+      "treatment": 1,
+      "hash": "c607cbe440ea9e20c1632f35fcb78520424243320f5017efe1e811376af22f22",
+      "renderMs": 10
+    },
+    {
+      "name": "hero-collection-A-0.22",
+      "treatment": 2,
+      "hash": "4f451c0952a1ca72871764d7797b005695fb448bf923a172b95d667dfcbbe273",
+      "renderMs": 11.200000002980232
+    },
+    {
+      "name": "hero-collection-A-0.22",
+      "treatment": 3,
+      "hash": "284d6299a5e779e97a9cec9a50f7516042315e815ed4b8d4d2332e1f4a21b5b6",
+      "renderMs": 14.100000008940697
+    },
+    {
+      "name": "hero-collection-A-0.22",
+      "treatment": 4,
+      "hash": "d6978af1c0aa15b6b836c59c6036457d65e8a5f04f2951a0515b502b27760d80",
+      "renderMs": 12.100000008940697
+    },
+    {
+      "name": "hero-collection-A-0.52",
+      "treatment": 0,
+      "hash": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8",
+      "renderMs": 10.599999994039536
+    },
+    {
+      "name": "hero-collection-A-0.52",
+      "treatment": 1,
+      "hash": "aaa8120535c503d8532ee73968c00da8ca992acb79bd7b69df8f5a2fd5be92ab",
+      "renderMs": 10
+    },
+    {
+      "name": "hero-collection-A-0.52",
+      "treatment": 2,
+      "hash": "fabeef79104fbf982c6fb6f82b08354748ed03e62fe7a32b6b76cb7e7189df68",
+      "renderMs": 10.899999991059303
+    },
+    {
+      "name": "hero-collection-A-0.52",
+      "treatment": 3,
+      "hash": "bf65fe6d6008a11b14cb5a1f27d78200e07078aa2248b9f660013be4296382df",
+      "renderMs": 10.799999997019768
+    },
+    {
+      "name": "hero-collection-A-0.52",
+      "treatment": 4,
+      "hash": "b07b1487426201d88b3aa5cc1efc60c3031c2638075ed0518ab28e3993e285b0",
+      "renderMs": 10.900000005960464
+    },
+    {
+      "name": "hero-collection-A-0.81",
+      "treatment": 0,
+      "hash": "c00c52f36a8bb18623b6afca1c89cc970ccc871062e684f32ab950c4d2f0ee4f",
+      "renderMs": 13.799999997019768
+    },
+    {
+      "name": "hero-collection-A-0.81",
+      "treatment": 1,
+      "hash": "04ee231917d1c5bd6c9cc81db3f7bb1a128895e3bec8cf4a3140a731716a6928",
+      "renderMs": 10.299999997019768
+    },
+    {
+      "name": "hero-collection-A-0.81",
+      "treatment": 2,
+      "hash": "8b55d72bf3a459c7c68ce520ab4f7c2a73d1b23ab3458fca2d4df34fa965ecfa",
+      "renderMs": 12.700000002980232
+    },
+    {
+      "name": "hero-collection-A-0.81",
+      "treatment": 3,
+      "hash": "4ffc7dec74f2ce12845a74dd8f35227a06cf4b58bc3fca127900da7d2ac073e3",
+      "renderMs": 11
+    },
+    {
+      "name": "hero-collection-A-0.81",
+      "treatment": 4,
+      "hash": "bd6414c95ff4b25decaf92852f3655e75c3f103b96de5d7fa2e3366b02f3f413",
+      "renderMs": 12.100000008940697
+    },
+    {
+      "name": "hero-diagonal-1-0.22",
+      "treatment": 0,
+      "hash": "904ca72e03a52200fda861a2081a90de706b9d720da10d72a9b43f5e0161e3cc",
+      "renderMs": 11.900000005960464
+    },
+    {
+      "name": "hero-diagonal-1-0.22",
+      "treatment": 1,
+      "hash": "1de2b0289c7476b3a3a0db57009cee2801cf151fb3c167180c9c09ea58fe76e1",
+      "renderMs": 12.5
+    },
+    {
+      "name": "hero-diagonal-1-0.22",
+      "treatment": 2,
+      "hash": "ab35ac61e2c7d5664cda048f6c9e8f73e6f65ac2c24a71b431bea1acf95710c9",
+      "renderMs": 8.900000005960464
+    },
+    {
+      "name": "hero-diagonal-1-0.22",
+      "treatment": 3,
+      "hash": "3ba0f1e517ba032fcbe9cdf49057fe18a82a456583c1b4f70db09d1cf0066591",
+      "renderMs": 12.799999997019768
+    },
+    {
+      "name": "hero-diagonal-1-0.22",
+      "treatment": 4,
+      "hash": "ae389546391e777c07700880d556279764ae76216fa3d33e175855ad79954a80",
+      "renderMs": 10.5
+    },
+    {
+      "name": "hero-diagonal-1-0.52",
+      "treatment": 0,
+      "hash": "631e0100f20565d91162aa84a1fa86afabf2e2092b5e23a687a14ed3d6fdf3f8",
+      "renderMs": 12.099999994039536
+    },
+    {
+      "name": "hero-diagonal-1-0.52",
+      "treatment": 1,
+      "hash": "918ced6223c96802ebf5fde55dc0d95f8cddebcc72195f0cd759f109b9d99f5f",
+      "renderMs": 12.5
+    },
+    {
+      "name": "hero-diagonal-1-0.52",
+      "treatment": 2,
+      "hash": "d049657621ea69f7e4eb68e9278fd2f45299fa20862fdea571761270d0ce8c05",
+      "renderMs": 13.200000002980232
+    },
+    {
+      "name": "hero-diagonal-1-0.52",
+      "treatment": 3,
+      "hash": "5f4204908cddb53f456e9fbf44799a9f3c58c4bbc110fde52b877cb4216c3e19",
+      "renderMs": 10.200000002980232
+    },
+    {
+      "name": "hero-diagonal-1-0.52",
+      "treatment": 4,
+      "hash": "be2e9261286361be34e2db1fcbd977dcf8140c576422de6195622c76e718a57e",
+      "renderMs": 11.299999997019768
+    },
+    {
+      "name": "hero-diagonal-1-0.81",
+      "treatment": 0,
+      "hash": "08f4fb84eed05a7da1e6a0ee65ead1d137c7550d1d24db49ab6f8851d4d25538",
+      "renderMs": 12.200000002980232
+    },
+    {
+      "name": "hero-diagonal-1-0.81",
+      "treatment": 1,
+      "hash": "3e66c476f9cba4510cd5bc9fd6a93fc7da4a571d5fc58304491311da5a5cf23c",
+      "renderMs": 11.200000002980232
+    },
+    {
+      "name": "hero-diagonal-1-0.81",
+      "treatment": 2,
+      "hash": "61696f414732c0f47a6c3f1c7760c454e6661dbc04d7d3c82c6049165e10e2a7",
+      "renderMs": 12.700000002980232
+    },
+    {
+      "name": "hero-diagonal-1-0.81",
+      "treatment": 3,
+      "hash": "2cabdb273621b880527ea12890f12b8930899dcfe906e6ce4d0378162269d52b",
+      "renderMs": 14
+    },
+    {
+      "name": "hero-diagonal-1-0.81",
+      "treatment": 4,
+      "hash": "ca4127fd1ce85101a6a9de097b5a60894f8e7ab32fba36cc4b1ea9494c918795",
+      "renderMs": 15.399999991059303
+    },
+    {
+      "name": "hero-nested-6-0.22",
+      "treatment": 0,
+      "hash": "a4fc4dca84bd999b9988b6311240f5d018221a47fd2f8b8f1dbf2245fdc631b0",
+      "renderMs": 12.100000008940697
+    },
+    {
+      "name": "hero-nested-6-0.22",
+      "treatment": 1,
+      "hash": "f01c039e54a18832c134339330859b26072669066aa53bcfb5fe9de040a06ee1",
+      "renderMs": 14
+    },
+    {
+      "name": "hero-nested-6-0.22",
+      "treatment": 2,
+      "hash": "fa7517fdfa94a9bd42fcc2b54162287c73690aef2459ca9bfb43c30585f419eb",
+      "renderMs": 12.900000005960464
+    },
+    {
+      "name": "hero-nested-6-0.22",
+      "treatment": 3,
+      "hash": "a4fc4dca84bd999b9988b6311240f5d018221a47fd2f8b8f1dbf2245fdc631b0",
+      "renderMs": 12.900000005960464
+    },
+    {
+      "name": "hero-nested-6-0.22",
+      "treatment": 4,
+      "hash": "aabccbb336f9b79394110f07d3b5ab38da65375c669cf902ea79c09ce403062a",
+      "renderMs": 11.900000005960464
+    },
+    {
+      "name": "hero-nested-6-0.52",
+      "treatment": 0,
+      "hash": "fbee7a690ae41692e0fb9bdf631466e091b085dcb96e2a0d9cf62c396d9c62ea",
+      "renderMs": 10
+    },
+    {
+      "name": "hero-nested-6-0.52",
+      "treatment": 1,
+      "hash": "0615641d9ed6dd390a4a716a41426c7464697b99910e43070505aa1f25f0b08f",
+      "renderMs": 11
+    },
+    {
+      "name": "hero-nested-6-0.52",
+      "treatment": 2,
+      "hash": "db23962d306f69d82386c787a29b737500bab1024f3a27d8d07f261879234616",
+      "renderMs": 12
+    },
+    {
+      "name": "hero-nested-6-0.52",
+      "treatment": 3,
+      "hash": "44eceaa6545d6728ba71ee03e17cd2079a77bfe06930d166aff99641ac14db7b",
+      "renderMs": 12.199999988079071
+    },
+    {
+      "name": "hero-nested-6-0.52",
+      "treatment": 4,
+      "hash": "19a774b8fd1faa3ecd62fe51e438cb1a0b4f2909ad95b30f3d581fafebbe4ced",
+      "renderMs": 10.700000002980232
+    },
+    {
+      "name": "hero-nested-6-0.81",
+      "treatment": 0,
+      "hash": "fe06f82c31a5d1909cf0802072534157d69791b5198713f65534be539fe4b305",
+      "renderMs": 10.899999991059303
+    },
+    {
+      "name": "hero-nested-6-0.81",
+      "treatment": 1,
+      "hash": "c07f7b507e00e2783ddd2748b8e160e1d559ed9ae2db2c6a951f71e2ac59c533",
+      "renderMs": 10.700000002980232
+    },
+    {
+      "name": "hero-nested-6-0.81",
+      "treatment": 2,
+      "hash": "8bff315021b293eb2db5ba6295df65bef85823d5a0e3c4fbbee409982969f795",
+      "renderMs": 11.700000002980232
+    },
+    {
+      "name": "hero-nested-6-0.81",
+      "treatment": 3,
+      "hash": "546acc5381b69331cb312a44874a8bbe3620fbe474d4188293549ef5717ca5ef",
+      "renderMs": 10.200000002980232
+    },
+    {
+      "name": "hero-nested-6-0.81",
+      "treatment": 4,
+      "hash": "4193fac8efcb4227e4df37b653a29de9e5316af4387cf085c47ab771c8d012fd",
+      "renderMs": 10.900000005960464
+    },
+    {
+      "name": "hero-strata-14-0.22",
+      "treatment": 0,
+      "hash": "4b91a16e4032914b3de023619605ee8ab90edc5d7a4c36d6157f0dd9b097aa35",
+      "renderMs": 11.700000002980232
+    },
+    {
+      "name": "hero-strata-14-0.22",
+      "treatment": 1,
+      "hash": "e7eaa70561fa6166300364c4203597bb4f8dfd81c8c3f072712cdb69f7fe460f",
+      "renderMs": 9.799999997019768
+    },
+    {
+      "name": "hero-strata-14-0.22",
+      "treatment": 2,
+      "hash": "313eb8afa6e38eef62ca0d8f282bdf8c944ff02734b83e08b13c116d539e9ec3",
+      "renderMs": 11.399999991059303
+    },
+    {
+      "name": "hero-strata-14-0.22",
+      "treatment": 3,
+      "hash": "12ee6ee4a728aaab8f1018930985c12240f9d6ae9dead56ed915760189065cd3",
+      "renderMs": 12.299999997019768
+    },
+    {
+      "name": "hero-strata-14-0.22",
+      "treatment": 4,
+      "hash": "71ac99823da630dff7d0f82d51a7cea55a8a6c99019d109f5fdeb359dd197125",
+      "renderMs": 11.400000005960464
+    },
+    {
+      "name": "hero-strata-14-0.52",
+      "treatment": 0,
+      "hash": "189e86ce0b5f9d520b81fd38b9d61dd37b93ed6e100f55cf959c84446894b229",
+      "renderMs": 10.400000005960464
+    },
+    {
+      "name": "hero-strata-14-0.52",
+      "treatment": 1,
+      "hash": "905c1f7f8ade5e513aff5f325c6f3e39a67f1ec1ab23ab1586248ead9a3aa757",
+      "renderMs": 10.400000005960464
+    },
+    {
+      "name": "hero-strata-14-0.52",
+      "treatment": 2,
+      "hash": "b7c7b2d06ed4b54a2e3921b2c5b83502f603fa934c3957475ea5b21c95661695",
+      "renderMs": 11.200000002980232
+    },
+    {
+      "name": "hero-strata-14-0.52",
+      "treatment": 3,
+      "hash": "3525eb6397b459c9d88c33cd72f52c94db5dd93bc60564e37234cd5492f00a36",
+      "renderMs": 12.299999997019768
+    },
+    {
+      "name": "hero-strata-14-0.52",
+      "treatment": 4,
+      "hash": "da5d7e3445b75193d7ea109226bda83dff587d58c81ba43e34a34ad6b6a9f301",
+      "renderMs": 10.599999994039536
+    },
+    {
+      "name": "hero-strata-14-0.81",
+      "treatment": 0,
+      "hash": "462bbd9e5812684c62174187694a5ee17c7c7528a0235c47968ec44e0b41d2d7",
+      "renderMs": 11
+    },
+    {
+      "name": "hero-strata-14-0.81",
+      "treatment": 1,
+      "hash": "7a73ffc678005661a75e7f9e714b904d946e609c7992ac22bddd292483768e1a",
+      "renderMs": 11.599999994039536
+    },
+    {
+      "name": "hero-strata-14-0.81",
+      "treatment": 2,
+      "hash": "506de898047d902c5c49eecf4e62c530945ae289ad65c4d15cde6ab3e18caf6d",
+      "renderMs": 12.600000008940697
+    },
+    {
+      "name": "hero-strata-14-0.81",
+      "treatment": 3,
+      "hash": "aa5b954daa482175953edc7c90f6c6f123fc3fa2b4be9f82d70ee996053fd8b2",
+      "renderMs": 11.399999991059303
+    },
+    {
+      "name": "hero-strata-14-0.81",
+      "treatment": 4,
+      "hash": "59437f5fd112b02bb4f9f111546bd51f099d78402300ff7b67c35b55517e8d7c",
+      "renderMs": 10
+    },
+    {
+      "name": "hero-currents-23-0.22",
+      "treatment": 0,
+      "hash": "c32c7adbee4042a0e04c6ca0d440c85ff11856d1474d568fff1c2aa3b1b88000",
+      "renderMs": 12.5
+    },
+    {
+      "name": "hero-currents-23-0.22",
+      "treatment": 1,
+      "hash": "25d3d39b9483c84ef000aa8ac3e0c146f563c11341792ae62735b0f2c9aedee4",
+      "renderMs": 14.299999997019768
+    },
+    {
+      "name": "hero-currents-23-0.22",
+      "treatment": 2,
+      "hash": "73d6509f2472193ef3fb87ae9d3c56912616d691cb7eda4504b0674db3d16fc9",
+      "renderMs": 12.899999991059303
+    },
+    {
+      "name": "hero-currents-23-0.22",
+      "treatment": 3,
+      "hash": "3355df4c0bbfe2789ca9094d6082bbb0be6521fb4082dc79269f8391656bed20",
+      "renderMs": 14.299999997019768
+    },
+    {
+      "name": "hero-currents-23-0.22",
+      "treatment": 4,
+      "hash": "f4b0f3a39591039fc0972c5bbb3be39c19914fb7b1a4663f8064d0d9439e4bd8",
+      "renderMs": 14.5
+    },
+    {
+      "name": "hero-currents-23-0.52",
+      "treatment": 0,
+      "hash": "7d2d6fe43c4a068a3b3c9e00b4cf542306a85530af4505f6ce420cdbcd3850f5",
+      "renderMs": 11.5
+    },
+    {
+      "name": "hero-currents-23-0.52",
+      "treatment": 1,
+      "hash": "987035dd6e2027204f84d5d3cf07e4c284baf974069741a8b1ac221869f31be0",
+      "renderMs": 10.5
+    },
+    {
+      "name": "hero-currents-23-0.52",
+      "treatment": 2,
+      "hash": "62ee77beb649893c62127a142ee44aeb0da4f7303cc7b857eedbe7e8d0de04da",
+      "renderMs": 10.199999988079071
+    },
+    {
+      "name": "hero-currents-23-0.52",
+      "treatment": 3,
+      "hash": "749b3736692d4ea796de5b39152fb6c202919f31060a513d731f7ef19a2b82cc",
+      "renderMs": 10.299999997019768
+    },
+    {
+      "name": "hero-currents-23-0.52",
+      "treatment": 4,
+      "hash": "8ff5b11b3fe7376cc81aab836c61572f26588384468f64e8ccf80171765cf62b",
+      "renderMs": 10
+    },
+    {
+      "name": "hero-currents-23-0.81",
+      "treatment": 0,
+      "hash": "c47ed3f1c6c91263bd2467eb794c71b9782bcd0e1a2bb5e477a7215a4076c2d7",
+      "renderMs": 15
+    },
+    {
+      "name": "hero-currents-23-0.81",
+      "treatment": 1,
+      "hash": "268b388ec52fe5e0eaae64cb7aa42faa348dc1786d6e151eb9e87c68fc5a5bbd",
+      "renderMs": 10.900000005960464
+    },
+    {
+      "name": "hero-currents-23-0.81",
+      "treatment": 2,
+      "hash": "25ea6cf75f7dad8185845b368771e2d0b2882190a9cc4ccf40c2d2dcff7c10e9",
+      "renderMs": 12.899999991059303
+    },
+    {
+      "name": "hero-currents-23-0.81",
+      "treatment": 3,
+      "hash": "1899357674a04285aadd6357b2fd40c0d8f34a02e9978279dcd3a306b6876223",
+      "renderMs": 12.600000008940697
+    },
+    {
+      "name": "hero-currents-23-0.81",
+      "treatment": 4,
+      "hash": "f39a0185f157c115508a0248491aedfd85c4953f6c6d439a10db2c6d8961b05c",
+      "renderMs": 11.399999991059303
+    },
+    {
+      "name": "auto-01",
+      "treatment": 0,
+      "hash": "631e0100f20565d91162aa84a1fa86afabf2e2092b5e23a687a14ed3d6fdf3f8",
+      "renderMs": 13.400000005960464
+    },
+    {
+      "name": "auto-01",
+      "treatment": 1,
+      "hash": "918ced6223c96802ebf5fde55dc0d95f8cddebcc72195f0cd759f109b9d99f5f",
+      "renderMs": 9.600000008940697
+    },
+    {
+      "name": "auto-01",
+      "treatment": 2,
+      "hash": "d049657621ea69f7e4eb68e9278fd2f45299fa20862fdea571761270d0ce8c05",
+      "renderMs": 12.399999991059303
+    },
+    {
+      "name": "auto-01",
+      "treatment": 3,
+      "hash": "5f4204908cddb53f456e9fbf44799a9f3c58c4bbc110fde52b877cb4216c3e19",
+      "renderMs": 11.199999988079071
+    },
+    {
+      "name": "auto-01",
+      "treatment": 4,
+      "hash": "be2e9261286361be34e2db1fcbd977dcf8140c576422de6195622c76e718a57e",
+      "renderMs": 12.299999997019768
+    },
+    {
+      "name": "auto-02",
+      "treatment": 0,
+      "hash": "6d362e8382c571d69bee49ebb3ab6cab5cfee0070f78738a176706bc299468bb",
+      "renderMs": 15.700000002980232
+    },
+    {
+      "name": "auto-02",
+      "treatment": 1,
+      "hash": "6d362e8382c571d69bee49ebb3ab6cab5cfee0070f78738a176706bc299468bb",
+      "renderMs": 11.700000002980232
+    },
+    {
+      "name": "auto-02",
+      "treatment": 2,
+      "hash": "b3b06fad6805ebf783d7038bdb566c88a5692e54ba9e12b5d4f7a3d5fb3cdfb1",
+      "renderMs": 11.599999994039536
+    },
+    {
+      "name": "auto-02",
+      "treatment": 3,
+      "hash": "f60cb6eb901726dd7cf7d37f98ba89a77367f2f5c139fafacd20cab21e9934a9",
+      "renderMs": 13
+    },
+    {
+      "name": "auto-02",
+      "treatment": 4,
+      "hash": "d4ab35ec61a1951f18b6c54d38f7d6a382848a05d48896cbabe2f092a17a0991",
+      "renderMs": 12.200000002980232
+    },
+    {
+      "name": "auto-03",
+      "treatment": 0,
+      "hash": "d7eee64d409daab890c206bea5170f97a6f07e451cc41ac6271e5b8f7e3c32d8",
+      "renderMs": 13
+    },
+    {
+      "name": "auto-03",
+      "treatment": 1,
+      "hash": "d7eee64d409daab890c206bea5170f97a6f07e451cc41ac6271e5b8f7e3c32d8",
+      "renderMs": 9.599999994039536
+    },
+    {
+      "name": "auto-03",
+      "treatment": 2,
+      "hash": "624f10256d87e5497821de4613fd6e46b7808c029f55fa23308ef4ecee853993",
+      "renderMs": 9.599999994039536
+    },
+    {
+      "name": "auto-03",
+      "treatment": 3,
+      "hash": "56ab22b02c12ccb5db103937d46bece35344c657c60352a83c069196d1ed7ca3",
+      "renderMs": 12.5
+    },
+    {
+      "name": "auto-03",
+      "treatment": 4,
+      "hash": "acfe6733738e1d1e662be80073cac113295824f9ae8c368ba5c5ed95ff18f893",
+      "renderMs": 10.399999991059303
+    },
+    {
+      "name": "auto-04",
+      "treatment": 0,
+      "hash": "019e8bf61c5f892edfc6be2f148558ceb9726d9a81e4e04f3774009fd2308997",
+      "renderMs": 12.200000002980232
+    },
+    {
+      "name": "auto-04",
+      "treatment": 1,
+      "hash": "a1e86fa16e79d95430aa8150d2eeea2339c103da1900035c6f8a75f81fda827c",
+      "renderMs": 9.5
+    },
+    {
+      "name": "auto-04",
+      "treatment": 2,
+      "hash": "880d160ea632069db3a45238a2018510530681d9cd8835d59ad4839725e23dc3",
+      "renderMs": 11.100000008940697
+    },
+    {
+      "name": "auto-04",
+      "treatment": 3,
+      "hash": "cf854fea0e213ea0d177aec06a81ad60a645a4591716ee9055ed601cec927fec",
+      "renderMs": 11
+    },
+    {
+      "name": "auto-04",
+      "treatment": 4,
+      "hash": "36a41291b53a21aadbb189e1f23cd33f9eff941cb34d5fd61d9c3dc0fc392a95",
+      "renderMs": 11.300000011920929
+    },
+    {
+      "name": "auto-05",
+      "treatment": 0,
+      "hash": "1ec042af764748de2b9a726c7d31e4084a87f630321a6e008e4389b1727d7a8c",
+      "renderMs": 10.099999994039536
+    },
+    {
+      "name": "auto-05",
+      "treatment": 1,
+      "hash": "d4ddc097ad210994298b8b97b62a9217b29e3f65a46de3410956070095528899",
+      "renderMs": 8.900000005960464
+    },
+    {
+      "name": "auto-05",
+      "treatment": 2,
+      "hash": "8a5880dd6faa909855c2a444caee15f6699cfe6f6f8f5684a2cbeae64978f956",
+      "renderMs": 9.5
+    },
+    {
+      "name": "auto-05",
+      "treatment": 3,
+      "hash": "af6933e26877b48f9b777164ad35058f420d4fee842f0c9cfebd12e197a8ee17",
+      "renderMs": 10
+    },
+    {
+      "name": "auto-05",
+      "treatment": 4,
+      "hash": "a5a48930e0d50ef076302a65f81673dc368bb319e799a581f193e6e50a3ad013",
+      "renderMs": 10.5
+    },
+    {
+      "name": "auto-06",
+      "treatment": 0,
+      "hash": "fbee7a690ae41692e0fb9bdf631466e091b085dcb96e2a0d9cf62c396d9c62ea",
+      "renderMs": 12
+    },
+    {
+      "name": "auto-06",
+      "treatment": 1,
+      "hash": "0615641d9ed6dd390a4a716a41426c7464697b99910e43070505aa1f25f0b08f",
+      "renderMs": 11.800000011920929
+    },
+    {
+      "name": "auto-06",
+      "treatment": 2,
+      "hash": "db23962d306f69d82386c787a29b737500bab1024f3a27d8d07f261879234616",
+      "renderMs": 11.700000002980232
+    },
+    {
+      "name": "auto-06",
+      "treatment": 3,
+      "hash": "44eceaa6545d6728ba71ee03e17cd2079a77bfe06930d166aff99641ac14db7b",
+      "renderMs": 9.799999997019768
+    },
+    {
+      "name": "auto-06",
+      "treatment": 4,
+      "hash": "19a774b8fd1faa3ecd62fe51e438cb1a0b4f2909ad95b30f3d581fafebbe4ced",
+      "renderMs": 10.700000002980232
+    },
+    {
+      "name": "auto-07",
+      "treatment": 0,
+      "hash": "fed250b81e22429b0b9be9be1746141141d303cb315c73aa2a3cd696aa7448f4",
+      "renderMs": 11.300000011920929
+    },
+    {
+      "name": "auto-07",
+      "treatment": 1,
+      "hash": "86aad4c136a953f63129d280106ccde7bb41d9e80f374c7a1b5abb023c3490dc",
+      "renderMs": 8.899999991059303
+    },
+    {
+      "name": "auto-07",
+      "treatment": 2,
+      "hash": "0b075976a8cd9865c438a651999d1894b0727ac9e0304b5386f7ad42f0b55885",
+      "renderMs": 10.399999991059303
+    },
+    {
+      "name": "auto-07",
+      "treatment": 3,
+      "hash": "37ca6df90ad257f2c3b460c875d3202afa04bb49c843ec9213c3190776d53f11",
+      "renderMs": 11.5
+    },
+    {
+      "name": "auto-07",
+      "treatment": 4,
+      "hash": "c8fd4dab20276503ba64dc49e8e7fcdbf24eb6d38b752cdaa770227af20d9a36",
+      "renderMs": 10.700000002980232
+    },
+    {
+      "name": "auto-08",
+      "treatment": 0,
+      "hash": "d00639adb15308a1d87075dc20b49a4533749e2091791ceec75ed04a7bcfeb0f",
+      "renderMs": 11.099999994039536
+    },
+    {
+      "name": "auto-08",
+      "treatment": 1,
+      "hash": "4afb77a9ce4dac94d09d462784bcf953d078c4371527845dc74ec00368a379cd",
+      "renderMs": 9.400000005960464
+    },
+    {
+      "name": "auto-08",
+      "treatment": 2,
+      "hash": "940e57f3f3bcb999c0c2c87233e297ba09065c6be45e251c02c32d2ba5b11dd1",
+      "renderMs": 10.099999994039536
+    },
+    {
+      "name": "auto-08",
+      "treatment": 3,
+      "hash": "4d43c1775b900a6b6ad188782c0d568a93d803d6b36080fdb7a8734e3bc9cc05",
+      "renderMs": 11.100000008940697
+    },
+    {
+      "name": "auto-08",
+      "treatment": 4,
+      "hash": "8bd29a0016c6f5777fb03af5a894ad6ce6967e574445af87365fac32b8a5920d",
+      "renderMs": 12.299999997019768
+    },
+    {
+      "name": "auto-09",
+      "treatment": 0,
+      "hash": "a74a838b6e10a8704dc135254589da34a8297c306843ab44d447227fbdf43017",
+      "renderMs": 13.200000002980232
+    },
+    {
+      "name": "auto-09",
+      "treatment": 1,
+      "hash": "62150ad3970cd26289470348e20bcc613155cd1fb2c7fff934c49715776edb6b",
+      "renderMs": 10.5
+    },
+    {
+      "name": "auto-09",
+      "treatment": 2,
+      "hash": "60aec826c774f8ef44029ca1c5eef29ce6afe366850366e3252b5d3f34a2a86a",
+      "renderMs": 10.399999991059303
+    },
+    {
+      "name": "auto-09",
+      "treatment": 3,
+      "hash": "1052458e2e254f39f6ab25863ec0a21a889bbdd728bba85b524181d6ae8d37ec",
+      "renderMs": 9.299999997019768
+    },
+    {
+      "name": "auto-09",
+      "treatment": 4,
+      "hash": "19b9f5c16d5a594298f4b09d85fa95af1f8f16f23a9ad651d4155428de2e9cad",
+      "renderMs": 10.900000005960464
+    },
+    {
+      "name": "auto-10",
+      "treatment": 0,
+      "hash": "766bc00764d4b7f3b0eac06e0f71ebe51c41163db6ef03af23aa3f9c66c7a94e",
+      "renderMs": 11.200000002980232
+    },
+    {
+      "name": "auto-10",
+      "treatment": 1,
+      "hash": "766bc00764d4b7f3b0eac06e0f71ebe51c41163db6ef03af23aa3f9c66c7a94e",
+      "renderMs": 9.400000005960464
+    },
+    {
+      "name": "auto-10",
+      "treatment": 2,
+      "hash": "084b2d818a1e944a73c85f51aff537fc1a3e08e0bdcdd90eeac0dcd5cf9f7455",
+      "renderMs": 9.700000002980232
+    },
+    {
+      "name": "auto-10",
+      "treatment": 3,
+      "hash": "4206710c7da5a03947174af110ca26ed1306b6ecde5677fd76fc1f84357b9924",
+      "renderMs": 10
+    },
+    {
+      "name": "auto-10",
+      "treatment": 4,
+      "hash": "d7e2e38c64665f2006dd1168cc295e42d53e90d5042c40d90d05a5f0e7cc90ff",
+      "renderMs": 8.400000005960464
+    },
+    {
+      "name": "auto-11",
+      "treatment": 0,
+      "hash": "3a719c94cb5e515eceb52f6b9932ef3fbdcd16ba4bc826a8d3394509b5d60fd3",
+      "renderMs": 14.600000008940697
+    },
+    {
+      "name": "auto-11",
+      "treatment": 1,
+      "hash": "12f274310cdb8824e34d4d1c1c41ab3a1daa1e801580b8bb0a14d1fcf9c29317",
+      "renderMs": 13.799999997019768
+    },
+    {
+      "name": "auto-11",
+      "treatment": 2,
+      "hash": "045594bd0ae6480841b07ce8d4f337b892ba43569ef7cdbfb311e95bd681ca01",
+      "renderMs": 12.600000008940697
+    },
+    {
+      "name": "auto-11",
+      "treatment": 3,
+      "hash": "1117885bf2337c330975c3058eebc0b5cb4934066dee400dc955fae6c56e2b3a",
+      "renderMs": 11
+    },
+    {
+      "name": "auto-11",
+      "treatment": 4,
+      "hash": "8fc928fb0a277a5b72f1f5f660ae2e7bcd6cc8d0ed8248c1515ce4dfcda7ce6e",
+      "renderMs": 15
+    },
+    {
+      "name": "auto-12",
+      "treatment": 0,
+      "hash": "fce6cfb77d623855899f56c0a8a2298e6a6b9d6c961e8df726cf2223993a6039",
+      "renderMs": 13.5
+    },
+    {
+      "name": "auto-12",
+      "treatment": 1,
+      "hash": "43795c2d059780029d7028a75295878c53a4d6047e133168ae922f01153b9e79",
+      "renderMs": 10.399999991059303
+    },
+    {
+      "name": "auto-12",
+      "treatment": 2,
+      "hash": "cd397ff2994bb302f7f49d780041f23805cb669bb78ca9605e3d3c4d29691f15",
+      "renderMs": 10.399999991059303
+    },
+    {
+      "name": "auto-12",
+      "treatment": 3,
+      "hash": "4953c633e456b88e40fe385c0791c2638e7529d3853636987d407b7e534fc2ef",
+      "renderMs": 9.099999994039536
+    },
+    {
+      "name": "auto-12",
+      "treatment": 4,
+      "hash": "e6e82c9443305cb226bd418fe98a361b4f52d20ba61c95d527957c30ac3be596",
+      "renderMs": 10.400000005960464
+    },
+    {
+      "name": "moment-305572",
+      "treatment": 0,
+      "hash": "5f6b72a61baf3e569c79c7e947675edd437f78991d7216f67d6a630d4093ac99",
+      "renderMs": 16.299999997019768
+    },
+    {
+      "name": "moment-305572",
+      "treatment": 1,
+      "hash": "4ab250d59cbf6bb6ae1ecf91eba55ae9871a74f6c9daab721ab74ba74398aabc",
+      "renderMs": 12.299999997019768
+    },
+    {
+      "name": "moment-305572",
+      "treatment": 2,
+      "hash": "43ae364881ccd1e18a3f4884f3bf73c011474090029b4428c2f445124d3d2737",
+      "renderMs": 12.300000011920929
+    },
+    {
+      "name": "moment-305572",
+      "treatment": 3,
+      "hash": "17f6496c2695b825f3783824dcb05065301bd008ccd6ab01da0da62f383e3ddf",
+      "renderMs": 11.599999994039536
+    },
+    {
+      "name": "moment-305572",
+      "treatment": 4,
+      "hash": "1598f1f8f5f261c7177ebedfa4cfb4e7d790b40bca2108b3cb5adffb669756bc",
+      "renderMs": 11.400000005960464
+    },
+    {
+      "name": "moment-20379",
+      "treatment": 0,
+      "hash": "025060ce5dd993672c0b2712095d8086967453a1447c654fa24ef43271a74fff",
+      "renderMs": 13.600000008940697
+    },
+    {
+      "name": "moment-20379",
+      "treatment": 1,
+      "hash": "025060ce5dd993672c0b2712095d8086967453a1447c654fa24ef43271a74fff",
+      "renderMs": 11.5
+    },
+    {
+      "name": "moment-20379",
+      "treatment": 2,
+      "hash": "7860110b6a314e8fc5125eb4b4e9d848890fe75c66080cbd9741beaedab09f5a",
+      "renderMs": 10.799999997019768
+    },
+    {
+      "name": "moment-20379",
+      "treatment": 3,
+      "hash": "f9e936e8d2d9c261a239787313125c47410f6808dd362a8369a9e7d4d83751df",
+      "renderMs": 9.599999994039536
+    },
+    {
+      "name": "moment-20379",
+      "treatment": 4,
+      "hash": "6a5e42ba7885616afd76e10f8fd046e24e861908e6da307cb8fa08814d27d029",
+      "renderMs": 9.799999997019768
+    },
+    {
+      "name": "moment-39236",
+      "treatment": 0,
+      "hash": "3152246798c334c7df6265a779ea1ecb7149b780f5170365dce28b3f46fbc50d",
+      "renderMs": 12.300000011920929
+    },
+    {
+      "name": "moment-39236",
+      "treatment": 1,
+      "hash": "7fbbb38a617d5cffd8bc41abd7d5c2738f807470423271fd709fa0f803330362",
+      "renderMs": 10.5
+    },
+    {
+      "name": "moment-39236",
+      "treatment": 2,
+      "hash": "8c54b1738a9f39c7db246ec3de22f3492cd382a54cc2fcc40c81eb37bcd3f1ec",
+      "renderMs": 10.900000005960464
+    },
+    {
+      "name": "moment-39236",
+      "treatment": 3,
+      "hash": "9d134e71d516802f469ea84bd9aa154538ec06434a7066af792deb3be1ea567a",
+      "renderMs": 9.5
+    },
+    {
+      "name": "moment-39236",
+      "treatment": 4,
+      "hash": "3bc09aee73a4deb46dc3006865eeec9c854ac0f0f97338f3dcd9f49844c90cfb",
+      "renderMs": 10.099999994039536
+    },
+    {
+      "name": "daily-319178",
+      "treatment": 0,
+      "hash": "33032bb3787182a90d57df0ddde4f82f9a35e19edee31b42db217a9666d2904b",
+      "renderMs": 12.400000005960464
+    },
+    {
+      "name": "daily-319178",
+      "treatment": 1,
+      "hash": "33032bb3787182a90d57df0ddde4f82f9a35e19edee31b42db217a9666d2904b",
+      "renderMs": 10
+    },
+    {
+      "name": "daily-319178",
+      "treatment": 2,
+      "hash": "16de3ca29ba5038955e1cf99f43be443a0aea4439b177c39cea95e3cfb105492",
+      "renderMs": 11.799999997019768
+    },
+    {
+      "name": "daily-319178",
+      "treatment": 3,
+      "hash": "1d4b0cfae4655106d1891435d9395e20ce34644cbbce66b1a79c2d8023d2b3b4",
+      "renderMs": 11.799999997019768
+    },
+    {
+      "name": "daily-319178",
+      "treatment": 4,
+      "hash": "c581b222be3dab7addcb7affc0a14a5ac93a4590c2b5c787537351f8977c7c4a",
+      "renderMs": 13.399999991059303
+    },
+    {
+      "name": "daily-968840",
+      "treatment": 0,
+      "hash": "233caf7444323836df5f1d10e6f3d7d736ff3baf52c56324a92e328fa11ca1ef",
+      "renderMs": 13.5
+    },
+    {
+      "name": "daily-968840",
+      "treatment": 1,
+      "hash": "0e8d1f8fb38b7d10e83d7c3c31f9e78a73756eb7a9eb4ab1474cb8da206b40e5",
+      "renderMs": 13.200000002980232
+    },
+    {
+      "name": "daily-968840",
+      "treatment": 2,
+      "hash": "f1c5a06290a55cf58f63dd84894dae1cc4346e0cddf0d0f7f20f8ddc55434e48",
+      "renderMs": 14.299999997019768
+    },
+    {
+      "name": "daily-968840",
+      "treatment": 3,
+      "hash": "ad525671c204ff0a8f77f33c35b3deb91976433c7fb4879e40e105c7d45cb26c",
+      "renderMs": 14.100000008940697
+    },
+    {
+      "name": "daily-968840",
+      "treatment": 4,
+      "hash": "07459fcec5e21d17fb7ce9bd54d6506919c87d197deda446480abaa623f41e57",
+      "renderMs": 16.700000002980232
+    }
+  ],
+  "genesis": [
+    {
+      "mode": "Moment",
+      "seed": 305572,
+      "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 305572,
+        "composition": "auto",
+        "harmony": "auto"
+      }
+    },
+    {
+      "mode": "Moment",
+      "seed": 20379,
+      "originId": "f3d7b790a1c3c8c4b65013a97177473d8f41e5d9c6efcd75ae16a623fb1826dd",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 20379,
+        "composition": "auto",
+        "harmony": "auto"
+      }
+    },
+    {
+      "mode": "Moment",
+      "seed": 39236,
+      "originId": "5d95eae5b748b37dab2518fae30069d5c0e3c254b8478d5888ae7eeb4e3546c0",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 39236,
+        "composition": "auto",
+        "harmony": "auto"
+      }
+    },
+    {
+      "mode": "Daily",
+      "seed": 319178,
+      "originId": "24791049d75ae2b0f21c98037603386047e31c696b20045c10c31f10e5c8452f",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 319178,
+        "composition": "auto",
+        "harmony": "auto"
+      }
+    },
+    {
+      "mode": "Daily",
+      "seed": 968840,
+      "originId": "10dc26804274303c98de3fc1899a9a37a5b1dc922605d7b6bd1c00b886501075",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 968840,
+        "composition": "auto",
+        "harmony": "auto"
+      }
+    }
+  ],
+  "errors": []
+}
