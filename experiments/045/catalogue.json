@@ -1,0 +1,66 @@
+[
+  {
+    "number": "O–01",
+    "title": "Collection A",
+    "description": "A cobalt and turquoise field folds down into O above red and orange pigment.",
+    "preview": "./evidence/curation/previews/hero-collection-A.jpg",
+    "print": "./evidence/artworks/O_b2bbd53ec447_seed-4_t-0.52_4961x7016.png",
+    "record": "./evidence/artworks/O_b2bbd53ec447_reproduction.json"
+  },
+  {
+    "number": "O–02",
+    "title": "Diagonal 1",
+    "description": "Engraved yellow pigment meets turquoise across a narrow, upright opening.",
+    "preview": "./evidence/curation/previews/hero-diagonal-1.jpg",
+    "print": "./evidence/artworks/O_8b9d0879873e_seed-1_t-0.52_4961x7016.png",
+    "record": "./evidence/artworks/O_8b9d0879873e_reproduction.json"
+  },
+  {
+    "number": "O–03",
+    "title": "Teal Fault",
+    "description": "Cool teal and saturated magenta meet along a jagged seam at O.",
+    "preview": "./evidence/curation/previews/auto-19.jpg",
+    "print": "./evidence/artworks/O_ab97693eb54c_seed-19_t-0.52_4961x7016.png",
+    "record": "./evidence/artworks/O_ab97693eb54c_reproduction.json"
+  },
+  {
+    "number": "O–04",
+    "title": "Vermilion Plume",
+    "description": "A narrow red plume ends low in a cobalt field beside a pale yellow current.",
+    "preview": "./evidence/curation/previews/moment-305572.jpg",
+    "print": "./evidence/artworks/O_7de39defcf4c_seed-305572_t-0.52_4961x7016.png",
+    "record": "./evidence/artworks/O_7de39defcf4c_reproduction.json"
+  },
+  {
+    "number": "O–05",
+    "title": "Nested 6",
+    "description": "An ochre mass narrows into O, with dense violet and turquoise below.",
+    "preview": "./evidence/curation/previews/hero-nested-6.jpg",
+    "print": "./evidence/artworks/O_6b103fa4a5b1_seed-6_t-0.52_4961x7016.png",
+    "record": "./evidence/artworks/O_6b103fa4a5b1_reproduction.json"
+  },
+  {
+    "number": "O–06",
+    "title": "Cold Deposit",
+    "description": "Layered cyan and emerald deposits curl through deep violet and navy.",
+    "preview": "./evidence/curation/previews/auto-26.jpg",
+    "print": "./evidence/artworks/O_7160ce5ab473_seed-26_t-0.52_4961x7016.png",
+    "record": "./evidence/artworks/O_7160ce5ab473_reproduction.json"
+  },
+  {
+    "number": "O–07",
+    "title": "Ochre Basin",
+    "description": "A broad green bank slopes into a basin of engraved, yellow-orange pigment.",
+    "preview": "./evidence/curation/previews/auto-13.jpg",
+    "print": "./evidence/artworks/O_c80927cd88f3_seed-13_t-0.52_4961x7016.png",
+    "record": "./evidence/artworks/O_c80927cd88f3_reproduction.json"
+  },
+  {
+    "number": "O–08",
+    "title": "Orange Descent",
+    "description": "A bright orange and gold slope reaches toward O over a deep violet bank.",
+    "preview": "./evidence/curation/previews/daily-968840.jpg",
+    "print": "./evidence/artworks/O_0d3460b2f623_seed-968840_t-0.52_4961x7016.png",
+    "record": "./evidence/artworks/O_0d3460b2f623_reproduction.json"
+  }
+]
