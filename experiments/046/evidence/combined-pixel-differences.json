@@ -1,0 +1,78 @@
+{
+  "meanAbsoluteRGBChannelDifferencePercentFromBaseline": {
+    "hero-collection-A": {
+      "balanced": 1.158,
+      "wider": 1.306
+    },
+    "hero-diagonal-1": {
+      "balanced": 1.185,
+      "wider": 1.268
+    },
+    "auto-19": {
+      "balanced": 1.068,
+      "wider": 1.322
+    },
+    "moment-305572": {
+      "balanced": 1.976,
+      "wider": 2.203
+    },
+    "hero-nested-6": {
+      "balanced": 1.251,
+      "wider": 1.348
+    },
+    "auto-26": {
+      "balanced": 1.244,
+      "wider": 1.383
+    },
+    "auto-13": {
+      "balanced": 1.157,
+      "wider": 1.409
+    },
+    "daily-968840": {
+      "balanced": 1.209,
+      "wider": 1.338
+    }
+  },
+  "nearBlackPixelsWithin160pxSquareAtOpening": {
+    "hero-collection-A": {
+      "baseline": 2699,
+      "balanced": 2699,
+      "wider": 3220
+    },
+    "hero-diagonal-1": {
+      "baseline": 3366,
+      "balanced": 3366,
+      "wider": 4113
+    },
+    "auto-19": {
+      "baseline": 3409,
+      "balanced": 3409,
+      "wider": 4161
+    },
+    "moment-305572": {
+      "baseline": 3068,
+      "balanced": 3068,
+      "wider": 3678
+    },
+    "hero-nested-6": {
+      "baseline": 2828,
+      "balanced": 2828,
+      "wider": 3368
+    },
+    "auto-26": {
+      "baseline": 3084,
+      "balanced": 3084,
+      "wider": 3698
+    },
+    "auto-13": {
+      "baseline": 2931,
+      "balanced": 2931,
+      "wider": 3517
+    },
+    "daily-968840": {
+      "baseline": 3192,
+      "balanced": 3192,
+      "wider": 3864
+    }
+  }
+}

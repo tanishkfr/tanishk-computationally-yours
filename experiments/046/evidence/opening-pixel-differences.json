@@ -1,0 +1,62 @@
+{
+  "meanAbsoluteRGBChannelDifferencePercentFromBaseline": {
+    "hero-collection-A": {
+      "sketch": 0.286
+    },
+    "hero-diagonal-1": {
+      "sketch": 0.313
+    },
+    "auto-19": {
+      "sketch": 0.387
+    },
+    "moment-305572": {
+      "sketch": 0.481
+    },
+    "hero-nested-6": {
+      "sketch": 0.29
+    },
+    "auto-26": {
+      "sketch": 0.482
+    },
+    "auto-13": {
+      "sketch": 0.4
+    },
+    "daily-968840": {
+      "sketch": 0.342
+    }
+  },
+  "nearBlackPixelsWithin160pxSquareAtOpening": {
+    "hero-collection-A": {
+      "baseline": 2699,
+      "sketch": 3220
+    },
+    "hero-diagonal-1": {
+      "baseline": 3366,
+      "sketch": 4113
+    },
+    "auto-19": {
+      "baseline": 3409,
+      "sketch": 4161
+    },
+    "moment-305572": {
+      "baseline": 3068,
+      "sketch": 3678
+    },
+    "hero-nested-6": {
+      "baseline": 2828,
+      "sketch": 3368
+    },
+    "auto-26": {
+      "baseline": 3084,
+      "sketch": 3698
+    },
+    "auto-13": {
+      "baseline": 2931,
+      "sketch": 3517
+    },
+    "daily-968840": {
+      "baseline": 3192,
+      "sketch": 3864
+    }
+  }
+}

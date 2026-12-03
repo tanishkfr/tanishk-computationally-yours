@@ -1,12 +1,11 @@
 // Interface for the 041 Genesis candidate. The approved 039 art rules remain fixed.
-import { manualGenesis, momentGenesis, dailyGenesis, verifyOrigin, artworkId, collectionId } from './genesis.js';
+import { manualGenesis, momentGenesis, dailyGenesis, verifyOrigin, artworkId, collectionId, RENDERER_VERSION } from './genesis.js';
+import { FIXED_OPENING_FRAME } from './framing.js';
 const $ = (selector) => document.querySelector(selector);
 const CONTROL_NAMES = ['regionScale','dominance','richness','density','diversity','markScale','depth','attraction','distortion','turbulence','destruction','memory'];
 const CHAPTERS = ['Existence','Desire','Attraction','Everything','Consumption','Nothing'];
 const ROMAN = ['I','II','III','IV','V','VI'];
 const DEFAULT_MOMENTS = [0,0.14,0.22,0.52,0.81,1];
-const VERSION = '039';
-const STORAGE_KEY = 'o-press-039-collection';
 const SIZE = {
   review: [420,594,0],
   high: [1260,1782,0],
@@ -55,7 +54,16 @@ function validConfig(raw, defaults) {
       cfg[id] = id === 'seed' ? clamp(Math.floor(number),1,999999) : clamp(number,Number(input.min),Number(input.max));
     }
   }
+  if (raw.openingFrame !== undefined) {
+    if (!$('#art').hasAttribute('data-fixed-opening') || raw.openingFrame !== FIXED_OPENING_FRAME) {
+      throw new Error('This Press does not support that opening frame.');
+    }
+    cfg.openingFrame = raw.openingFrame;
+  }
   return cfg;
+}
+function originConfig({ openingFrame, ...config }) {
+  return config;
 }
 function validMoments(raw) {
   if (!Array.isArray(raw) || raw.length !== 6) throw new Error('Six print moments are required');
@@ -64,22 +72,22 @@ function validMoments(raw) {
   if (values.some((n,i) => i > 0 && n < values[i-1])) throw new Error('Print moments must stay in narrative order');
   return values;
 }
-async function serialize(cfg, moments, genesis) {
+async function serialize(cfg, moments, genesis, version) {
   const [artwork, collection, ...prints] = await Promise.all([
-    artworkId(genesis, cfg), collectionId(genesis, cfg, moments),
-    ...moments.map(time => artworkId(genesis, {...cfg, time})),
+    artworkId(genesis, cfg, version), collectionId(genesis, cfg, moments, version),
+    ...moments.map(time => artworkId(genesis, {...cfg, time}, version)),
   ]);
-  return { rendererVersion:VERSION, config:cfg, moments:[...moments], genesis,
+  return { rendererVersion:version, config:cfg, moments:[...moments], genesis,
     artworkId:artwork, collectionId:collection, printArtworkIds:prints };
 }
-function readStored() {
+function readStored(key) {
   try {
-    const value = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+    const value = JSON.parse(localStorage.getItem(key) || '[]');
     return Array.isArray(value) ? value : [];
   } catch { return []; }
 }
-function writeStored(items) {
-  try { localStorage.setItem(STORAGE_KEY,JSON.stringify(items)); return true; }
+function writeStored(key, items) {
+  try { localStorage.setItem(key,JSON.stringify(items)); return true; }
   catch { return false; }
 }
 function crc32(bytes) {
@@ -119,11 +127,15 @@ function zipFiles(files) {
   view.setUint32(12,centralSize,true); view.setUint32(16,offset,true);
   return new Blob([...parts,...central,end],{type:'application/zip'});
 }
-export async function setupInterface({canvas,render,renderTiled,readConfig,injectPngPhys,defaults}) {
+export async function setupInterface({canvas,render,renderTiled,readConfig,injectPngPhys,defaults,rendererVersion = RENDERER_VERSION}) {
+  const VERSION = rendererVersion;
+  const storageKey = `o-press-${VERSION}-collection`;
+  const saveRecord = (config, moments, origin) => serialize(config, moments, origin, VERSION);
   let moments = [...DEFAULT_MOMENTS], activeView = 'single', viewBeforePresent = 'single', raf = 0, playing = false, lastFrame = 0;
   let renderFrame = 0, urlTimer = 0, thumbsJob = 0, exporting = false, editingPrint = -1;
   let genesis = null, genesisRevision = 0, identityRevision = 0, originPending = Promise.resolve();
   const configIds = ['seed','time','composition','harmony',...CONTROL_NAMES];
+  const newFrame = canvas.hasAttribute('data-fixed-opening') ? { openingFrame: FIXED_OPENING_FRAME } : {};
   const getConfig = () => {
     const cfg = readConfig();
     delete cfg.materialStudy; delete cfg.monochrome;
@@ -135,7 +147,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
   async function refreshOrigin() {
     if (!genesis) return;
     const revision = ++identityRevision, record = genesis;
-    const data = await serialize(getConfig(), moments, record);
+    const data = await saveRecord(getConfig(), moments, record);
     if (revision !== identityRevision || record !== genesis) return;
     const origin = record.timestampUtc || record.dateUtc || (record.legacy ? 'Legacy seed; time unavailable' : 'Numerical seed');
     const moon = record.astronomy ? ` · Moon about ${Math.round(record.astronomy.illumination*100)}% illuminated` : '';
@@ -143,7 +155,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
     const entries = [
       ['Origin ID',record.originId], ['Genesis mode',record.mode], ['Captured UTC',origin],
       ['Lunar record',record.astronomy ? `Approximate phase ${record.astronomy.phase.toFixed(3)} · about ${Math.round(record.astronomy.illumination*100)}% illuminated` : 'Unavailable'],
-      ['Numerical seed',String(record.derivedSeed)], ['Renderer',record.rendererVersion],
+      ['Numerical seed',String(record.derivedSeed)], ['Renderer',VERSION],
       ['Artwork ID',data.artworkId], ['Collection ID',data.collectionId],
     ];
     const list = $('#origin-summary'); list.replaceChildren();
@@ -162,16 +174,19 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
   }
   function beginManualOrigin(legacy = false) {
     const revision = ++genesisRevision;
-    originPending = manualGenesis(getConfig(),{legacy}).then(record => {
+    originPending = manualGenesis(originConfig(getConfig()),{legacy}).then(record => {
       if (revision === genesisRevision) assignOrigin(record);
     });
     return originPending;
   }
   async function restore(data, message = '') {
-    if (data.rendererVersion && data.rendererVersion !== VERSION) throw new Error('This universe uses renderer '+data.rendererVersion+'.');
+    if (data.rendererVersion && data.rendererVersion !== VERSION) {
+      const archive = data.rendererVersion === RENDERER_VERSION ? ' Open it in the archived 045 Press.' : '';
+      throw new Error('This universe uses renderer '+data.rendererVersion+'.'+archive);
+    }
     const cfg = validConfig(data.config || data,defaults);
     const selected = validMoments(data.moments || DEFAULT_MOMENTS);
-    const record = data.genesis || await manualGenesis(cfg,{legacy:true});
+    const record = data.genesis || await manualGenesis(originConfig(cfg),{legacy:true});
     if (!await verifyOrigin(record) || record.derivedSeed !== cfg.seed) throw new Error('Origin record does not match these settings');
     ++genesisRevision;
     applyConfig(cfg,selected,message);
@@ -186,6 +201,8 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
     stopPlayback();
     const cfg = validConfig(raw,defaults);
     for (const id of configIds) { $('#'+id).value = String(cfg[id]); syncRange(id); }
+    if (cfg.openingFrame) canvas.dataset.openingFrame = cfg.openingFrame;
+    else delete canvas.dataset.openingFrame;
     moments = validMoments(newMoments);
     render();
     buildChapters();
@@ -198,6 +215,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
     if (![...query.keys()].some(key => configIds.includes(key))) return null;
     const raw = {...defaults};
     for (const id of configIds) if (query.has(id)) raw[id] = query.get(id);
+    if (query.has('openingFrame')) raw.openingFrame = query.get('openingFrame');
     let marks = [...DEFAULT_MOMENTS];
     if (query.has('moments')) marks = query.get('moments').split(',');
     return {config:raw,moments:marks,genesis:query.has('g') ? JSON.parse(query.get('g')) : null};
@@ -208,6 +226,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
       const query = new URLSearchParams();
       const cfg = getConfig();
       for (const id of configIds) query.set(id,String(cfg[id]));
+      if (cfg.openingFrame) query.set('openingFrame',cfg.openingFrame);
       query.set('moments',moments.join(','));
       if (genesis) query.set('g',JSON.stringify(genesis));
       history.replaceState(null,'',location.pathname+'?'+query.toString()+location.hash);
@@ -391,7 +410,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
           const png = await makePng(width,height,ppi,moments[i]);
           files.push({name:String(i+1).padStart(2,'0')+'-'+CHAPTERS[i].toLowerCase()+'.png',bytes:new Uint8Array(await png.arrayBuffer())});
         }
-        const reproduction = await serialize(cfg,moments,genesis);
+        const reproduction = await saveRecord(cfg,moments,genesis);
         files.push({name:'reproduction-settings.json',bytes:new TextEncoder().encode(JSON.stringify(reproduction,null,2))});
         files.push({name:'origin-record.txt',bytes:new TextEncoder().encode(
           `O — Origin Record\nOrigin ID: ${genesis.originId}\nGenesis mode: ${genesis.mode}\nCaptured UTC: ${genesis.timestampUtc || genesis.dateUtc || 'Unavailable'}\nLunar phase: ${genesis.astronomy?.phase ?? 'Unavailable'}\nNumerical seed: ${genesis.derivedSeed}\nRenderer: ${VERSION}\nCollection ID: ${reproduction.collectionId}\n`)});
@@ -403,7 +422,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
         status.textContent = 'Rendering native artwork…';
         await nextFrame();
         const png = await makePng(width,height,ppi,cfg.time);
-        const id = await artworkId(genesis,cfg);
+        const id = await artworkId(genesis,cfg,VERSION);
         downloadBlob(png,'O_'+id.slice(0,12)+'_seed-'+cfg.seed+'_t-'+cfg.time+'_'+width+'x'+height+'.png');
         status.textContent = 'Saved '+width+' × '+height+' PNG.';
       }
@@ -418,7 +437,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
   function renderSaved() {
     const list = $('#saved-list');
     list.replaceChildren();
-    const items = readStored();
+    const items = readStored(storageKey);
     if (!items.length) { list.textContent = 'No universes saved in this browser.'; return; }
     for (const item of items) {
       const row = document.createElement('div'); row.className='saved-item';
@@ -434,12 +453,12 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
         const next = prompt('Name this universe',item.name);
         if (next === null || !next.trim()) return;
         item.name=next.trim().slice(0,80);
-        if (writeStored(items)) renderSaved(); else announce('Browser storage is unavailable or full.');
+        if (writeStored(storageKey, items)) renderSaved(); else announce('Browser storage is unavailable or full.');
       });
       const remove = document.createElement('button'); remove.type='button'; remove.textContent='Delete';
       remove.addEventListener('click',() => {
         if (!confirm('Delete '+item.name+' from this browser?')) return;
-        if (writeStored(items.filter(saved => saved.id !== item.id))) renderSaved();
+        if (writeStored(storageKey, items.filter(saved => saved.id !== item.id))) renderSaved();
         else announce('Browser storage is unavailable or full.');
       });
       row.append(name,open,rename,remove); list.append(row);
@@ -448,15 +467,15 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
   async function saveCurrent(event) {
     event.preventDefault();
     await originPending;
-    const items = readStored();
+    const items = readStored(storageKey);
     const name = $('#save-name').value.trim().slice(0,80) || 'Untitled universe';
-    items.push({id:crypto.randomUUID(),name,...await serialize(getConfig(),moments,genesis)});
-    if (writeStored(items)) { renderSaved(); $('#save-status').textContent='Saved '+name+' in this browser.'; announce($('#save-status').textContent); }
+    items.push({id:crypto.randomUUID(),name,...await saveRecord(getConfig(),moments,genesis)});
+    if (writeStored(storageKey, items)) { renderSaved(); $('#save-status').textContent='Saved '+name+' in this browser.'; announce($('#save-status').textContent); }
     else { $('#save-status').textContent='Browser storage is unavailable or full. Download settings JSON to keep this universe.'; announce($('#save-status').textContent); }
   }
   function setPreset(key) {
     if (!PRESETS[key]) return;
-    applyConfig({...defaults,...PRESETS[key]},DEFAULT_MOMENTS,'Loaded '+$('#preset').selectedOptions[0].textContent);
+    applyConfig({...defaults,...PRESETS[key],...newFrame},DEFAULT_MOMENTS,'Loaded '+$('#preset').selectedOptions[0].textContent);
     void beginManualOrigin();
   }
   for (const id of configIds) {
@@ -466,7 +485,10 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
       if (id === 'time') buildChapters();
       if (CONTROL_NAMES.includes(id)) $('#'+id+'Value').textContent = Number($('#'+id).value).toFixed(2);
       if (id === 'time') $('#timeValue').textContent = formatTime($('#time').value);
-      if (id === 'seed' && Number($('#seed').value) >= 1 && Number($('#seed').value) <= 999999) void beginManualOrigin();
+      if (id === 'seed' && Number($('#seed').value) >= 1 && Number($('#seed').value) <= 999999) {
+        Object.assign(canvas.dataset, newFrame);
+        void beginManualOrigin();
+      }
       queueRender();
     });
   }
@@ -475,6 +497,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
     let next = Number($('#seed').value);
     while (next === Number($('#seed').value)) next = randomInt(999999)+1;
     $('#seed').value=String(next); $('#composition').value='auto'; $('#harmony').value='auto'; $('#preset').value='';
+    Object.assign(canvas.dataset, newFrame);
     void beginManualOrigin();
     queueRender(); announce('Created seeded universe '+next+'.');
   });
@@ -495,7 +518,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
     const button=$('#capture-moment'); button.disabled=true;
     try {
       const record=await momentGenesis(timestamp,defaults);
-      ++genesisRevision; applyConfig(record.initialConfig,DEFAULT_MOMENTS);
+      ++genesisRevision; applyConfig({...record.initialConfig,...newFrame},DEFAULT_MOMENTS);
       $('#preset').value=''; assignOrigin(record); announce('Captured a Moment universe at '+timestamp+'.');
     } catch(error) { announce('Could not capture this moment: '+error.message); }
     finally { button.disabled=false; }
@@ -505,7 +528,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
     const button=$('#discover-daily'); button.disabled=true;
     try {
       const record=await dailyGenesis(date,defaults);
-      ++genesisRevision; applyConfig(record.initialConfig,DEFAULT_MOMENTS);
+      ++genesisRevision; applyConfig({...record.initialConfig,...newFrame},DEFAULT_MOMENTS);
       $('#preset').value=''; assignOrigin(record); announce('Discovered the shared UTC universe for '+date+'.');
     } catch(error) { announce('Could not discover this Daily universe: '+error.message); }
     finally { button.disabled=false; }
@@ -538,7 +561,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
   $('#save-open').addEventListener('click',() => { renderSaved(); $('#save-status').textContent=''; $('#save-dialog').showModal(); });
   $('#save-form').addEventListener('submit',saveCurrent);
   document.querySelectorAll('[data-close]').forEach(button => button.addEventListener('click',() => $('#'+button.dataset.close).close()));
-  $('#settings-export').addEventListener('click',async () => { await originPending; downloadBlob(new Blob([JSON.stringify(await serialize(getConfig(),moments,genesis),null,2)],{type:'application/json'}),'O_seed-'+$('#seed').value+'_settings.json'); });
+  $('#settings-export').addEventListener('click',async () => { await originPending; downloadBlob(new Blob([JSON.stringify(await saveRecord(getConfig(),moments,genesis),null,2)],{type:'application/json'}),'O_seed-'+$('#seed').value+'_settings.json'); });
   $('#settings-import').addEventListener('change',async event => {
     const file=event.target.files[0]; if (!file) return;
     try {
@@ -554,7 +577,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
   $('#download').addEventListener('click',exportArt);
   $('#download-reproduction').addEventListener('click',async () => {
     await originPending;
-    const data=await serialize(getConfig(),moments,genesis);
+    const data=await saveRecord(getConfig(),moments,genesis);
     downloadBlob(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),
       'O_'+data.artworkId.slice(0,12)+'_reproduction.json');
     $('#export-status').textContent='Reproduction record saved.';

@@ -1,0 +1,44 @@
+{
+  "meanAbsoluteRGBChannelDifferencePercentFromBaseline": {
+    "hero-collection-A": {
+      "restrained": 0.326,
+      "balanced": 0.936,
+      "expressive": 1.566
+    },
+    "hero-diagonal-1": {
+      "restrained": 0.275,
+      "balanced": 0.826,
+      "expressive": 1.788
+    },
+    "auto-19": {
+      "restrained": 0.254,
+      "balanced": 0.906,
+      "expressive": 2.077
+    },
+    "moment-305572": {
+      "restrained": 0.496,
+      "balanced": 1.654,
+      "expressive": 3.232
+    },
+    "hero-nested-6": {
+      "restrained": 0.386,
+      "balanced": 1.223,
+      "expressive": 2.37
+    },
+    "auto-26": {
+      "restrained": 0.484,
+      "balanced": 1.094,
+      "expressive": 1.843
+    },
+    "auto-13": {
+      "restrained": 0.393,
+      "balanced": 0.972,
+      "expressive": 1.605
+    },
+    "daily-968840": {
+      "restrained": 0.397,
+      "balanced": 1.116,
+      "expressive": 2.339
+    }
+  }
+}

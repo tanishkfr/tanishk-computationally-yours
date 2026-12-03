@@ -1,0 +1,50 @@
+{
+  "studyVersion": "046-outlines-v1",
+  "time": 0.52,
+  "variants": {
+    "removed": {
+      "settings": {
+        "outline": "removed"
+      },
+      "shaderModuleSha256": "683e0844e85dd9063465bc897fc1def081242c316296a665acb94cca7d96a3f4",
+      "collectionATiles": {
+        "mean": 0.00029060445727112393,
+        "max": 25
+      },
+      "works": [
+        {
+          "key": "hero-collection-A",
+          "file": "hero-collection-A-outline-removed.png",
+          "pngSha256": "e3acea473ee5f2f65ee8418b73a229e89d6b45a37e32fcc3c0b39861228fc8bf",
+          "existenceSha256": "b6da8db087ee94b00cc2992ea93087743bd8765334a741c00ce607177b712726",
+          "nothingSha256": "bafb1e4151887a19cbd128c5fd2e2c8b21e967a2d97abef36fb17864ce18054e",
+          "repeatMatches": true,
+          "drawMs": 0.10000002384185791,
+          "sameInventoryAndHorizon": true
+        }
+      ]
+    },
+    "black": {
+      "settings": {
+        "outline": "black"
+      },
+      "shaderModuleSha256": "59d7fca153e05fb289e9ad9ccdc31a9f9996a37776228429eef04705b9103a38",
+      "collectionATiles": {
+        "mean": 0.0003837983004649671,
+        "max": 19
+      },
+      "works": [
+        {
+          "key": "hero-collection-A",
+          "file": "hero-collection-A-outline-black.png",
+          "pngSha256": "d37d8d1fdd67fb94e725db4c59e39001050c3e6d12355b81069ff037a3b85bad",
+          "existenceSha256": "b6da8db087ee94b00cc2992ea93087743bd8765334a741c00ce607177b712726",
+          "nothingSha256": "bafb1e4151887a19cbd128c5fd2e2c8b21e967a2d97abef36fb17864ce18054e",
+          "repeatMatches": true,
+          "drawMs": 0.19999998807907104,
+          "sameInventoryAndHorizon": true
+        }
+      ]
+    }
+  }
+}

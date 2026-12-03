@@ -1,0 +1,94 @@
+{
+  "meanAbsoluteRGBChannelDifferencePercentFromBaseline": {
+    "hero-collection-A": {
+      "restrained": 0.107,
+      "balanced": 0.237,
+      "expressive": 0.382
+    },
+    "hero-diagonal-1": {
+      "restrained": 0.163,
+      "balanced": 0.36,
+      "expressive": 0.581
+    },
+    "auto-19": {
+      "restrained": 0.077,
+      "balanced": 0.17,
+      "expressive": 0.274
+    },
+    "moment-305572": {
+      "restrained": 0.145,
+      "balanced": 0.322,
+      "expressive": 0.519
+    },
+    "hero-nested-6": {
+      "restrained": 0.053,
+      "balanced": 0.118,
+      "expressive": 0.191
+    },
+    "auto-26": {
+      "restrained": 0.113,
+      "balanced": 0.249,
+      "expressive": 0.402
+    },
+    "auto-13": {
+      "restrained": 0.11,
+      "balanced": 0.244,
+      "expressive": 0.393
+    },
+    "daily-968840": {
+      "restrained": 0.043,
+      "balanced": 0.095,
+      "expressive": 0.153
+    }
+  },
+  "nearBlackPixelsWithin160pxSquareAtOpening": {
+    "hero-collection-A": {
+      "baseline": 2699,
+      "restrained": 2699,
+      "balanced": 2699,
+      "expressive": 2699
+    },
+    "hero-diagonal-1": {
+      "baseline": 3366,
+      "restrained": 3366,
+      "balanced": 3366,
+      "expressive": 3366
+    },
+    "auto-19": {
+      "baseline": 3409,
+      "restrained": 3409,
+      "balanced": 3409,
+      "expressive": 3409
+    },
+    "moment-305572": {
+      "baseline": 3068,
+      "restrained": 3068,
+      "balanced": 3068,
+      "expressive": 3068
+    },
+    "hero-nested-6": {
+      "baseline": 2828,
+      "restrained": 2828,
+      "balanced": 2828,
+      "expressive": 2828
+    },
+    "auto-26": {
+      "baseline": 3084,
+      "restrained": 3084,
+      "balanced": 3084,
+      "expressive": 3084
+    },
+    "auto-13": {
+      "baseline": 2931,
+      "restrained": 2931,
+      "balanced": 2931,
+      "expressive": 2931
+    },
+    "daily-968840": {
+      "baseline": 3192,
+      "restrained": 3192,
+      "balanced": 3192,
+      "expressive": 3192
+    }
+  }
+}
