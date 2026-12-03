@@ -119,11 +119,11 @@ export async function verifyOrigin(record) {
   return originId === await sha256(canonical(content));
 }
 
-export async function artworkId(record, config) {
-  return sha256(canonical({ originId: record.originId, rendererVersion: RENDERER_VERSION, config }));
+export async function artworkId(record, config, rendererVersion = RENDERER_VERSION) {
+  return sha256(canonical({ originId: record.originId, rendererVersion, config }));
 }
 
-export async function collectionId(record, config, moments) {
+export async function collectionId(record, config, moments, rendererVersion = RENDERER_VERSION) {
   const { time, ...artisticSettings } = config;
-  return sha256(canonical({ originId: record.originId, rendererVersion: RENDERER_VERSION, artisticSettings, moments }));
+  return sha256(canonical({ originId: record.originId, rendererVersion, artisticSettings, moments }));
 }

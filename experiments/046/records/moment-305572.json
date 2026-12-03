@@ -1,0 +1,71 @@
+{
+  "rendererVersion": "046",
+  "config": {
+    "seed": 305572,
+    "time": 0.52,
+    "composition": "auto",
+    "harmony": "auto",
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 1,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1
+  },
+  "moments": [
+    0,
+    0.14,
+    0.22,
+    0.52,
+    0.81,
+    1
+  ],
+  "genesis": {
+    "schemaVersion": 1,
+    "derivationVersion": "genesis-sha256-v1",
+    "mode": "Moment",
+    "timestampUtc": "2026-12-01T17:18:59.500Z",
+    "lunarVersion": "mean-synodic-2024-v1",
+    "astronomy": {
+      "phase": 0.74424846,
+      "illumination": 0.51806505
+    },
+    "derivedSeed": 305572,
+    "initialConfig": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 305572,
+      "composition": "auto",
+      "harmony": "auto"
+    },
+    "rendererVersion": "039",
+    "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd"
+  },
+  "artworkId": "b497aa167074a438b71c41af5a78d6f6733ef984f8765ddff444973795c6c610",
+  "collectionId": "e86e74d9a4899eddb41d1a53267d910143bbc6250b74c1f0c0a9f168c40740a8",
+  "printArtworkIds": [
+    "2a5e0e8dd8fc8843a0dca8bb2e6d2af3e3875a9321df270b30e8ace291fcb65b",
+    "ac844f3375432b7fc43218803d3362f61b85e7a12d3250a324f9065cc9889283",
+    "1e6c49cd06e357a01a0a7e679a0066628e19e0edd12f70efa21d41183fa10ca1",
+    "b497aa167074a438b71c41af5a78d6f6733ef984f8765ddff444973795c6c610",
+    "e1081a7d5170b017e4a9099881e2bcd7c112216c99f39520c38ac171b85f922a",
+    "c86ca1c7d73f061da0ac49fa04717c9c0f113d9c716adfa75c47930cc04aab07"
+  ]
+}

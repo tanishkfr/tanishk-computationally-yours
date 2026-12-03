@@ -57,7 +57,7 @@ async function loadCatalogue() {
       image.loading = index < 4 ? 'eager' : 'lazy';
       image.decoding = 'async';
       preview.append(image);
-      preview.addEventListener('click', async () => {
+      async function openWork() {
         preview.disabled = true;
         status.textContent = 'Opening ' + work.title + '…';
         try {
@@ -69,23 +69,39 @@ async function loadCatalogue() {
           modeButtons.view.focus();
           window.scrollTo(0, 0);
           status.textContent = '';
+          return true;
         } catch {
           status.textContent = 'Could not open ' + work.title + ' in the Press.';
         } finally {
           preview.disabled = !ready;
         }
-      });
+      }
+      preview.addEventListener('click', openWork);
       const caption = document.createElement('div');
       caption.className = 'edition-caption';
       const title = document.createElement('h3');
       title.textContent = work.title;
       const number = document.createElement('span');
       number.textContent = work.number;
-      const print = document.createElement('a');
-      print.href = work.print;
-      print.download = '';
-      print.textContent = 'A2 PNG ↗';
-      print.setAttribute('aria-label', 'Download A2 PNG of ' + work.title);
+      const print = document.createElement(work.print ? 'a' : 'button');
+      if (work.print) {
+        print.href = work.print;
+        print.download = '';
+        print.textContent = 'A2 PNG ↗';
+        print.setAttribute('aria-label', 'Download A2 PNG of ' + work.title);
+      } else {
+        print.type = 'button';
+        print.className = 'edition-print text-action';
+        print.disabled = !ready;
+        print.textContent = 'Print ↗';
+        print.setAttribute('aria-label', 'Prepare a print of ' + work.title);
+        print.addEventListener('click', async () => {
+          print.disabled = true;
+          try {
+            if (await openWork()) $('export-open').click();
+          } finally { print.disabled = !ready; }
+        });
+      }
       const record = document.createElement('a');
       record.href = work.record;
       record.download = '';
@@ -227,7 +243,7 @@ function wireFallback() {
     showMode('collection');
     modeButtons.collection.focus();
   });
-  document.querySelectorAll('.edition-preview').forEach(button => { button.disabled = true; });
+  document.querySelectorAll('.edition-preview, .edition-print').forEach(button => { button.disabled = true; });
   if (location.hash === '#collection' || document.body.dataset.mode === 'collection') showMode('collection');
   else {
     document.body.dataset.mode = 'view';

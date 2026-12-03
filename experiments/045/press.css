@@ -223,7 +223,7 @@ summary { min-height: 28px; }
 .edition-caption, .print-meta { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding-top: 8px; }
 .edition-caption h3, .print-meta strong { font: 400 clamp(16px, 2vw, 27px)/1.15 var(--serif); }
 .edition-caption span, .print-meta span { color: var(--muted); }
-.edition-work a { display: inline-flex; align-items: center; min-height: 36px; margin-right: 14px; font-size: 12px; }
+.edition-work a, .edition-print { display: inline-flex; align-items: center; min-height: 36px; margin-right: 14px; font-size: 12px; }
 .collection-tools, .print-actions { display: flex; flex-wrap: wrap; gap: 5px; }
 .collection-tools button, .print-actions button, #edition-retry { border: 1px solid var(--edge); }
 .collection-tools button[aria-pressed="true"] { border-color: var(--ember); }

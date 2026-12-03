@@ -1,0 +1,276 @@
+{
+  "studyVersion": "046-convergence-v2",
+  "time": 0.52,
+  "variants": {
+    "restrained": {
+      "strength": 0.3,
+      "shaderModuleSha256": "a53beb57a1ec044d813f503c6aeda5980d9cdb0ad4375ffa0d4a10a508e219e3",
+      "collectionATiles": {
+        "mean": 0.000329685746352413,
+        "max": 14
+      },
+      "works": [
+        {
+          "key": "hero-collection-A",
+          "file": "hero-collection-A-restrained.png",
+          "pngSha256": "ba72099d7ac2ecd7fadb156621548b71f91471458bff76cf154f5e29fea2c965",
+          "existenceSha256": "b6da8db087ee94b00cc2992ea93087743bd8765334a741c00ce607177b712726",
+          "nothingSha256": "bafb1e4151887a19cbd128c5fd2e2c8b21e967a2d97abef36fb17864ce18054e",
+          "repeatMatches": true,
+          "drawMs": 0.19999998807907104,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "hero-diagonal-1",
+          "file": "hero-diagonal-1-restrained.png",
+          "pngSha256": "06eb8b420a1cf0e48a2c68c1fed6b54d2755791f46c8f24f45f8106273022157",
+          "existenceSha256": "d14be752828a42bfa9bc156c1712f11622e0c3ed22d5b66a8994d1c83a8b71c5",
+          "nothingSha256": "a643aa04c121a3e444e48265a9d6ff8be098db3cdc58f0a481bbc3d5d14e892f",
+          "repeatMatches": true,
+          "drawMs": 2,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "auto-19",
+          "file": "auto-19-restrained.png",
+          "pngSha256": "a47bfaf349cc82bbba1e68130841a6fbd467f8d5871089290fb4cca493e2144c",
+          "existenceSha256": "7fe09c4bd9294836bb9c85f2e27efc3d36999e1316c77a8d641af1e8593b2484",
+          "nothingSha256": "e748a8fdc9556073c556575b383f8ffb42d168802c5cefd4a144f68a98439abb",
+          "repeatMatches": true,
+          "drawMs": 0,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "moment-305572",
+          "file": "moment-305572-restrained.png",
+          "pngSha256": "d7b8e266d86d1a74d6b42ed1404676eacfd7a6cec8f74fb5b905d4be7e05a00d",
+          "existenceSha256": "3b1359f63d4a8306dd446ee34bfb1b37a908b0e3824a6fee6bd5c5aec26b252f",
+          "nothingSha256": "3ed62ee3febb317d804974b1b857c008e0cf7f5a723e02a479ea287986ed71fe",
+          "repeatMatches": true,
+          "drawMs": 0.30000001192092896,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "hero-nested-6",
+          "file": "hero-nested-6-restrained.png",
+          "pngSha256": "76d7cd2c43ec11587c9f95707f647d20542f3e00c6ab698355e9b63e3599b2f3",
+          "existenceSha256": "afbff05a442f6519ea371681bf3d0773c5b0fdaba8f886a18c52896f86b55e09",
+          "nothingSha256": "99e93de20a165f18ddd2a82c669ce4ecfff78fc257e219da6523f30e12ff4b17",
+          "repeatMatches": true,
+          "drawMs": 0.09999999403953552,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "auto-26",
+          "file": "auto-26-restrained.png",
+          "pngSha256": "818f4ea8c345e4c648f90669ee907bd3e5505bcabd881ba210cadd7a10a26afe",
+          "existenceSha256": "c3a9df84a9668c955e0854421248905a50de2ecda8b9681f66e50aff5edbeb27",
+          "nothingSha256": "f0f80a67e46ba4bd37e35611f875c1e98d5fa83a028bf870a1f3df816be61387",
+          "repeatMatches": true,
+          "drawMs": 0.19999998807907104,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "auto-13",
+          "file": "auto-13-restrained.png",
+          "pngSha256": "93827b93f725b59d1bc9356946a72779db921640ed28fa5a6bf502a0c7885e48",
+          "existenceSha256": "53b9af913272ed9c043d8cbabca43a88667618e4de20aff98b6edf447fed86f1",
+          "nothingSha256": "e93ede01c03a8c8f7c3a96c901c61ac71f5a3210a44d37f68bdf3d6d7303f951",
+          "repeatMatches": true,
+          "drawMs": 0.19999998807907104,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "daily-968840",
+          "file": "daily-968840-restrained.png",
+          "pngSha256": "83e7798e6e0b13f40f095a900ecd1c213bc6ed9fd3c5a7bd05f0154907208607",
+          "existenceSha256": "1dbbe4b8a54827978f23a7bd393a5805ce447a6a4d63c22c380aae7828e651b8",
+          "nothingSha256": "66ee862d968cb69821ac77b6fd874395dc9d4b4f6ee5ae67a60a410bf13d1139",
+          "repeatMatches": true,
+          "drawMs": 0.19999998807907104,
+          "sameInventoryAndHorizon": true
+        }
+      ]
+    },
+    "balanced": {
+      "strength": 0.65,
+      "shaderModuleSha256": "578de0e2aaecb4e8d8f414f2497a063d6054a17cda6660f01c3e81e1dd372c4a",
+      "collectionATiles": {
+        "mean": 0.00035173160173160176,
+        "max": 19
+      },
+      "works": [
+        {
+          "key": "hero-collection-A",
+          "file": "hero-collection-A-balanced.png",
+          "pngSha256": "ce8cfb3b92c728121cb57895ad23f8360d3f92b66e2808f95fbdd9179ba11c4a",
+          "existenceSha256": "b6da8db087ee94b00cc2992ea93087743bd8765334a741c00ce607177b712726",
+          "nothingSha256": "bafb1e4151887a19cbd128c5fd2e2c8b21e967a2d97abef36fb17864ce18054e",
+          "repeatMatches": true,
+          "drawMs": 0.20000001788139343,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "hero-diagonal-1",
+          "file": "hero-diagonal-1-balanced.png",
+          "pngSha256": "a1470fb335bd378c58a05a6449cede73decef069ec4c0ac36b93cb4a1f41c23a",
+          "existenceSha256": "d14be752828a42bfa9bc156c1712f11622e0c3ed22d5b66a8994d1c83a8b71c5",
+          "nothingSha256": "a643aa04c121a3e444e48265a9d6ff8be098db3cdc58f0a481bbc3d5d14e892f",
+          "repeatMatches": true,
+          "drawMs": 0.10000002384185791,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "auto-19",
+          "file": "auto-19-balanced.png",
+          "pngSha256": "914969943aca6a9f99a40eab8a2df4a4ec9e60234456e29ea119f7c493731cc9",
+          "existenceSha256": "7fe09c4bd9294836bb9c85f2e27efc3d36999e1316c77a8d641af1e8593b2484",
+          "nothingSha256": "e748a8fdc9556073c556575b383f8ffb42d168802c5cefd4a144f68a98439abb",
+          "repeatMatches": true,
+          "drawMs": 0.09999999403953552,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "moment-305572",
+          "file": "moment-305572-balanced.png",
+          "pngSha256": "d2aa4733b933ae651f0d75d12bd2f237006ba629966414fe0864033f76912161",
+          "existenceSha256": "3b1359f63d4a8306dd446ee34bfb1b37a908b0e3824a6fee6bd5c5aec26b252f",
+          "nothingSha256": "3ed62ee3febb317d804974b1b857c008e0cf7f5a723e02a479ea287986ed71fe",
+          "repeatMatches": true,
+          "drawMs": 0.20000001788139343,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "hero-nested-6",
+          "file": "hero-nested-6-balanced.png",
+          "pngSha256": "94427c973d039091842d29f6ac6f010d6be9966be64a374a90c34a170f26d4df",
+          "existenceSha256": "afbff05a442f6519ea371681bf3d0773c5b0fdaba8f886a18c52896f86b55e09",
+          "nothingSha256": "99e93de20a165f18ddd2a82c669ce4ecfff78fc257e219da6523f30e12ff4b17",
+          "repeatMatches": true,
+          "drawMs": 0.20000001788139343,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "auto-26",
+          "file": "auto-26-balanced.png",
+          "pngSha256": "9d411ff5b282e192675d256e098025a1ef18750603cdb3ba4cea609a5ee596f7",
+          "existenceSha256": "c3a9df84a9668c955e0854421248905a50de2ecda8b9681f66e50aff5edbeb27",
+          "nothingSha256": "f0f80a67e46ba4bd37e35611f875c1e98d5fa83a028bf870a1f3df816be61387",
+          "repeatMatches": true,
+          "drawMs": 0.20000001788139343,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "auto-13",
+          "file": "auto-13-balanced.png",
+          "pngSha256": "3acee79740617b02285d5244e4e94207bf5bd84a0830c81f8c90f8ef765b12df",
+          "existenceSha256": "53b9af913272ed9c043d8cbabca43a88667618e4de20aff98b6edf447fed86f1",
+          "nothingSha256": "e93ede01c03a8c8f7c3a96c901c61ac71f5a3210a44d37f68bdf3d6d7303f951",
+          "repeatMatches": true,
+          "drawMs": 0.20000001788139343,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "daily-968840",
+          "file": "daily-968840-balanced.png",
+          "pngSha256": "b45660d6680a912ed8baf89b32e14d524c771378dd6febef73b34ba1bb086db4",
+          "existenceSha256": "1dbbe4b8a54827978f23a7bd393a5805ce447a6a4d63c22c380aae7828e651b8",
+          "nothingSha256": "66ee862d968cb69821ac77b6fd874395dc9d4b4f6ee5ae67a60a410bf13d1139",
+          "repeatMatches": true,
+          "drawMs": 0.09999999403953552,
+          "sameInventoryAndHorizon": true
+        }
+      ]
+    },
+    "expressive": {
+      "strength": 1,
+      "shaderModuleSha256": "41205ee8f608234a0733cc9e644d3a2156190404284d73f02896596b118c5b9c",
+      "collectionATiles": {
+        "mean": 0.00033870450537117205,
+        "max": 17
+      },
+      "works": [
+        {
+          "key": "hero-collection-A",
+          "file": "hero-collection-A-expressive.png",
+          "pngSha256": "a5b19e892e32b55b4aa71dd5d472290527faceae709e3981d21f21bac5c545cb",
+          "existenceSha256": "b6da8db087ee94b00cc2992ea93087743bd8765334a741c00ce607177b712726",
+          "nothingSha256": "bafb1e4151887a19cbd128c5fd2e2c8b21e967a2d97abef36fb17864ce18054e",
+          "repeatMatches": true,
+          "drawMs": 0,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "hero-diagonal-1",
+          "file": "hero-diagonal-1-expressive.png",
+          "pngSha256": "62d68cbf3829011b96d606f56659fb74a0db5c6bafe1a917580e5f05acefc958",
+          "existenceSha256": "d14be752828a42bfa9bc156c1712f11622e0c3ed22d5b66a8994d1c83a8b71c5",
+          "nothingSha256": "a643aa04c121a3e444e48265a9d6ff8be098db3cdc58f0a481bbc3d5d14e892f",
+          "repeatMatches": true,
+          "drawMs": 0.09999999403953552,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "auto-19",
+          "file": "auto-19-expressive.png",
+          "pngSha256": "cc371fc2ac8ca49f8c847bf05d149966667c3029264b25acf6e845b2c0495959",
+          "existenceSha256": "7fe09c4bd9294836bb9c85f2e27efc3d36999e1316c77a8d641af1e8593b2484",
+          "nothingSha256": "e748a8fdc9556073c556575b383f8ffb42d168802c5cefd4a144f68a98439abb",
+          "repeatMatches": true,
+          "drawMs": 0.20000001788139343,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "moment-305572",
+          "file": "moment-305572-expressive.png",
+          "pngSha256": "75943ede40656cc37ed937a4a5e47711d9815dafb7964fede4176e53dc73ca29",
+          "existenceSha256": "3b1359f63d4a8306dd446ee34bfb1b37a908b0e3824a6fee6bd5c5aec26b252f",
+          "nothingSha256": "3ed62ee3febb317d804974b1b857c008e0cf7f5a723e02a479ea287986ed71fe",
+          "repeatMatches": true,
+          "drawMs": 0.19999998807907104,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "hero-nested-6",
+          "file": "hero-nested-6-expressive.png",
+          "pngSha256": "50d92895236a41ea32a0c9011fe43c5e6825506ab6484395fb40ec9de23ea618",
+          "existenceSha256": "afbff05a442f6519ea371681bf3d0773c5b0fdaba8f886a18c52896f86b55e09",
+          "nothingSha256": "99e93de20a165f18ddd2a82c669ce4ecfff78fc257e219da6523f30e12ff4b17",
+          "repeatMatches": true,
+          "drawMs": 0.09999999403953552,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "auto-26",
+          "file": "auto-26-expressive.png",
+          "pngSha256": "ecbcaee2b24b6cc9d542e2de817f321446fb23a9e1f7b6034d358c481e5fef7c",
+          "existenceSha256": "c3a9df84a9668c955e0854421248905a50de2ecda8b9681f66e50aff5edbeb27",
+          "nothingSha256": "f0f80a67e46ba4bd37e35611f875c1e98d5fa83a028bf870a1f3df816be61387",
+          "repeatMatches": true,
+          "drawMs": 0.10000002384185791,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "auto-13",
+          "file": "auto-13-expressive.png",
+          "pngSha256": "fd3f04a7b879f0bc3d4edb0cceb9b5f45562a76ca64ca17b5e7822276a45cc23",
+          "existenceSha256": "53b9af913272ed9c043d8cbabca43a88667618e4de20aff98b6edf447fed86f1",
+          "nothingSha256": "e93ede01c03a8c8f7c3a96c901c61ac71f5a3210a44d37f68bdf3d6d7303f951",
+          "repeatMatches": true,
+          "drawMs": 0.19999998807907104,
+          "sameInventoryAndHorizon": true
+        },
+        {
+          "key": "daily-968840",
+          "file": "daily-968840-expressive.png",
+          "pngSha256": "2205d6e5b7a57890f6ce26bbe0adf792382a6a491e9d7794888a1ca63b8ffb20",
+          "existenceSha256": "1dbbe4b8a54827978f23a7bd393a5805ce447a6a4d63c22c380aae7828e651b8",
+          "nothingSha256": "66ee862d968cb69821ac77b6fd874395dc9d4b4f6ee5ae67a60a410bf13d1139",
+          "repeatMatches": true,
+          "drawMs": 0.09999999403953552,
+          "sameInventoryAndHorizon": true
+        }
+      ]
+    }
+  }
+}

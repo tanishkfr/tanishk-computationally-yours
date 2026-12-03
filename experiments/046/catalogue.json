@@ -1,0 +1,60 @@
+[
+  {
+    "number": "O–01",
+    "title": "Collection A",
+    "description": "A cobalt and turquoise field folds down into O above red and orange pigment.",
+    "preview": "./evidence/release-previews/hero-collection-A.jpg",
+    "record": "./records/hero-collection-A.json",
+    "print": "./evidence/masters/O_e64c8ec05adf_seed-4_t-0.52_4961x7016.png"
+  },
+  {
+    "number": "O–02",
+    "title": "Diagonal 1",
+    "description": "Engraved yellow pigment meets turquoise across a narrow, upright opening.",
+    "preview": "./evidence/release-previews/hero-diagonal-1.jpg",
+    "record": "./records/hero-diagonal-1.json"
+  },
+  {
+    "number": "O–03",
+    "title": "Teal Fault",
+    "description": "Cool teal and saturated magenta meet along a jagged seam at O.",
+    "preview": "./evidence/release-previews/auto-19.jpg",
+    "record": "./records/auto-19.json"
+  },
+  {
+    "number": "O–04",
+    "title": "Vermilion Plume",
+    "description": "A narrow red plume ends low in a cobalt field beside a pale yellow current.",
+    "preview": "./evidence/release-previews/moment-305572.jpg",
+    "record": "./records/moment-305572.json"
+  },
+  {
+    "number": "O–05",
+    "title": "Nested 6",
+    "description": "An ochre mass narrows into O, with dense violet and turquoise below.",
+    "preview": "./evidence/release-previews/hero-nested-6.jpg",
+    "record": "./records/hero-nested-6.json"
+  },
+  {
+    "number": "O–06",
+    "title": "Cold Deposit",
+    "description": "Layered cyan and emerald deposits curl through deep violet and navy.",
+    "preview": "./evidence/release-previews/auto-26.jpg",
+    "record": "./records/auto-26.json"
+  },
+  {
+    "number": "O–07",
+    "title": "Ochre Basin",
+    "description": "A broad green bank slopes into a basin of engraved, yellow-orange pigment.",
+    "preview": "./evidence/release-previews/auto-13.jpg",
+    "record": "./records/auto-13.json"
+  },
+  {
+    "number": "O–08",
+    "title": "Orange Descent",
+    "description": "A bright orange and gold slope reaches toward O over a deep violet bank.",
+    "preview": "./evidence/release-previews/daily-968840.jpg",
+    "record": "./records/daily-968840.json",
+    "print": "./evidence/masters/O_5c2fd9719e14_seed-968840_t-0.52_4961x7016.png"
+  }
+]

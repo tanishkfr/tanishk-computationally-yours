@@ -16,6 +16,7 @@ import { setupInterface } from './interface.js';
 import { COLLECTION_A_OPENING, FIXED_OPENING_FRAME, projectedOpening } from './framing.js';
 
 const canvas = document.querySelector('#art');
+const isCollapseEdition = canvas.hasAttribute('data-collapse-edition');
 const gl = canvas.getContext('webgl2', {
   alpha: false,
   antialias: true,
@@ -39,8 +40,8 @@ const gpuRenderer = dbgInfo ? gl.getParameter(dbgInfo.UNMASKED_RENDERER_WEBGL) :
 const isSoftwareGpu = /SwiftShader|llvmpipe|Software/i.test(gpuRenderer);
 
 const params = new URLSearchParams(location.search);
-const materialStudyParam = params.has('material') ? clamp(Number(params.get('material')), 0, 5) : null;
-const monochromeParam = params.has('mono') ? 1 : 0;
+const materialStudyParam = !isCollapseEdition && params.has('material') ? clamp(Number(params.get('material')), 0, 5) : null;
+const monochromeParam = !isCollapseEdition && params.has('mono') ? 1 : 0;
 
 const seedInput = document.querySelector('#seed');
 const timeInput = document.querySelector('#time');
@@ -141,7 +142,8 @@ function createProgram(vsSrc, fsSrc) {
   return prog;
 }
 
-const funnelProg = createProgram(FUNNEL_VERT, FUNNEL_FRAG);
+const edition = isCollapseEdition ? await import('../046/release.js') : null;
+const funnelProg = createProgram(FUNNEL_VERT, edition?.fragment ?? FUNNEL_FRAG);
 
 const MESH_NX = 300;
 const MESH_NY = 420;
@@ -453,4 +455,5 @@ window.studyRender = render;
 window.studyRenderTiled = renderTiled;
 window.studyRenderCrop = renderCrop;
 
-setupInterface({ canvas, render, renderTiled, readConfig, injectPngPhys, defaults: DEFAULTS });
+await setupInterface({ canvas, render, renderTiled, readConfig, injectPngPhys, defaults: DEFAULTS,
+  rendererVersion: edition?.rendererVersion });

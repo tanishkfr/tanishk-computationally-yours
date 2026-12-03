@@ -940,3 +940,23 @@ Eight A2 files and three A4 test files decoded at native dimensions with 300 PPI
 The browser reproduced the 041 reference image after seeking. All 1,212 sampled inventory states conserved matter and all 12 final Nothing images matched 041. The archived reproduction record retained its Origin, Artwork, Collection and all six print IDs. The UI opened legacy and current saves, generated Moment and Daily origins, recovered from simulated import, export, collection and WebGL failures, and produced a six-print ZIP. The four Axe-scanned desktop states reported no violations. Narrow reflow and keyboard interactions were exercised in Chromium. All nine existing simulation and Genesis tests passed. [Verification results](experiments/045/evidence/verification.json)
 
 The selection, titles and paper margins are review decisions for this edition. The public Press remains on its existing publication until the Final Edition is explicitly approved. Physical prints, additional browser engines, real phones and assistive technology review remain open.
+
+## Round 29 — Experiment 046: Gravitational Collapse
+
+### Study A — baseline and convergence
+
+All eight Final Edition records were restored at Everything (`0.52`) from the 045 checkpoint `262e861`. The recorded settings and all reproduction IDs matched. The eight archived A2 master files also matched the stored checksums. The local AMD/Vulkan preview hash for Collection A was the same at `9947d64` and `262e861`. It differed from the archived canvas hash. [Baseline verification](experiments/046/evidence/baseline.json)
+
+The study narrows an approach already defined by the seeded pigment layout. The pigment boundaries and material marks use the same sampling position. The first pass changed only a narrow part of the visible descent, so the second pass tested a longer reach at higher strengths. Balanced makes the light channels in Orange Descent and Cold Deposit taper more clearly. Expressive makes the left bank of Vermilion Plume more directional, while the green–purple seam of Teal Fault and the violet bank of Nested 6 curl into waves. The collection remains anchored by 045 pending review. [Matched stills and study notes](experiments/046/README.md)
+
+### Study D — independent depth and opening review
+
+The student carried balanced convergence forward as a candidate. The depth study ran separately at all three strengths against the same eight 045 records at Everything. It lowers the value on one bank following the funnel slope and pigment overlap. Balanced made the yellow banks of Diagonal 1 and Ochre Basin feel deeper. Expressive sometimes looked smudged or merged the dark banks into O. The opening area and simulation counts matched 045 in all depth renders. [Depth stills](experiments/046/README.md#study-d--depth) · [Detail comparison](experiments/046/evidence/depth-detail.jpg)
+
+A separate opening sketch reduced the first pass's enlargement and increased the inward bend near one bank. The revised render widens the visual radius by 8.5% before projection and preserves the original simulation horizon. Existence and Nothing retained their 045 fingerprints. The sketch and any combined render remain at the review stage. [Opening comparison](experiments/046/evidence/opening-detail.jpg)
+
+### Study G — balanced convergence and depth
+
+The eight 045 records were rendered with balanced convergence and depth together, then with the same settings and the wider opening sketch. Cold Deposit and Orange Descent showed the clearest taper. The wider version made O feel heavier in Collection A and Orange Descent, with the addition most obvious at the edge. Both variants preserved the simulation counts and endpoint images. [Full comparisons](experiments/046/README.md#study-g--balanced-combination) · [Opening details](experiments/046/evidence/combined-detail.jpg)
+
+The student selected the wider opening and chose to remove the pale highlights around the blue pigment cells after comparing removal with black outlines. The approved 046 Press reproduces that Collection A preview. Genesis origins carry over and 046 assigns new artwork and collection IDs. The original 045 Press remains available for historical records. Collection A and Orange Descent have native A2 digital masters. [Outline review](experiments/046/evidence/outline-review.png) · [Release checks](experiments/046/evidence/release.json)

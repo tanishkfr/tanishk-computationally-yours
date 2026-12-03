@@ -1,0 +1,82 @@
+{
+  "depth-unlabelled-01-02.jpg": [
+    {
+      "work": "hero-collection-A",
+      "leftToRight": [
+        "baseline",
+        "restrained",
+        "expressive",
+        "balanced"
+      ]
+    },
+    {
+      "work": "hero-diagonal-1",
+      "leftToRight": [
+        "restrained",
+        "balanced",
+        "baseline",
+        "expressive"
+      ]
+    }
+  ],
+  "depth-unlabelled-03-04.jpg": [
+    {
+      "work": "auto-19",
+      "leftToRight": [
+        "baseline",
+        "restrained",
+        "expressive",
+        "balanced"
+      ]
+    },
+    {
+      "work": "moment-305572",
+      "leftToRight": [
+        "restrained",
+        "balanced",
+        "expressive",
+        "baseline"
+      ]
+    }
+  ],
+  "depth-unlabelled-05-06.jpg": [
+    {
+      "work": "hero-nested-6",
+      "leftToRight": [
+        "baseline",
+        "restrained",
+        "balanced",
+        "expressive"
+      ]
+    },
+    {
+      "work": "auto-26",
+      "leftToRight": [
+        "restrained",
+        "expressive",
+        "balanced",
+        "baseline"
+      ]
+    }
+  ],
+  "depth-unlabelled-07-08.jpg": [
+    {
+      "work": "auto-13",
+      "leftToRight": [
+        "expressive",
+        "balanced",
+        "baseline",
+        "restrained"
+      ]
+    },
+    {
+      "work": "daily-968840",
+      "leftToRight": [
+        "restrained",
+        "expressive",
+        "balanced",
+        "baseline"
+      ]
+    }
+  ]
+}

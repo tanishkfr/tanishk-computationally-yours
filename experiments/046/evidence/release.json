@@ -1,0 +1,89 @@
+{
+  "rendererVersion": "046",
+  "browser": "159.0.8154.6",
+  "approvedPreviewSha256": "e3acea473ee5f2f65ee8418b73a229e89d6b45a37e32fcc3c0b39861228fc8bf",
+  "gpu": "ANGLE (AMD, Vulkan 1.4.359 (AMD Radeon(TM) 780M (0x000015BF)), AMD proprietary driver)",
+  "archivedPreviewHash": "e0915b208eeb6be1e9f07c14e86211590d49558ddb739bdc55277928d4865841",
+  "gallery": true,
+  "printDialog": true,
+  "shareRoundTrip": true,
+  "importAndSave": true,
+  "fallback": true,
+  "browserErrors": [],
+  "captures": [
+    {
+      "key": "hero-collection-A",
+      "artworkId": "e64c8ec05adfb76d4b453238ac479658d242e742d09a4db5385ff04ec7261bef",
+      "originId": "1bffe76f801ace02e78c31c96a71c40a8ccc39e0827bde3e2825c5e43af47368",
+      "imageHash": "e3acea473ee5f2f65ee8418b73a229e89d6b45a37e32fcc3c0b39861228fc8bf",
+      "repeatMatches": true,
+      "master": {
+        "file": "evidence/masters/O_e64c8ec05adf_seed-4_t-0.52_4961x7016.png",
+        "bytes": 29074966,
+        "sha256": "f86ac795734f0f934135be918592f265e8a5af314ec6f9798355cc34801cea99",
+        "browserSha256": "633deb9f16bc2aa2c46db53a36cfb1acf82bad1e1725ff032540d149bcfb1114"
+      }
+    },
+    {
+      "key": "hero-diagonal-1",
+      "artworkId": "4f2e1ccef18da38e892ceb5277afba38c85cc8b0daf97febb73e6a53cdaddd14",
+      "originId": "af02e6375b7e57a11c1c448fb8988842a1ba7dca61de2807161b83faabb6ff07",
+      "imageHash": "f1d24627f89cf4fbb31668c31cbbda0a8ba6653ee9e948e11d1628c72267e2c7",
+      "repeatMatches": true,
+      "master": null
+    },
+    {
+      "key": "auto-19",
+      "artworkId": "70b1d112fb7b7bdf0028ff80af1daec8773f806fb2dde47db145f88e5cb52935",
+      "originId": "f7049c89db1908b7e6a2fc008e6020bd10987e5b1c7a0ceff95fad1269241ca6",
+      "imageHash": "ddf22650a9f406a7263043323f3cb17684718ec1854025c38dacd5ccaece4817",
+      "repeatMatches": true,
+      "master": null
+    },
+    {
+      "key": "moment-305572",
+      "artworkId": "b497aa167074a438b71c41af5a78d6f6733ef984f8765ddff444973795c6c610",
+      "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd",
+      "imageHash": "b00590db4aeb8d6512980881b4cedec98db1ff2500de48f0e58e77f19f4a0114",
+      "repeatMatches": true,
+      "master": null
+    },
+    {
+      "key": "hero-nested-6",
+      "artworkId": "3f25dc150613c0ff561b8c7110a33628034870e2794037335814fcd6082ac0d8",
+      "originId": "62acc2bd510244c275340b97855d1595db2edcef2180d073f0a0e0d719c9d059",
+      "imageHash": "cb658f99f06ebd5accf4c3ea2891b0eae06e24a7511f0b4a0489f825308dd4fe",
+      "repeatMatches": true,
+      "master": null
+    },
+    {
+      "key": "auto-26",
+      "artworkId": "bcfd5aee23930486be04273385c5bfbb0d0ee34699274b169a807d8627031628",
+      "originId": "9ee4f6cf8acf7a8ce165d6de0b07b83daea67ed3aff72133433daa912d447343",
+      "imageHash": "4eec420c41f09beab8843354aaeb926fb8c50a25cc25065c79f47adc70c4a1ed",
+      "repeatMatches": true,
+      "master": null
+    },
+    {
+      "key": "auto-13",
+      "artworkId": "26052f90328d5c8d4dbf2bdc50ed7499c54bb5f33d2d74d6f6a8314ddb71e17e",
+      "originId": "211501bc7d826c5dc75a5e3d22aef2d98de8a841a209762bfe0270181e40750d",
+      "imageHash": "33a76f81f58bace0c0f630bc7d9c1bb8aec98800f746fcd7d562689aac71b3a1",
+      "repeatMatches": true,
+      "master": null
+    },
+    {
+      "key": "daily-968840",
+      "artworkId": "5c2fd9719e149259d314f1dfe2b0627a6fc2effb7cd958c14a530bc350082461",
+      "originId": "10dc26804274303c98de3fc1899a9a37a5b1dc922605d7b6bd1c00b886501075",
+      "imageHash": "54c8231c467cda96db1e4333585537f0aa9b4b8d30586d45cc98801debae83ae",
+      "repeatMatches": true,
+      "master": {
+        "file": "evidence/masters/O_5c2fd9719e14_seed-968840_t-0.52_4961x7016.png",
+        "bytes": 36226266,
+        "sha256": "b3ea3d689bcde77e7212ffc8f078945205b447760c1844c3d5401ed9878d5092",
+        "browserSha256": "a57992afa446f52db38d1a269f603727c341b0ce3f32f8f2d025e0d16c187a4f"
+      }
+    }
+  ]
+}
