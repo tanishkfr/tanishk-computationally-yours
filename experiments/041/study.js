@@ -13,6 +13,7 @@ import {
 } from './universe.js';
 import { FUNNEL_VERT, FUNNEL_FRAG } from './shaders.js';
 import { setupInterface } from './interface.js';
+import { COLLECTION_A_OPENING, FIXED_OPENING_FRAME, projectedOpening } from './framing.js';
 
 const canvas = document.querySelector('#art');
 const gl = canvas.getContext('webgl2', {
@@ -209,7 +210,14 @@ export function readConfig() {
   for (const name of controlNames) {
     cfg[name] = Number(document.querySelector(`#${name}`).value);
   }
+  if (canvas.dataset.openingFrame) cfg.openingFrame = canvas.dataset.openingFrame;
   return cfg;
+}
+
+function frameShift(cfg, state) {
+  if (cfg.openingFrame !== FIXED_OPENING_FRAME) return [0, 0];
+  const [x, y] = projectedOpening(world.sink, state.horizon, cfg);
+  return [x - COLLECTION_A_OPENING[0], y - COLLECTION_A_OPENING[1]];
 }
 
 function updateUniverseReadout(cfg) {
@@ -251,7 +259,7 @@ function updateUniverseReadout(cfg) {
     `Dominant materials: ${top.join(' + ')} · ${world.harmonyLabel} · ${world.kind} · ${gpuRenderer}`;
 }
 
-function drawPass(cfg, state, width, height, tileRect = [0, 0, W, H]) {
+function drawPass(cfg, state, width, height, tileRect = [0, 0, W, H], shift = frameShift(cfg, state)) {
   if (canvas.width !== width || canvas.height !== height) {
     canvas.width = width;
     canvas.height = height;
@@ -316,7 +324,10 @@ function drawPass(cfg, state, width, height, tileRect = [0, 0, W, H]) {
   gl.uniform1i(gl.getUniformLocation(funnelProg, 'uMaterialStudy'), cfg.materialStudy === null ? -1 : cfg.materialStudy);
   gl.uniform1i(gl.getUniformLocation(funnelProg, 'uMonochrome'), cfg.monochrome);
   gl.uniform1f(gl.getUniformLocation(funnelProg, 'uPixelScale'), pixelScale);
-  gl.uniform4f(gl.getUniformLocation(funnelProg, 'uTileRect'), tileRect[0], tileRect[1], tileRect[2], tileRect[3]);
+  // Move the image window over the existing projection. Use the same shift
+  // for every print tile, so framing cannot change the world or create seams.
+  gl.uniform4f(gl.getUniformLocation(funnelProg, 'uTileRect'), tileRect[0] + shift[0],
+    tileRect[1] + shift[1], tileRect[2], tileRect[3]);
 
   gl.bindVertexArray(meshVao);
   gl.drawElements(gl.TRIANGLES, meshIndexCount, gl.UNSIGNED_INT, 0);
@@ -406,6 +417,7 @@ export function renderTiled(fullWidth, fullHeight, tileSize = 1024, overrides = 
     currentWorldKey = key;
   }
   const state = stateAt(world, cfg.time, cfg.seed, cfg);
+  const shift = frameShift(cfg, state);
   const out = document.createElement('canvas');
   out.width = fullWidth;
   out.height = fullHeight;
@@ -415,7 +427,7 @@ export function renderTiled(fullWidth, fullHeight, tileSize = 1024, overrides = 
       const tw = Math.min(tileSize, fullWidth - tx);
       const th = Math.min(tileSize, fullHeight - ty);
       const rect = [(tx / fullWidth) * W, (ty / fullHeight) * H, (tw / fullWidth) * W, (th / fullHeight) * H];
-      drawPass(cfg, state, tw, th, rect);
+      drawPass(cfg, state, tw, th, rect, shift);
       octx.drawImage(canvas, tx, ty);
     }
   }

@@ -1,5 +1,6 @@
 // Interface for the 041 Genesis candidate. The approved 039 art rules remain fixed.
 import { manualGenesis, momentGenesis, dailyGenesis, verifyOrigin, artworkId, collectionId } from './genesis.js';
+import { FIXED_OPENING_FRAME } from './framing.js';
 const $ = (selector) => document.querySelector(selector);
 const CONTROL_NAMES = ['regionScale','dominance','richness','density','diversity','markScale','depth','attraction','distortion','turbulence','destruction','memory'];
 const CHAPTERS = ['Existence','Desire','Attraction','Everything','Consumption','Nothing'];
@@ -55,7 +56,16 @@ function validConfig(raw, defaults) {
       cfg[id] = id === 'seed' ? clamp(Math.floor(number),1,999999) : clamp(number,Number(input.min),Number(input.max));
     }
   }
+  if (raw.openingFrame !== undefined) {
+    if (!$('#art').hasAttribute('data-fixed-opening') || raw.openingFrame !== FIXED_OPENING_FRAME) {
+      throw new Error('This Press does not support that opening frame.');
+    }
+    cfg.openingFrame = raw.openingFrame;
+  }
   return cfg;
+}
+function originConfig({ openingFrame, ...config }) {
+  return config;
 }
 function validMoments(raw) {
   if (!Array.isArray(raw) || raw.length !== 6) throw new Error('Six print moments are required');
@@ -124,6 +134,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
   let renderFrame = 0, urlTimer = 0, thumbsJob = 0, exporting = false, editingPrint = -1;
   let genesis = null, genesisRevision = 0, identityRevision = 0, originPending = Promise.resolve();
   const configIds = ['seed','time','composition','harmony',...CONTROL_NAMES];
+  const newFrame = canvas.hasAttribute('data-fixed-opening') ? { openingFrame: FIXED_OPENING_FRAME } : {};
   const getConfig = () => {
     const cfg = readConfig();
     delete cfg.materialStudy; delete cfg.monochrome;
@@ -162,7 +173,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
   }
   function beginManualOrigin(legacy = false) {
     const revision = ++genesisRevision;
-    originPending = manualGenesis(getConfig(),{legacy}).then(record => {
+    originPending = manualGenesis(originConfig(getConfig()),{legacy}).then(record => {
       if (revision === genesisRevision) assignOrigin(record);
     });
     return originPending;
@@ -171,7 +182,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
     if (data.rendererVersion && data.rendererVersion !== VERSION) throw new Error('This universe uses renderer '+data.rendererVersion+'.');
     const cfg = validConfig(data.config || data,defaults);
     const selected = validMoments(data.moments || DEFAULT_MOMENTS);
-    const record = data.genesis || await manualGenesis(cfg,{legacy:true});
+    const record = data.genesis || await manualGenesis(originConfig(cfg),{legacy:true});
     if (!await verifyOrigin(record) || record.derivedSeed !== cfg.seed) throw new Error('Origin record does not match these settings');
     ++genesisRevision;
     applyConfig(cfg,selected,message);
@@ -186,6 +197,8 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
     stopPlayback();
     const cfg = validConfig(raw,defaults);
     for (const id of configIds) { $('#'+id).value = String(cfg[id]); syncRange(id); }
+    if (cfg.openingFrame) canvas.dataset.openingFrame = cfg.openingFrame;
+    else delete canvas.dataset.openingFrame;
     moments = validMoments(newMoments);
     render();
     buildChapters();
@@ -198,6 +211,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
     if (![...query.keys()].some(key => configIds.includes(key))) return null;
     const raw = {...defaults};
     for (const id of configIds) if (query.has(id)) raw[id] = query.get(id);
+    if (query.has('openingFrame')) raw.openingFrame = query.get('openingFrame');
     let marks = [...DEFAULT_MOMENTS];
     if (query.has('moments')) marks = query.get('moments').split(',');
     return {config:raw,moments:marks,genesis:query.has('g') ? JSON.parse(query.get('g')) : null};
@@ -208,6 +222,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
       const query = new URLSearchParams();
       const cfg = getConfig();
       for (const id of configIds) query.set(id,String(cfg[id]));
+      if (cfg.openingFrame) query.set('openingFrame',cfg.openingFrame);
       query.set('moments',moments.join(','));
       if (genesis) query.set('g',JSON.stringify(genesis));
       history.replaceState(null,'',location.pathname+'?'+query.toString()+location.hash);
@@ -456,7 +471,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
   }
   function setPreset(key) {
     if (!PRESETS[key]) return;
-    applyConfig({...defaults,...PRESETS[key]},DEFAULT_MOMENTS,'Loaded '+$('#preset').selectedOptions[0].textContent);
+    applyConfig({...defaults,...PRESETS[key],...newFrame},DEFAULT_MOMENTS,'Loaded '+$('#preset').selectedOptions[0].textContent);
     void beginManualOrigin();
   }
   for (const id of configIds) {
@@ -466,7 +481,10 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
       if (id === 'time') buildChapters();
       if (CONTROL_NAMES.includes(id)) $('#'+id+'Value').textContent = Number($('#'+id).value).toFixed(2);
       if (id === 'time') $('#timeValue').textContent = formatTime($('#time').value);
-      if (id === 'seed' && Number($('#seed').value) >= 1 && Number($('#seed').value) <= 999999) void beginManualOrigin();
+      if (id === 'seed' && Number($('#seed').value) >= 1 && Number($('#seed').value) <= 999999) {
+        Object.assign(canvas.dataset, newFrame);
+        void beginManualOrigin();
+      }
       queueRender();
     });
   }
@@ -475,6 +493,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
     let next = Number($('#seed').value);
     while (next === Number($('#seed').value)) next = randomInt(999999)+1;
     $('#seed').value=String(next); $('#composition').value='auto'; $('#harmony').value='auto'; $('#preset').value='';
+    Object.assign(canvas.dataset, newFrame);
     void beginManualOrigin();
     queueRender(); announce('Created seeded universe '+next+'.');
   });
@@ -495,7 +514,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
     const button=$('#capture-moment'); button.disabled=true;
     try {
       const record=await momentGenesis(timestamp,defaults);
-      ++genesisRevision; applyConfig(record.initialConfig,DEFAULT_MOMENTS);
+      ++genesisRevision; applyConfig({...record.initialConfig,...newFrame},DEFAULT_MOMENTS);
       $('#preset').value=''; assignOrigin(record); announce('Captured a Moment universe at '+timestamp+'.');
     } catch(error) { announce('Could not capture this moment: '+error.message); }
     finally { button.disabled=false; }
@@ -505,7 +524,7 @@ export async function setupInterface({canvas,render,renderTiled,readConfig,injec
     const button=$('#discover-daily'); button.disabled=true;
     try {
       const record=await dailyGenesis(date,defaults);
-      ++genesisRevision; applyConfig(record.initialConfig,DEFAULT_MOMENTS);
+      ++genesisRevision; applyConfig({...record.initialConfig,...newFrame},DEFAULT_MOMENTS);
       $('#preset').value=''; assignOrigin(record); announce('Discovered the shared UTC universe for '+date+'.');
     } catch(error) { announce('Could not discover this Daily universe: '+error.message); }
     finally { button.disabled=false; }
