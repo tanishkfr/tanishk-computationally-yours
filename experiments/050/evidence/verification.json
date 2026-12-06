@@ -1,0 +1,196 @@
+{
+  "archiveChecks": [
+    {
+      "title": "Vermilion Plume",
+      "renderer": "045",
+      "liveHash": "a5cf142aaa58a1c0598fade9c4c16d39332f96e7b96d1a2df28c90b351bf834e",
+      "archivedHash": "a5cf142aaa58a1c0598fade9c4c16d39332f96e7b96d1a2df28c90b351bf834e",
+      "via050": true
+    },
+    {
+      "title": "Vermilion Plume",
+      "renderer": "046",
+      "liveHash": "ceed77f03f6eac5703b1b9b5e91d6259ae4ae695f3b5307a97008f8e92d84788",
+      "archivedHash": "ceed77f03f6eac5703b1b9b5e91d6259ae4ae695f3b5307a97008f8e92d84788",
+      "via050": false
+    },
+    {
+      "title": "Vermilion Plume",
+      "renderer": "047 Hybrid",
+      "liveHash": "b8c1b45998517a8f8a0b6f43afd02c5db820c325e2af30f4f47377f1258cee32",
+      "archivedHash": "b8c1b45998517a8f8a0b6f43afd02c5db820c325e2af30f4f47377f1258cee32",
+      "via050": true
+    },
+    {
+      "title": "Vermilion Plume",
+      "renderer": "048 Native",
+      "liveHash": "20467d192ac0549dfa1b6ab522f596e2ee848d3e9c77568df1fd9ca22b0849b3",
+      "archivedHash": "20467d192ac0549dfa1b6ab522f596e2ee848d3e9c77568df1fd9ca22b0849b3",
+      "via050": true
+    },
+    {
+      "title": "Vermilion Plume",
+      "renderer": "048 Reprojected",
+      "liveHash": "adaede556d72b10540cef41893d5073455b6b991ef8f51786ed240e4d4828764",
+      "archivedHash": "adaede556d72b10540cef41893d5073455b6b991ef8f51786ed240e4d4828764",
+      "via050": true
+    },
+    {
+      "title": "Vermilion Plume",
+      "renderer": "049 Integrated",
+      "liveHash": "993a1715927a464f7a9dfecc6f1e734eedb67015ed165f8462a5d67991d4c8f3",
+      "archivedHash": "993a1715927a464f7a9dfecc6f1e734eedb67015ed165f8462a5d67991d4c8f3",
+      "via050": true
+    },
+    {
+      "title": "Teal Fault",
+      "renderer": "045",
+      "liveHash": "5081e6fef169718ad4608ba24d3a05a70fc611951094c0ba3dcdab83328befe7",
+      "archivedHash": "5081e6fef169718ad4608ba24d3a05a70fc611951094c0ba3dcdab83328befe7",
+      "via050": true
+    },
+    {
+      "title": "Teal Fault",
+      "renderer": "046",
+      "liveHash": "0b8723ac920a18ec78ef817858a09eb5944ca10f95c2fab1924233fc2961edb6",
+      "archivedHash": "0b8723ac920a18ec78ef817858a09eb5944ca10f95c2fab1924233fc2961edb6",
+      "via050": false
+    },
+    {
+      "title": "Teal Fault",
+      "renderer": "047 Hybrid",
+      "liveHash": "0ffe231bfb7e289bcca02ca4083364c7ec5ffb90fce127b8dfc97b17c241b938",
+      "archivedHash": "0ffe231bfb7e289bcca02ca4083364c7ec5ffb90fce127b8dfc97b17c241b938",
+      "via050": true
+    },
+    {
+      "title": "Teal Fault",
+      "renderer": "048 Native",
+      "liveHash": "1840b9b2606fc7646f4b674eee413ff1a04cd28e4d8826cca960cdd6ac5db422",
+      "archivedHash": "1840b9b2606fc7646f4b674eee413ff1a04cd28e4d8826cca960cdd6ac5db422",
+      "via050": true
+    },
+    {
+      "title": "Teal Fault",
+      "renderer": "048 Reprojected",
+      "liveHash": "fb4f71b7a3c1423144550984bd495d29bd4e5043badd86d8bd8ddea043a3b54b",
+      "archivedHash": "fb4f71b7a3c1423144550984bd495d29bd4e5043badd86d8bd8ddea043a3b54b",
+      "via050": true
+    },
+    {
+      "title": "Teal Fault",
+      "renderer": "049 Integrated",
+      "liveHash": "6d814f716905e9e39d95fe93787dc5630f5394ce0c7cb4d7f8f6df22e7cdc79f",
+      "archivedHash": "6d814f716905e9e39d95fe93787dc5630f5394ce0c7cb4d7f8f6df22e7cdc79f",
+      "via050": true
+    },
+    {
+      "title": "Orange Descent",
+      "renderer": "045",
+      "liveHash": "ef12da3de8abde40c1c26aa6247588cc61e906fa60caffd6e9cd7b10a933f196",
+      "archivedHash": "ef12da3de8abde40c1c26aa6247588cc61e906fa60caffd6e9cd7b10a933f196",
+      "via050": true
+    },
+    {
+      "title": "Orange Descent",
+      "renderer": "046",
+      "liveHash": "ccb6b63dab3f130f39d7b65e7845c8b3b08115290bbc698ca1a7e76fce02c485",
+      "archivedHash": "ccb6b63dab3f130f39d7b65e7845c8b3b08115290bbc698ca1a7e76fce02c485",
+      "via050": false
+    },
+    {
+      "title": "Orange Descent",
+      "renderer": "047 Hybrid",
+      "liveHash": "51157258f73b4003148bce5b559550fbda33095efe03a5bb9fa6ead1afedaff5",
+      "archivedHash": "51157258f73b4003148bce5b559550fbda33095efe03a5bb9fa6ead1afedaff5",
+      "via050": true
+    },
+    {
+      "title": "Orange Descent",
+      "renderer": "048 Native",
+      "liveHash": "580fcc8fa081744f81a23684973cd55508c52986ec7e19c5be8289e226d98e6d",
+      "archivedHash": "580fcc8fa081744f81a23684973cd55508c52986ec7e19c5be8289e226d98e6d",
+      "via050": true
+    },
+    {
+      "title": "Orange Descent",
+      "renderer": "048 Reprojected",
+      "liveHash": "d546c35536c44c178807993297af14ab3ae44085fdcd70934e113b679a1d3ad3",
+      "archivedHash": "d546c35536c44c178807993297af14ab3ae44085fdcd70934e113b679a1d3ad3",
+      "via050": true
+    },
+    {
+      "title": "Orange Descent",
+      "renderer": "049 Integrated",
+      "liveHash": "64e0c4cea5244933990744c85d54f74059211470d6a7d247bc89af8706a6c61e",
+      "archivedHash": "64e0c4cea5244933990744c85d54f74059211470d6a7d247bc89af8706a6c61e",
+      "via050": true
+    }
+  ],
+  "errors": [],
+  "layout": {
+    "320": {
+      "horizontalOverflow": false,
+      "controlsFocusable": true
+    },
+    "390": {
+      "horizontalOverflow": false,
+      "controlsFocusable": true
+    }
+  },
+  "browser": "159.0.8154.6",
+  "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+  "keyboardStudySelection": true,
+  "accessibility": [],
+  "nothingIsBlack": true,
+  "reproduction": {
+    "fingerprint": "0024ae4766e2d95520690b09f1713c514a0cc47fd6e28bc6b7fd6297e7915382",
+    "artworkId": "43f5e4340a40db3b13b97a12dd5fc373ef3f9ddca3be20dec4f59d676a80b689",
+    "originId": "1bffe76f801ace02e78c31c96a71c40a8ccc39e0827bde3e2825c5e43af47368",
+    "historicalVersions": [
+      "039",
+      "047-v1",
+      "048-v1",
+      "049-v1"
+    ],
+    "restoredHistoricalRecords": 6,
+    "invalidRecordPreservedArtwork": true,
+    "restoredArchivedLocalStorage": true
+  },
+  "tiles": {
+    "width": 420,
+    "height": 594,
+    "tileSize": 127,
+    "maxChannelDifference": 0
+  },
+  "exports": {
+    "png": "O_43f5e4340a40_seed-4_t-0.52_420x594.png",
+    "zip": "O_seed-4_six-prints_review.zip",
+    "zipEntries": 8
+  },
+  "catalogue": {
+    "artworks": 15,
+    "candidateRestored": true,
+    "downloadableMasters": 4
+  },
+  "fallback": {
+    "artworks": 15,
+    "preparedDownloadsAvailable": true
+  },
+  "motion": [
+    {
+      "file": "motion.mp4",
+      "duration": 8,
+      "playedToEnd": true,
+      "width": 840,
+      "height": 594
+    },
+    {
+      "file": "motion-matched.mp4",
+      "duration": 8,
+      "playedToEnd": true,
+      "width": 840,
+      "height": 594
+    }
+  ]
+}

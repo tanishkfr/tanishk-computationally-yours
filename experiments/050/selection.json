@@ -1,0 +1,121 @@
+[
+  {
+    "title": "Vermilion Plume",
+    "slug": "vermilion-plume",
+    "row": "treatments",
+    "index": 0,
+    "variant": 2,
+    "master": true,
+    "description": "Layered red folds enter a high opening between cobalt and gold.",
+    "details": [
+      [
+        0.46,
+        0.39
+      ],
+      [
+        0.36,
+        0.63
+      ],
+      [
+        0.78,
+        0.17
+      ]
+    ]
+  },
+  {
+    "title": "Seed 132",
+    "slug": "seed-132",
+    "row": "alternates",
+    "index": 2,
+    "variant": 5,
+    "master": true,
+    "description": "A diagonal magenta seam turns red as it enters the opening between teal and yellow.",
+    "details": [
+      [
+        0.38,
+        0.58
+      ],
+      [
+        0.19,
+        0.38
+      ],
+      [
+        0.69,
+        0.25
+      ]
+    ]
+  },
+  {
+    "title": "Seed 160",
+    "slug": "seed-160",
+    "row": "automatic",
+    "index": 39,
+    "variant": 0,
+    "master": true,
+    "description": "A fine indigo arc and a small yellow deposit interrupt an expansive magenta surface.",
+    "details": [
+      [
+        0.64,
+        0.62
+      ],
+      [
+        0.54,
+        0.78
+      ],
+      [
+        0.28,
+        0.33
+      ]
+    ]
+  },
+  {
+    "title": "Seed 172",
+    "slug": "seed-172",
+    "row": "alternates",
+    "index": 10,
+    "variant": 3,
+    "master": true,
+    "description": "A blue current tightens into the opening and leaves a wide field of green around it.",
+    "details": [
+      [
+        0.55,
+        0.39
+      ],
+      [
+        0.75,
+        0.67
+      ],
+      [
+        0.26,
+        0.4
+      ]
+    ]
+  },
+  {
+    "title": "Orange Descent",
+    "slug": "orange-descent",
+    "row": "treatments",
+    "index": 2,
+    "variant": 5,
+    "master": false,
+    "description": "Gold rides the boundary between a large ochre field and a wedge of cobalt."
+  },
+  {
+    "title": "Moment 39236",
+    "slug": "moment-39236",
+    "row": "genesis",
+    "index": 2,
+    "variant": 1,
+    "master": false,
+    "description": "Broken yellow flashes and a pink bank cross the blue at different angles."
+  },
+  {
+    "title": "Seed 162",
+    "slug": "seed-162",
+    "row": "alternates",
+    "index": 8,
+    "variant": 4,
+    "master": false,
+    "description": "A granular pink current narrows into black above a quiet green field."
+  }
+]

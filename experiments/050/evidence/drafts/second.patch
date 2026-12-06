@@ -1,0 +1,27 @@
+--- a/experiments/050/collapse.js
++++ b/experiments/050/collapse.js
+@@ -115,6 +115,2 @@
+-  float shedding = smoothstep(0.08, 0.74, end);
+-  float transportAngle = relative + uMovement.x * end * (0.43 + 0.25 * near);
+-  float lanes = cos(transportAngle - 0.69) + 0.53 * cos(transportAngle * 3.0 + phase);
+-  float speed = (0.88 + 0.24 * cos(relative) + shedding * 0.22 * lanes) * pull;
+-  float contraction = mix(0.85, 1.0, gather) +
+-    4.55 * speed * end * end / max(0.055, 1.0 - end);
++  float speed = (0.82 + 0.24 * cos(relative) + 0.13 * cos(2.0 * relative + phase)) * pull;
++  float contraction = 1.0 + 4.9 * speed * end * end / max(0.068, 1.0 - end);
+@@ -122,6 +118,3 @@
+-  float extent = 571.0 + 142.0 * cos(transportAngle - 0.7) +
+-    104.0 * cos(transportAngle * 2.0 + phase) + 73.0 * sin(transportAngle * 3.0 - phase);
+-  vec2 grainOrigin = uSink + rotatePaper(offset, transportAngle - relative) * min(contraction, 8.0);
+-  float tear = field2(grainOrigin * 0.14, uSeed + 671);
+-  float fragments = (162.0 * tear + 31.0 * weather + 16.0 * sediment) * shedding;
+-  extent = mix(790.0, extent, smoothstep(0.0, 0.25, end));
++  float extent = 629.0 + 92.0 * cos(relative - 0.7) + 62.0 * cos(2.0 * relative + phase);
++  float fragments = (36.0 * weather + 18.0 * sediment) * smoothstep(0.04, 0.65, end);
++  extent = mix(790.0, extent, smoothstep(0.0, 0.23, end));
+@@ -148 +141 @@
+-  vec2 gesture = rotatePaper(offset, -uGesture.x + turn * (0.16 * near + 0.23 * end)) * contraction;
++  vec2 gesture = rotatePaper(offset, -uGesture.x + turn * 0.16 * near);
+@@ -240 +233 @@
+-  float trace = 0.28 * smoothstep(0.31, 0.78, weather + sediment * 0.47)
++  float trace = 0.23 * smoothstep(0.34, 0.78, weather + sediment * 0.47)

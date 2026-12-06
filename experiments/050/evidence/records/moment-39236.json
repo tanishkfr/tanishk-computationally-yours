@@ -1,0 +1,79 @@
+{
+  "rendererVersion": "050-v1",
+  "config": {
+    "spiral": "broken-050",
+    "spiralStrength": "balanced",
+    "spiralVoid": "reduced",
+    "spiralPull": "moderate",
+    "spiralDepth": "shallow",
+    "horizonSize": "medium",
+    "horizonPosition": "seeded",
+    "compression": "balanced",
+    "time": 0.52,
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 1,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1,
+    "seed": 39236,
+    "composition": "auto",
+    "harmony": "auto"
+  },
+  "moments": [
+    0,
+    0.14,
+    0.22,
+    0.52,
+    0.81,
+    1
+  ],
+  "genesis": {
+    "schemaVersion": 1,
+    "derivationVersion": "genesis-sha256-v1",
+    "mode": "Moment",
+    "timestampUtc": "2026-12-01T17:19:01.581Z",
+    "lunarVersion": "mean-synodic-2024-v1",
+    "astronomy": {
+      "phase": 0.74424928,
+      "illumination": 0.51806249
+    },
+    "derivedSeed": 39236,
+    "initialConfig": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 39236,
+      "composition": "auto",
+      "harmony": "auto"
+    },
+    "rendererVersion": "039",
+    "originId": "5d95eae5b748b37dab2518fae30069d5c0e3c254b8478d5888ae7eeb4e3546c0"
+  },
+  "artworkId": "ac1af3e9fda9e23f6b5bb92819e9a7fc54d5730209889e944a2854e2d2e3ce59",
+  "collectionId": "fa8d8118053144183d22ac739ca8426c87aaa3bd2d1408f475f308ce4d329b2a",
+  "printArtworkIds": [
+    "e74753246fe1a11faf0b10a5037383964be7ba53266e93464fa5f23ac3c0ff1e",
+    "334de63ed82ba55488ffadfaeb97c8ca2215819ce118ef0bcc2058ad7013ccda",
+    "808c0f2f52052acb4514ee4a4512e1d5777c4ed4258e037e6823c4cbcd3cc01f",
+    "ac1af3e9fda9e23f6b5bb92819e9a7fc54d5730209889e944a2854e2d2e3ce59",
+    "078fd434009c83b3816b36fa6b8946df003936f2160fd0c257e563fb93f439b1",
+    "da9720e338962a26266a5cb71511533ca1a0d6e27bc4167dadd89a7f03559616"
+  ]
+}

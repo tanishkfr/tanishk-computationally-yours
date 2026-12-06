@@ -1,0 +1,24 @@
+{
+  "Vermilion Plume": [
+    {
+      "setting": "Loose turn",
+      "maxChannelDifference": 224,
+      "meanChannelDifference": 9.8863
+    },
+    {
+      "setting": "Large opening",
+      "maxChannelDifference": 244,
+      "meanChannelDifference": 1.8648
+    },
+    {
+      "setting": "Central",
+      "maxChannelDifference": 247,
+      "meanChannelDifference": 47.5515
+    },
+    {
+      "setting": "Steep compression",
+      "maxChannelDifference": 224,
+      "meanChannelDifference": 4.1256
+    }
+  ]
+}

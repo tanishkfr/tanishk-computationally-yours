@@ -1,0 +1,55 @@
+[
+  {
+    "number": "050 · 01",
+    "title": "Vermilion Plume",
+    "description": "Layered red folds enter a high opening between cobalt and gold.",
+    "preview": "evidence/finalists/vermilion-plume.jpg",
+    "record": "evidence/records/vermilion-plume.json",
+    "print": "evidence/a2/O_a52df8b5ec65_seed-305572_t-0.52_4961x7016.png"
+  },
+  {
+    "number": "050 · 02",
+    "title": "Seed 132",
+    "description": "A diagonal magenta seam turns red as it enters the opening between teal and yellow.",
+    "preview": "evidence/finalists/seed-132.jpg",
+    "record": "evidence/records/seed-132.json",
+    "print": "evidence/a2/O_a75321a47831_seed-132_t-0.52_4961x7016.png"
+  },
+  {
+    "number": "050 · 03",
+    "title": "Seed 160",
+    "description": "A fine indigo arc and a small yellow deposit interrupt an expansive magenta surface.",
+    "preview": "evidence/finalists/seed-160.jpg",
+    "record": "evidence/records/seed-160.json",
+    "print": "evidence/a2/O_ab3c5139d6c5_seed-160_t-0.52_4961x7016.png"
+  },
+  {
+    "number": "050 · 04",
+    "title": "Seed 172",
+    "description": "A blue current tightens into the opening and leaves a wide field of green around it.",
+    "preview": "evidence/finalists/seed-172.jpg",
+    "record": "evidence/records/seed-172.json",
+    "print": "evidence/a2/O_5d489d1d3cb1_seed-172_t-0.52_4961x7016.png"
+  },
+  {
+    "number": "050 · 05",
+    "title": "Orange Descent",
+    "description": "Gold rides the boundary between a large ochre field and a wedge of cobalt.",
+    "preview": "evidence/finalists/orange-descent.jpg",
+    "record": "evidence/records/orange-descent.json"
+  },
+  {
+    "number": "050 · 06",
+    "title": "Moment 39236",
+    "description": "Broken yellow flashes and a pink bank cross the blue at different angles.",
+    "preview": "evidence/finalists/moment-39236.jpg",
+    "record": "evidence/records/moment-39236.json"
+  },
+  {
+    "number": "050 · 07",
+    "title": "Seed 162",
+    "description": "A granular pink current narrows into black above a quiet green field.",
+    "preview": "evidence/finalists/seed-162.jpg",
+    "record": "evidence/records/seed-162.json"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "file": "motion.mp4",
+    "left": 0,
+    "right": 1,
+    "bytes": 4614484,
+    "codec_name": "h264",
+    "width": 840,
+    "height": 594,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "duration": "8.000000",
+    "nb_frames": "192"
+  },
+  {
+    "file": "motion-matched.mp4",
+    "left": 2,
+    "right": 0,
+    "bytes": 5267774,
+    "codec_name": "h264",
+    "width": 840,
+    "height": 594,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "duration": "8.000000",
+    "nb_frames": "192"
+  }
+]

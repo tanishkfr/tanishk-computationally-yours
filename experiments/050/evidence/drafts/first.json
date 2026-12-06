@@ -1,0 +1,2712 @@
+{
+  "runtime": "159.0.8154.6",
+  "rows": {
+    "treatments": [
+      {
+        "title": "Vermilion Plume",
+        "cells": [
+          {
+            "id": "537cb0b8d460fb2b9178d5c4d753636dedaf36e480ed61732cb9b49a2b90ad1a",
+            "label": "A · Radial spiral"
+          },
+          {
+            "id": "385a6f1bcab3aba6ff4e0d98c5d8942bbc094cc3fd495591f4afebbd6dc3b61c",
+            "label": "B · Broken orbit"
+          },
+          {
+            "id": "a52df8b5ec6538417811557306ee43c3749b51445823b1492272247e40643000",
+            "label": "C · Expressive collapse"
+          },
+          {
+            "id": "f0e6ee4385f643ab8f06ffe1203ce1f8f0ef26450392cef6c47ffb91a21ebfe2",
+            "label": "D · Progressive compression"
+          },
+          {
+            "id": "bc36b2fbebcafef5d829113d09040fa09fa85ca2e6d763a317b4fb15153ba571",
+            "label": "F · Single seam"
+          }
+        ]
+      },
+      {
+        "title": "Teal Fault",
+        "cells": [
+          {
+            "id": "abad54b65e434674025bb90d82cf0c222be3172c3b62dc283d76a903e1be0988",
+            "label": "A · Radial spiral"
+          },
+          {
+            "id": "185467789b1ea242f75099feec17064311178d65c23f7a33e5759d6b83db3a87",
+            "label": "B · Broken orbit"
+          },
+          {
+            "id": "0d928aebba13619f2c73b23fb51794b49abeb460bf6e9887404af31954f8ae2c",
+            "label": "C · Expressive collapse"
+          },
+          {
+            "id": "52799c25c2e3744b0751b2cdad912961fdbf1116ba080710c523982c80e750dd",
+            "label": "D · Progressive compression"
+          },
+          {
+            "id": "fb4513bca42d4908b88af1338fd7c48f5c6f164340fd2a52fa43928d89accff7",
+            "label": "F · Single seam"
+          }
+        ]
+      },
+      {
+        "title": "Orange Descent",
+        "cells": [
+          {
+            "id": "dab454bc7928f12bdafbe902390af53a4d9ccabaf3d32eba357ab973fda9011f",
+            "label": "A · Radial spiral"
+          },
+          {
+            "id": "29f7e72c3e3161c77df7ba1f7235a625f8504c5bc719dea8b3de032250d3e058",
+            "label": "B · Broken orbit"
+          },
+          {
+            "id": "de7e2826d67f4f2c67fde4ae7bfbb619a67bdba009595bb6ddf6103dd97e0cbf",
+            "label": "C · Expressive collapse"
+          },
+          {
+            "id": "78c41eefc9db8ed2a41818f4575253a549a4db74c79d19be5af5c6f3df083532",
+            "label": "D · Progressive compression"
+          },
+          {
+            "id": "f562ac67239872744f81fd35c501d908521e7123bd3650442a9b86ed1a867223",
+            "label": "F · Single seam"
+          }
+        ]
+      },
+      {
+        "title": "Seed 48",
+        "cells": [
+          {
+            "id": "154ba1dc55b8f8181c319d1fcace38bf97157643c9f099d6f19cfd481e559e68",
+            "label": "A · Radial spiral"
+          },
+          {
+            "id": "c5c786eb6050f97ea0e05dd4823d50c71e7ac0e077e2703d23b50aed840c5349",
+            "label": "B · Broken orbit"
+          },
+          {
+            "id": "f059db22421e3100ebcfd8cae018c7d3b197cc8b67b53332851b0cf11549d308",
+            "label": "C · Expressive collapse"
+          },
+          {
+            "id": "b783f2ce5963af50b87d0c8195d0f35489b0195fae8ab8d6976ab4af3680da5c",
+            "label": "D · Progressive compression"
+          },
+          {
+            "id": "09e198b74e5d6c33d224e15d0b5411a765a812d2c2467584977fd121e04df37a",
+            "label": "F · Single seam"
+          }
+        ]
+      },
+      {
+        "title": "Seed 70",
+        "cells": [
+          {
+            "id": "0764d32755e5c043a3e35f12d1f2c54bba2371ba99081b5acf1a90c32ee9694e",
+            "label": "A · Radial spiral"
+          },
+          {
+            "id": "34f139952ec4c42df19c180957f36499517911449f0e2f3bf75707448429f6c8",
+            "label": "B · Broken orbit"
+          },
+          {
+            "id": "2638d46c5cc4142e01f127e7f1770b20f71dea504b898ac2291c4301826fe9cd",
+            "label": "C · Expressive collapse"
+          },
+          {
+            "id": "f7a0f9125c41a3435fb1d1f1366edbfec65a2e73db2b37ebf4e21f465abde1cb",
+            "label": "D · Progressive compression"
+          },
+          {
+            "id": "3c3bec1e5d6cc614848c16d7c317d202e13860c3731b187251a145a525cd4aad",
+            "label": "F · Single seam"
+          }
+        ]
+      },
+      {
+        "title": "Seed 101",
+        "cells": [
+          {
+            "id": "0b6edd94f8578a54b34a8823e18123f10f11910f2b29e955dd4b2fd4f07482f1",
+            "label": "A · Radial spiral"
+          },
+          {
+            "id": "e0e9b1dca9d56064ab92774d8fd34e213c60c772c9c8fba6ec638a833789ef77",
+            "label": "B · Broken orbit"
+          },
+          {
+            "id": "4dc48eae6c045910ed47ec5648c052ee32b8f28c629dd11198a54ad109db2a95",
+            "label": "C · Expressive collapse"
+          },
+          {
+            "id": "045600a8f203435e18e817a8ff40cad611c559c18cc6550fc3062c99293a52e1",
+            "label": "D · Progressive compression"
+          },
+          {
+            "id": "1c069ef2d3a33a89ffd26bed88af4a1a17837b2a290b7eae1f00e5c53ab57470",
+            "label": "F · Single seam"
+          }
+        ]
+      }
+    ]
+  },
+  "captures": {
+    "537cb0b8d460fb2b9178d5c4d753636dedaf36e480ed61732cb9b49a2b90ad1a": {
+      "canvasSha256": "0ce7ad0761d90851733b1718f3cf8939959965d7160c2c4bd7c9fa0e518bb8af",
+      "pngSha256": "bd777f8fb0b0dbccd49385b463a4f822fded8f7c20b18671d492f5b1fda7ae03",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s305572",
+        "composition": "cellular",
+        "drawMs": 0.7000000029802322
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "radial-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "seed": 305572,
+          "time": 0.52,
+          "composition": "auto",
+          "harmony": "auto",
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Moment",
+          "timestampUtc": "2026-12-01T17:18:59.500Z",
+          "lunarVersion": "mean-synodic-2024-v1",
+          "astronomy": {
+            "phase": 0.74424846,
+            "illumination": 0.51806505
+          },
+          "derivedSeed": 305572,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 305572,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd"
+        },
+        "artworkId": "537cb0b8d460fb2b9178d5c4d753636dedaf36e480ed61732cb9b49a2b90ad1a",
+        "collectionId": "82853f91fbaeaeb2df81a779ec760590374b5c3b93a3f3a56ea99f66ee466bec",
+        "printArtworkIds": [
+          "8d04808466f2e708a59da4080fea50b702d6b7f0a631b7257721369380a5ee33",
+          "00c624d1070235ce46f60e549008399700c61b5c02de698114599c5c4b140f43",
+          "a0678242ed460ae915434964018ea3ca23dada64f7135e009ccd9d35e92ec038",
+          "537cb0b8d460fb2b9178d5c4d753636dedaf36e480ed61732cb9b49a2b90ad1a",
+          "2a6395924a7c573d683272131188cb7de3694cd72288575872a492f9697e5709",
+          "c9fbf8dd3b25be92d71ea95e7b1bd362f11c9a64c7b3812a99722f0ef0eb0564"
+        ]
+      }
+    },
+    "385a6f1bcab3aba6ff4e0d98c5d8942bbc094cc3fd495591f4afebbd6dc3b61c": {
+      "canvasSha256": "b58989d2ac6f1c1c3d89b56367a219f2ab4b0d18820f3d79da6623d7e74910ce",
+      "pngSha256": "bfde6778a1eece1dc20e1e2d5215101d21c88a77d9382c6be6379b67d5929ddd",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s305572",
+        "composition": "cellular",
+        "drawMs": 0.20000000298023224
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "broken-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "seed": 305572,
+          "time": 0.52,
+          "composition": "auto",
+          "harmony": "auto",
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Moment",
+          "timestampUtc": "2026-12-01T17:18:59.500Z",
+          "lunarVersion": "mean-synodic-2024-v1",
+          "astronomy": {
+            "phase": 0.74424846,
+            "illumination": 0.51806505
+          },
+          "derivedSeed": 305572,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 305572,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd"
+        },
+        "artworkId": "385a6f1bcab3aba6ff4e0d98c5d8942bbc094cc3fd495591f4afebbd6dc3b61c",
+        "collectionId": "5219287c48cee6e0396583a98da8fc41e9bc6aa0def1b930631b58cbf1e33f1e",
+        "printArtworkIds": [
+          "9e2fb66db24d6532d1444f235b1b3f21928586564a7ef732edebeb1871039b77",
+          "76de6a0a11a3cae78a46505940555229ea6668ef8584f5ae60ddb2cd89f94327",
+          "2c7c781e1f8e454f924c4275b8e87c5076fc8f12d81c800c76c4021adaaced73",
+          "385a6f1bcab3aba6ff4e0d98c5d8942bbc094cc3fd495591f4afebbd6dc3b61c",
+          "ee34be7b7701fc9fa434f9d3d5e364e536ebd07aabf837c23246c4cb0eceb0fd",
+          "76d7c0eb0c77c27309762085b6998ef8b404a5c6b91f6710ad63b0d296ef60a0"
+        ]
+      }
+    },
+    "a52df8b5ec6538417811557306ee43c3749b51445823b1492272247e40643000": {
+      "canvasSha256": "f691845a846078bb81444cc1906df24941aa408069fa94903b852a6d6519b085",
+      "pngSha256": "f9344a87e427384420e661dc4345f0f0b78f1a62f21b1a8eae33c0982a2c7b7c",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s305572",
+        "composition": "cellular",
+        "drawMs": 0.19999998807907104
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "gesture-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "seed": 305572,
+          "time": 0.52,
+          "composition": "auto",
+          "harmony": "auto",
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Moment",
+          "timestampUtc": "2026-12-01T17:18:59.500Z",
+          "lunarVersion": "mean-synodic-2024-v1",
+          "astronomy": {
+            "phase": 0.74424846,
+            "illumination": 0.51806505
+          },
+          "derivedSeed": 305572,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 305572,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd"
+        },
+        "artworkId": "a52df8b5ec6538417811557306ee43c3749b51445823b1492272247e40643000",
+        "collectionId": "4130601badbe80b11c20755057ec3617f20814003a6c4baae367524af9581476",
+        "printArtworkIds": [
+          "2f1670cc769343fd9db47facbf1a290290df04950be9b21212530227e8e36788",
+          "aab615e5c09b0886fe1e1d2a2a5823278dc9075cf1a79800ac9e97ef10853ef6",
+          "072205a10d8897046b3883b96d8c1e9005f59ff560f4e5cf3fa22cf9c522cad9",
+          "a52df8b5ec6538417811557306ee43c3749b51445823b1492272247e40643000",
+          "137199dbf0374adb7ec4ec2c2dc91d60ddc5086cb3b64f405966999fc28934f2",
+          "9dfc007459f53233d44d093d8808423d0eb6f438937660bd07e841c92e643fae"
+        ]
+      }
+    },
+    "f0e6ee4385f643ab8f06ffe1203ce1f8f0ef26450392cef6c47ffb91a21ebfe2": {
+      "canvasSha256": "4b332b41eb7771c2e238848240360883568dba556e5be3031324eb38673465fe",
+      "pngSha256": "9d1abba1ccab9bc4a12edb51d16f5542e71e026771ef41df6017d89c4957935b",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s305572",
+        "composition": "cellular",
+        "drawMs": 0.09999999403953552
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "compression-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "seed": 305572,
+          "time": 0.52,
+          "composition": "auto",
+          "harmony": "auto",
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Moment",
+          "timestampUtc": "2026-12-01T17:18:59.500Z",
+          "lunarVersion": "mean-synodic-2024-v1",
+          "astronomy": {
+            "phase": 0.74424846,
+            "illumination": 0.51806505
+          },
+          "derivedSeed": 305572,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 305572,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd"
+        },
+        "artworkId": "f0e6ee4385f643ab8f06ffe1203ce1f8f0ef26450392cef6c47ffb91a21ebfe2",
+        "collectionId": "dc9931785a5aa08191494603a37d1f32bf0e0fd7db36fa5ab75115cf4442cb5e",
+        "printArtworkIds": [
+          "88272b788c24ca27011d0b10b0832e1e275e53fa03455fb94f6ae5b4bf708e5b",
+          "6e8ee5473156c96e35c5284d44c29e6c4a73fb6bca91f74d0a7d004d75616cf5",
+          "6bda333ed1f5629d5120a3bedcac14d38046a5d0254f33dbb9156a7464a29495",
+          "f0e6ee4385f643ab8f06ffe1203ce1f8f0ef26450392cef6c47ffb91a21ebfe2",
+          "72daa9ce9fb3a5729d26d6da81a03dfb78fa465dff4758d1fb950f66c0f9d483",
+          "8044aa81284f6ae6b3211c1975dc0bcbf66b55149097554a7d990e8f08198c7e"
+        ]
+      }
+    },
+    "bc36b2fbebcafef5d829113d09040fa09fa85ca2e6d763a317b4fb15153ba571": {
+      "canvasSha256": "21a832a96073e53bbecc2d31b58fb58e1717b3c7f8dc3f16e8f7fefc943c0e93",
+      "pngSha256": "e634793d342f2194a3f506849689162a3f4e3b5be477f9d256f54f354f5368a4",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s305572",
+        "composition": "cellular",
+        "drawMs": 0.20000000298023224
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "seam-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "seed": 305572,
+          "time": 0.52,
+          "composition": "auto",
+          "harmony": "auto",
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Moment",
+          "timestampUtc": "2026-12-01T17:18:59.500Z",
+          "lunarVersion": "mean-synodic-2024-v1",
+          "astronomy": {
+            "phase": 0.74424846,
+            "illumination": 0.51806505
+          },
+          "derivedSeed": 305572,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 305572,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd"
+        },
+        "artworkId": "bc36b2fbebcafef5d829113d09040fa09fa85ca2e6d763a317b4fb15153ba571",
+        "collectionId": "3b20b818f2a6adf2645197ed03a15e197f7909201540f31cc17620077be270a8",
+        "printArtworkIds": [
+          "b97cd9683d8bc069f963221f128ebce9021df0098630d320d8f67daef4536e31",
+          "7546e8262057116bba0e2e938ddaf6eccf7ff2f7b3e99b83c66830fa3a2aecac",
+          "bbd17ec6393921afda14869c60d5046941722930b15e77761d61f78ab7300712",
+          "bc36b2fbebcafef5d829113d09040fa09fa85ca2e6d763a317b4fb15153ba571",
+          "b28d9a704b8f436b27b4fa333e9cdca1095fec92cdbd1b7f4c5e4fdd0e06d261",
+          "152ba93762c2013c23c7c1d8746ef283ec01355472bf55598f9c4a65fb23a773"
+        ]
+      }
+    },
+    "abad54b65e434674025bb90d82cf0c222be3172c3b62dc283d76a903e1be0988": {
+      "canvasSha256": "b5869d419f43a4eb6665e5b91fad48b35b2b56c2176b45a7c224931584ac2ca6",
+      "pngSha256": "59012b6d49c0a7d60b0ae81b7627a08c11c7b6140e0563b49cf3529887e60db3",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s19",
+        "composition": "diagonal",
+        "drawMs": 0.09999999403953552
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "radial-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "seed": 19,
+          "time": 0.52,
+          "composition": "auto",
+          "harmony": "auto",
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 19,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 19,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "f7049c89db1908b7e6a2fc008e6020bd10987e5b1c7a0ceff95fad1269241ca6"
+        },
+        "artworkId": "abad54b65e434674025bb90d82cf0c222be3172c3b62dc283d76a903e1be0988",
+        "collectionId": "87b8ea7cba2d2d9eec1d1d11d89e89fb5ef476a30b53d6fc8827fe60fe8268f6",
+        "printArtworkIds": [
+          "820030ed1b3f4b6eea577f1546207d63a339df355431b59e182d7e3383c298c4",
+          "a7c14843aaf01aca402a81596621e038d4a18bbef1df12a342f0d50ad392f876",
+          "9941b2a012342b11bb370447fc90f631d4959a5c1242ce93ce8d878bf838cd98",
+          "abad54b65e434674025bb90d82cf0c222be3172c3b62dc283d76a903e1be0988",
+          "6208b4b2a923ec65dea5b072d3daa534573602e53b514697b105963a51937045",
+          "f7bd6d7b9e52648b067855646fcce7ca8858cdb528b8dbd58bf655349585ce40"
+        ]
+      }
+    },
+    "185467789b1ea242f75099feec17064311178d65c23f7a33e5759d6b83db3a87": {
+      "canvasSha256": "b94c1720e33bcc81b1810fa4720e9a01864cb562453bca2f4981493aad74cfea",
+      "pngSha256": "3e54489e836a86198e733828cc582d5de75325ce357b7f3c26907251c07ee44e",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s19",
+        "composition": "diagonal",
+        "drawMs": 0.3999999910593033
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "broken-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "seed": 19,
+          "time": 0.52,
+          "composition": "auto",
+          "harmony": "auto",
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 19,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 19,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "f7049c89db1908b7e6a2fc008e6020bd10987e5b1c7a0ceff95fad1269241ca6"
+        },
+        "artworkId": "185467789b1ea242f75099feec17064311178d65c23f7a33e5759d6b83db3a87",
+        "collectionId": "b101ce0cbba664704759e9ca516499dd2c3f8f9087744a7d6e66285763db010e",
+        "printArtworkIds": [
+          "14f6304f027cb82f83b890d0894825d40e0119537892d972b1f47cb34f385647",
+          "c0e5525ced717dd67e4d19b2d8db0a5cf866e17b38398b9838272b6f60455e1d",
+          "2230f984ac818ae6be26f603f7d90288fa2331e915be50d1b41bc77d9d723f59",
+          "185467789b1ea242f75099feec17064311178d65c23f7a33e5759d6b83db3a87",
+          "8a942221d111d06885070d3b23afd3ecb97fabe663bb9b7dbaf1587206799422",
+          "b0b784c2b5683aff5b88587f6d72dbd3ac16ee57bced0e5d54a2bfb3f993ac35"
+        ]
+      }
+    },
+    "0d928aebba13619f2c73b23fb51794b49abeb460bf6e9887404af31954f8ae2c": {
+      "canvasSha256": "21ab9637c0e1e6fab50986a37ecdbcbac7e5b07096beacfea54de8e65065111a",
+      "pngSha256": "d89b136145b69d14e2b02efb0aeae6b66f7b064e0bec3dc735ba2fde899b2f4c",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s19",
+        "composition": "diagonal",
+        "drawMs": 0.20000000298023224
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "gesture-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "seed": 19,
+          "time": 0.52,
+          "composition": "auto",
+          "harmony": "auto",
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 19,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 19,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "f7049c89db1908b7e6a2fc008e6020bd10987e5b1c7a0ceff95fad1269241ca6"
+        },
+        "artworkId": "0d928aebba13619f2c73b23fb51794b49abeb460bf6e9887404af31954f8ae2c",
+        "collectionId": "5f0ada787d6da762f27a84c6d960f4286a3247affb25f7fb74f9dcb342781412",
+        "printArtworkIds": [
+          "e1ffac5b604940cdc4d132857ab2e848db3a2983cdd48de845f631ca1b9d6829",
+          "95183a59ed6fbcbfae3aa888914f5193fec50b2d4ff848d260babe61ec49b786",
+          "76f2b5c7981d98fdbc85da301d65c9e32e167a371a52c6146e99295880c0a8e1",
+          "0d928aebba13619f2c73b23fb51794b49abeb460bf6e9887404af31954f8ae2c",
+          "fcf441a20554316dbf97e1d2e3af6d3958ca78f45f5c6220cd536bc3e5b33e98",
+          "14d9ee2ee2438bda6371fd7ed96f34648eb57ad8773db87f93af47996f09f96b"
+        ]
+      }
+    },
+    "52799c25c2e3744b0751b2cdad912961fdbf1116ba080710c523982c80e750dd": {
+      "canvasSha256": "36dfb5b8dd1485adcca6bc5c91ebc5a6e888e7cc279ebb25970106a87e4e4345",
+      "pngSha256": "7ae0fae29585e56bc6d1c394cf91f297590aaae76246df19eec525b51d526f0a",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s19",
+        "composition": "diagonal",
+        "drawMs": 0.20000000298023224
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "compression-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "seed": 19,
+          "time": 0.52,
+          "composition": "auto",
+          "harmony": "auto",
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 19,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 19,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "f7049c89db1908b7e6a2fc008e6020bd10987e5b1c7a0ceff95fad1269241ca6"
+        },
+        "artworkId": "52799c25c2e3744b0751b2cdad912961fdbf1116ba080710c523982c80e750dd",
+        "collectionId": "481ede261daf4fe8159a8273b4ea4fb1ffc16b785ab2e375dbfea46fed307397",
+        "printArtworkIds": [
+          "07f2e4234aeaa89c50c1339e3d0cb992203edcef01955c38d8d7547b76c4b1cb",
+          "d0547d1040ff0609377b0d14a9919952892ee7bf96f41e38d0b042d3a9ac473c",
+          "663f6b0e127cfc61ee6f441df2809ba4e78c8d3b91d7aed87d5b2230e2bc0c98",
+          "52799c25c2e3744b0751b2cdad912961fdbf1116ba080710c523982c80e750dd",
+          "160925c3d989949500344e95d886978ad3c6d9392c4fcb605c3b4e9d98658791",
+          "d6a9cdcfee1ccd1e7f27456b8f9a015dbe874b187b2258adc0ebf9db8f4c5fb8"
+        ]
+      }
+    },
+    "fb4513bca42d4908b88af1338fd7c48f5c6f164340fd2a52fa43928d89accff7": {
+      "canvasSha256": "8f4a7a0f8585b7b65ffaecda63a9cfd26f3faec5e71812c620d599ce444d08ac",
+      "pngSha256": "db20e98d92848eeb5e2be44adb16c44755ca01c5058c297de08a00cf20095b17",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s19",
+        "composition": "diagonal",
+        "drawMs": 0.20000000298023224
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "seam-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "seed": 19,
+          "time": 0.52,
+          "composition": "auto",
+          "harmony": "auto",
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 19,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 19,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "f7049c89db1908b7e6a2fc008e6020bd10987e5b1c7a0ceff95fad1269241ca6"
+        },
+        "artworkId": "fb4513bca42d4908b88af1338fd7c48f5c6f164340fd2a52fa43928d89accff7",
+        "collectionId": "bc2802a36ba1804f76e36d39d58c1a030a7395b4e912ea2a6637ef00ae8ee36f",
+        "printArtworkIds": [
+          "b6f4aa6455696663fdb1f5eb589eefb861cfe44666b4c72147934123506d66e6",
+          "0f3fda419ecd4fa66376c84d1ed06967a4d3338013d6a5ad6e02cf4533d7fc39",
+          "0a8a5e7a119df42ead91410f81a7b8e941ccb1cac359f213e42c939bb2d0db6f",
+          "fb4513bca42d4908b88af1338fd7c48f5c6f164340fd2a52fa43928d89accff7",
+          "e41af6819b048ce4e5674fe1e518ea72ac7cd9d2af5d003a3b37ddc6c6466aa1",
+          "a69f79c325a522b921917242694a40de19f106fc5a86b52b010dabe3ad56d27e"
+        ]
+      }
+    },
+    "dab454bc7928f12bdafbe902390af53a4d9ccabaf3d32eba357ab973fda9011f": {
+      "canvasSha256": "88c886db6825bcdb853eab02b073a72d46ede0ebb597e9837da9ac5583db64e5",
+      "pngSha256": "7c80bbfbbb8cf223a94aa4066718b94ec4710db96b8976da88f4735e1ada94f9",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s968840",
+        "composition": "strata",
+        "drawMs": 0.29999999701976776
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "radial-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "seed": 968840,
+          "time": 0.52,
+          "composition": "auto",
+          "harmony": "auto",
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Daily",
+          "dateUtc": "2026-11-30",
+          "lunarVersion": "mean-synodic-2024-v1",
+          "astronomy": {
+            "phase": 0.70288383,
+            "illumination": 0.64586721
+          },
+          "derivedSeed": 968840,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 968840,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "10dc26804274303c98de3fc1899a9a37a5b1dc922605d7b6bd1c00b886501075"
+        },
+        "artworkId": "dab454bc7928f12bdafbe902390af53a4d9ccabaf3d32eba357ab973fda9011f",
+        "collectionId": "a2e078c3012e6134383ad7391ecec4d2f0fa86f72d415330ec7cd2a0549028dd",
+        "printArtworkIds": [
+          "d637d33d34e750c4c9fb2cb81b353eddde4e485411c96a61cb5354394b8ccfe4",
+          "f700c729b06df2d5fa77b887cb67794eba8b8dafd666473a9f9e928584cb4841",
+          "38a98cc79a9d033f568bda6102bf36f8c72c32ae515a39c944e796a0564bc745",
+          "dab454bc7928f12bdafbe902390af53a4d9ccabaf3d32eba357ab973fda9011f",
+          "06f78a9e06146dfac8bf11f528524b6e4aa3d48bab2b677f60ddd50668c3ad5a",
+          "d1c892e909fa6b8038382b9c4d8d20572d1165fc522580e93cf01535283da7da"
+        ]
+      }
+    },
+    "29f7e72c3e3161c77df7ba1f7235a625f8504c5bc719dea8b3de032250d3e058": {
+      "canvasSha256": "009b2f66dc3baffafc03d277d44660b1da2eb95c6b89d96c68d52af0605e9b47",
+      "pngSha256": "198d3c0bbcb2198a41ad44e0ef1447fc4c6fc77d10914fa09d8db446bb2b0639",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s968840",
+        "composition": "strata",
+        "drawMs": 0.19999998807907104
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "broken-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "seed": 968840,
+          "time": 0.52,
+          "composition": "auto",
+          "harmony": "auto",
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Daily",
+          "dateUtc": "2026-11-30",
+          "lunarVersion": "mean-synodic-2024-v1",
+          "astronomy": {
+            "phase": 0.70288383,
+            "illumination": 0.64586721
+          },
+          "derivedSeed": 968840,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 968840,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "10dc26804274303c98de3fc1899a9a37a5b1dc922605d7b6bd1c00b886501075"
+        },
+        "artworkId": "29f7e72c3e3161c77df7ba1f7235a625f8504c5bc719dea8b3de032250d3e058",
+        "collectionId": "8d276405ffafe143845d80371f683b7cdbe92716096be333dee2824346f57e01",
+        "printArtworkIds": [
+          "e491c8585e611071c769d3220ab838608756fa3cf8bf1bdc686675493f6b01f2",
+          "5b2b725523c4d4a2ac755039e5b48d3906d93122ef5b0d93c432e0428c728e69",
+          "916c7a22820994b12544f7e468ce26ec01806f0171c3f07d66b0871e39c8f00e",
+          "29f7e72c3e3161c77df7ba1f7235a625f8504c5bc719dea8b3de032250d3e058",
+          "835483d4814184989f85f36ee51418bf11f14a41c916e004df6fa90b7f3b88b6",
+          "badf244eb2bad319cbfe241f74cec0c22463c59a6710fa9bf169b5b92c86f8ac"
+        ]
+      }
+    },
+    "de7e2826d67f4f2c67fde4ae7bfbb619a67bdba009595bb6ddf6103dd97e0cbf": {
+      "canvasSha256": "bf8c691f64a3fc0f02528aee57d25c2f88667dad54f1652e9309add054301b9a",
+      "pngSha256": "9a6ce4a896c2e9714f4cd17a76dc88c88834c8ce4ed60842d38fa17755031866",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s968840",
+        "composition": "strata",
+        "drawMs": 0.29999999701976776
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "gesture-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "seed": 968840,
+          "time": 0.52,
+          "composition": "auto",
+          "harmony": "auto",
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Daily",
+          "dateUtc": "2026-11-30",
+          "lunarVersion": "mean-synodic-2024-v1",
+          "astronomy": {
+            "phase": 0.70288383,
+            "illumination": 0.64586721
+          },
+          "derivedSeed": 968840,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 968840,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "10dc26804274303c98de3fc1899a9a37a5b1dc922605d7b6bd1c00b886501075"
+        },
+        "artworkId": "de7e2826d67f4f2c67fde4ae7bfbb619a67bdba009595bb6ddf6103dd97e0cbf",
+        "collectionId": "fd2452885332d97e13fb618c742975808705cc069997e5d76da75c4ce9cc0e5f",
+        "printArtworkIds": [
+          "3cc30fc669960b5e3c8ac6335743a8e42ab92c5da9bba0aa8f08366ef9ba60bf",
+          "9bca9077ad0c2bcd640c31010f0ac51321aa78e98f48602aea8d31c226a8db2a",
+          "a99be370e4dce1ec8032dfe1a70b14f1b84ddbb24dd03f908288fba14d052135",
+          "de7e2826d67f4f2c67fde4ae7bfbb619a67bdba009595bb6ddf6103dd97e0cbf",
+          "5e6e5f4da919cc65b6d6f32c6d82795c338e01904919583c0c79ae7f117523bb",
+          "400aed3460fda0d997b05b4a65e760d7261d4d596c8a246bbb74de8aba79ea95"
+        ]
+      }
+    },
+    "78c41eefc9db8ed2a41818f4575253a549a4db74c79d19be5af5c6f3df083532": {
+      "canvasSha256": "a76230a3be4f8f7f9f2a93658e13ea6ee650906389e7befb4d481835813c744b",
+      "pngSha256": "761f4125b3ed162cd844c21cdbc709494231f8c888ddf3bdcc0ba590b6f72ec2",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s968840",
+        "composition": "strata",
+        "drawMs": 0.09999999403953552
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "compression-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "seed": 968840,
+          "time": 0.52,
+          "composition": "auto",
+          "harmony": "auto",
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Daily",
+          "dateUtc": "2026-11-30",
+          "lunarVersion": "mean-synodic-2024-v1",
+          "astronomy": {
+            "phase": 0.70288383,
+            "illumination": 0.64586721
+          },
+          "derivedSeed": 968840,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 968840,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "10dc26804274303c98de3fc1899a9a37a5b1dc922605d7b6bd1c00b886501075"
+        },
+        "artworkId": "78c41eefc9db8ed2a41818f4575253a549a4db74c79d19be5af5c6f3df083532",
+        "collectionId": "7027166c015049e0fadca9a51c65398e40b75d57ed4a3a7c131e6163dcd33be6",
+        "printArtworkIds": [
+          "364696190439f929383f2b8482bc66966d01f21d522eb89993c11248662a8144",
+          "f473a316fa7bb822ce2b09ec88a1b0a4d6c719a3702add4bc86ddf77f9d53cfb",
+          "767df4bcc2229ee1a517f602fba785ac833ee3c85fd13552767be054c04a0fa2",
+          "78c41eefc9db8ed2a41818f4575253a549a4db74c79d19be5af5c6f3df083532",
+          "22e4f391ab4b409f3dc32dc958ea5911cdeb74d53152f7342eb8d06ea4e30d97",
+          "de4f8d5950b0cd25ae831bc7ba4ecbca0cd18c77c587dbc6f5747fe059097329"
+        ]
+      }
+    },
+    "f562ac67239872744f81fd35c501d908521e7123bd3650442a9b86ed1a867223": {
+      "canvasSha256": "14a9713ef3468c501d362be8ecfcd57e24121c19a52cf64f93b28edf4016ce8d",
+      "pngSha256": "808d6bc0e994bca204dfb8771fb1bd6acf3dce36bf5c85e4cfe0f9ec2bfa333d",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s968840",
+        "composition": "strata",
+        "drawMs": 0.20000000298023224
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "seam-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "seed": 968840,
+          "time": 0.52,
+          "composition": "auto",
+          "harmony": "auto",
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Daily",
+          "dateUtc": "2026-11-30",
+          "lunarVersion": "mean-synodic-2024-v1",
+          "astronomy": {
+            "phase": 0.70288383,
+            "illumination": 0.64586721
+          },
+          "derivedSeed": 968840,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 968840,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "10dc26804274303c98de3fc1899a9a37a5b1dc922605d7b6bd1c00b886501075"
+        },
+        "artworkId": "f562ac67239872744f81fd35c501d908521e7123bd3650442a9b86ed1a867223",
+        "collectionId": "9893c307508827b772cbf03692f7b0dbecdccd027223043653d5eace50c19810",
+        "printArtworkIds": [
+          "59bcd807e1e90afe51c3a9343260a20e98d6460d1dfa4de6d34c78e44277c7d4",
+          "cb235549abc80ba7f74cc7b19cd596c65359646633dd0d71d8485a335e4727b9",
+          "9b9b8d59f9bdb4ab5b4d81524acd20e27a8d54f2797d0c60b88c07d2928f40b7",
+          "f562ac67239872744f81fd35c501d908521e7123bd3650442a9b86ed1a867223",
+          "9851bf7e2a5412fc6716f2abc3fe4276253031bbae3237ff8f3157b4d300389d",
+          "4698a13fb6b1a55f5ee72bb8dac9c32f8c5ceba0205186ff0a26d5ec9fc46753"
+        ]
+      }
+    },
+    "154ba1dc55b8f8181c319d1fcace38bf97157643c9f099d6f19cfd481e559e68": {
+      "canvasSha256": "3bdd16a5bdcd3063f5366926023ecda4765d412f687f200ed8b2c00b62943af9",
+      "pngSha256": "b50306a2cbfc8384ebb1b0dd76069bbd28b595e5909ac52a9467691615b33dd8",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s48",
+        "composition": "asymmetric",
+        "drawMs": 0.20000000298023224
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "radial-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 48,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 48,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 48,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "13fa158f87dc215995ee69d3adb2a054e796a7fa2dbc3354d6479ea374695569"
+        },
+        "artworkId": "154ba1dc55b8f8181c319d1fcace38bf97157643c9f099d6f19cfd481e559e68",
+        "collectionId": "4f17c7e469a4e30c32762c3ea396c62a3904213433de023470f78aa689d61df1",
+        "printArtworkIds": [
+          "214c175c12eb1c6311b20e9b5e279275cc35154febe957fea072aa72d9e2f699",
+          "37c4afc343157910c71e974eb77d0ca1d4e09002b16b112dc170bc271805d144",
+          "781fbd64a86256b52c889ae2b81762a743527844d02c14a729e9befa53353f08",
+          "154ba1dc55b8f8181c319d1fcace38bf97157643c9f099d6f19cfd481e559e68",
+          "179c9a39e106ea3645a9b07ee89658649dcbee477cc200a9936943c1812c84b9",
+          "3ab421a3020a0ce1da3c714e3b83e336fd3829df9e588985813b6e91caccb812"
+        ]
+      }
+    },
+    "c5c786eb6050f97ea0e05dd4823d50c71e7ac0e077e2703d23b50aed840c5349": {
+      "canvasSha256": "91d5674bc985621fd37875473d996abab0fd6a98ac23fe140af9a64256c9f1d9",
+      "pngSha256": "094ed6550b5b6bbb304ef456f2ea83d6d776b75b0a18502154f8fc076d0573ed",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s48",
+        "composition": "asymmetric",
+        "drawMs": 0.19999998807907104
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "broken-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 48,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 48,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 48,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "13fa158f87dc215995ee69d3adb2a054e796a7fa2dbc3354d6479ea374695569"
+        },
+        "artworkId": "c5c786eb6050f97ea0e05dd4823d50c71e7ac0e077e2703d23b50aed840c5349",
+        "collectionId": "a3d8eaf5a9dbcbe1c2ee87a1bf095fe4f6cd47f08dd497d79b76359ea0e30c33",
+        "printArtworkIds": [
+          "109fddf646fe09dd3bd09b3933d0cc7e06f71644ab73ce7c56eb176b06b5b899",
+          "b710964955e8adb5130e2e7afbb1ff537504cea6af944c11324a0a13a5c9b3f6",
+          "d7e076d8bdfc6f367a72ff6ccb1d2a287c3bc948840c59bcfc1fc1c6a9d12091",
+          "c5c786eb6050f97ea0e05dd4823d50c71e7ac0e077e2703d23b50aed840c5349",
+          "bb08ed0177a90cf4d651d1f18ca8fc004d7c6a7137d67d65760ec5bafb14e6a3",
+          "95c4753760407e57c76fc9c664fc0a2d8b6f4fb21204c7a506a428f29a69dece"
+        ]
+      }
+    },
+    "f059db22421e3100ebcfd8cae018c7d3b197cc8b67b53332851b0cf11549d308": {
+      "canvasSha256": "15037c9e6929231d3628b2ed30ab556c938a02e8b33adec5c22453f4e66dc145",
+      "pngSha256": "c06ccb90b5d07d5eec16b2b87b287aee55141487ac26a9100612a4e7bc7fcf57",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s48",
+        "composition": "asymmetric",
+        "drawMs": 0.20000000298023224
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "gesture-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 48,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 48,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 48,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "13fa158f87dc215995ee69d3adb2a054e796a7fa2dbc3354d6479ea374695569"
+        },
+        "artworkId": "f059db22421e3100ebcfd8cae018c7d3b197cc8b67b53332851b0cf11549d308",
+        "collectionId": "e2e498c9bec6b58bebe16bcfaf38b51b056b65801ce1c47b45bed28d5ceba536",
+        "printArtworkIds": [
+          "4d90517d509899e683dcdda8435727f733439fdfa98a284957c28cf217c2adcb",
+          "e1561c0d3960d83a884b5d6bc950ccfbc4fad3484f86f0e4692493d1a6abe8c7",
+          "31d31ef3ecdab17da348b9d21576295fe0c5a3eb57868b293b8d441145430c8c",
+          "f059db22421e3100ebcfd8cae018c7d3b197cc8b67b53332851b0cf11549d308",
+          "f1a972a1f0176a6595a2a908086349c1b74d2bed66420faab0494bc03191ba2b",
+          "608ae435620f3dbdfd572a6d46184d7a5e450836d9c8950231192573fa0b37c1"
+        ]
+      }
+    },
+    "b783f2ce5963af50b87d0c8195d0f35489b0195fae8ab8d6976ab4af3680da5c": {
+      "canvasSha256": "ed5f79defe17eb86c75e98e64a86c6832d255f6a464b8906f59f65f31282c3be",
+      "pngSha256": "309a9038e62d66186d413063d12ddefe16c3e6247a6e02455a8ba61de4376d13",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s48",
+        "composition": "asymmetric",
+        "drawMs": 0.20000000298023224
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "compression-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 48,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 48,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 48,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "13fa158f87dc215995ee69d3adb2a054e796a7fa2dbc3354d6479ea374695569"
+        },
+        "artworkId": "b783f2ce5963af50b87d0c8195d0f35489b0195fae8ab8d6976ab4af3680da5c",
+        "collectionId": "f2f380e7a6f8a4c35eeb764b1534c45e0e5fd814d0ced996d2532271bb85fe0b",
+        "printArtworkIds": [
+          "072d2f8f2feb6a269f00302855209a672d815ecfed95d3a508df7edade2159f7",
+          "9f3410235cb4f3ebd677df3f153798e3ee451699c88a8417c10c6015f6d2d1b4",
+          "a747b960f616fda6fe73a4c71426dae2e8356e5994c335d644e246957fb1fd99",
+          "b783f2ce5963af50b87d0c8195d0f35489b0195fae8ab8d6976ab4af3680da5c",
+          "d09c244cab62c7df2740749aac0de90f53b5111ea1a783fc9b3178cb37585943",
+          "dcafab660cfa12939d0fe39d9fe98242fe6371c7b1472a100224dcb8d91ba2ca"
+        ]
+      }
+    },
+    "09e198b74e5d6c33d224e15d0b5411a765a812d2c2467584977fd121e04df37a": {
+      "canvasSha256": "d12454f30f534fcf4e9edcd43ce0b73238f881f22736f1fc9495fbd1ce494480",
+      "pngSha256": "2bb16412a7eef01048ccfa14e99c058d6ce650857a931466775b1b5ce488510e",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s48",
+        "composition": "asymmetric",
+        "drawMs": 0.10000000894069672
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "seam-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 48,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 48,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 48,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "13fa158f87dc215995ee69d3adb2a054e796a7fa2dbc3354d6479ea374695569"
+        },
+        "artworkId": "09e198b74e5d6c33d224e15d0b5411a765a812d2c2467584977fd121e04df37a",
+        "collectionId": "cbf6a6160cc938813cbcea40fb9ca92adb68b3df075726abf84a8f98e3830763",
+        "printArtworkIds": [
+          "4d00ea89dbd3e3c1752abcfb462606ce565fc88f570f7510cbd2c589af21404f",
+          "8675e192794ca7666b08435158c7ec0cd82b90d30610b3dc5fb1f7cb143008af",
+          "3af1bfec5c57c65fabb01087c5651b24716934774124b92ec0e215e383b59c9f",
+          "09e198b74e5d6c33d224e15d0b5411a765a812d2c2467584977fd121e04df37a",
+          "776a801e96844189f94546748dfea78e430416977c86c4898e5c6a834611438f",
+          "fb534f7b33d3a0fff52e8d4448ef83b92c5e0cc04c7dd037f59938ac464f780f"
+        ]
+      }
+    },
+    "0764d32755e5c043a3e35f12d1f2c54bba2371ba99081b5acf1a90c32ee9694e": {
+      "canvasSha256": "040ecfc23fd8e121d28747c338f8a10b7dc7c29be1e4204f0fb5c19bb8b9e696",
+      "pngSha256": "2acc916cb31d45b868503319c3ca04f91f1e5083d77e4d06f07aa1a2021d31aa",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s70",
+        "composition": "strata",
+        "drawMs": 0.09999999403953552
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "radial-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 70,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 70,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 70,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "5d009dd1086b24eae53a7c297f1691236f4e0a20f527ef504eed8a3e5efc6164"
+        },
+        "artworkId": "0764d32755e5c043a3e35f12d1f2c54bba2371ba99081b5acf1a90c32ee9694e",
+        "collectionId": "451f2af2cade25ec911d957a2d191ad621d8e20238ed844ead1c9f72e9797715",
+        "printArtworkIds": [
+          "5cda8b1fef1d8f979209d70731fe74d4a1ece74abe4fb7609c3246817250219e",
+          "91ab45f88d6b2b69c0f7e61a36037a06ca38384a68cd51b55871be687383c561",
+          "2364788f53aa722f27ca0dcfff7cf79a1c5f912ceca9f3ca0e09a6ff76709259",
+          "0764d32755e5c043a3e35f12d1f2c54bba2371ba99081b5acf1a90c32ee9694e",
+          "b19099afb14520ea1d7bc8c6dc0b242ae489d7a29dc4a56b2f23712bd537a111",
+          "1aed0fa468a2d9073efd826022cacfaa2d87d2961b8aa1128ac010ca3645f8d6"
+        ]
+      }
+    },
+    "34f139952ec4c42df19c180957f36499517911449f0e2f3bf75707448429f6c8": {
+      "canvasSha256": "9924cf01a82b4da948d337f41388c880a2f56babf88eb581777d0e5cd1b3013b",
+      "pngSha256": "0e153272612b6a70054a5ebd367a5fa43625d3d6ce7651ef2aba240e0fe0b642",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s70",
+        "composition": "strata",
+        "drawMs": 0.30000001192092896
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "broken-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 70,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 70,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 70,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "5d009dd1086b24eae53a7c297f1691236f4e0a20f527ef504eed8a3e5efc6164"
+        },
+        "artworkId": "34f139952ec4c42df19c180957f36499517911449f0e2f3bf75707448429f6c8",
+        "collectionId": "04ed01fc8b45d6c0dd0680f913f51fbffbc3bdb5228df30e19713f070659af40",
+        "printArtworkIds": [
+          "96df6da8ebccc4231d47d80aa707c06403c65e74d267629ff125714f01d00ec6",
+          "0197106a62e49d26831f96e4a3f18133e75a076b5c27b2f7cde52831c642a6e5",
+          "b6a7b62fea717dcaef7227a40b9646d9fe943006c0659041686ed6a527bd6ad9",
+          "34f139952ec4c42df19c180957f36499517911449f0e2f3bf75707448429f6c8",
+          "b9f084902da4439371c828f403145e42962fe9bd32d7a9ffde477e9be73b15d6",
+          "ca4e14bad3e25f96343394f7ac4363e50aee95842a948efe16ef41d98443e157"
+        ]
+      }
+    },
+    "2638d46c5cc4142e01f127e7f1770b20f71dea504b898ac2291c4301826fe9cd": {
+      "canvasSha256": "44f86bad34693ef9ad76fe119c4dd261b5915a4d178a5be39df7153cfb5f5786",
+      "pngSha256": "99af5a26764271e08de9d0f7f0acb1e8c49d2132120142021d5f92ca8b40bd7a",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s70",
+        "composition": "strata",
+        "drawMs": 0.20000000298023224
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "gesture-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 70,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 70,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 70,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "5d009dd1086b24eae53a7c297f1691236f4e0a20f527ef504eed8a3e5efc6164"
+        },
+        "artworkId": "2638d46c5cc4142e01f127e7f1770b20f71dea504b898ac2291c4301826fe9cd",
+        "collectionId": "18471b3aaebc5f8b03d93980827dc951949259b77303163b2b09a5b88a8c9df6",
+        "printArtworkIds": [
+          "3a89261554cafdc6fa0ae452dfcf65bc059862183d345b1d369fe49d000b4337",
+          "01a759acf84e5644ea46ea1ed5656dbbc11a8fa67dccd74e820b59b7aecc18a8",
+          "9dada9dbb274f978ad20cde1ee524052cf851fc6bae4545194264349346f9e8e",
+          "2638d46c5cc4142e01f127e7f1770b20f71dea504b898ac2291c4301826fe9cd",
+          "6245b1ff3ba5d2d08dc119b8129021bdb129a4894ab86aca0a48b7d7ec1cdea9",
+          "00c45feff3bb7b08aaf5d7c7a001751123f8e5f7f608e4a8295896b809554230"
+        ]
+      }
+    },
+    "f7a0f9125c41a3435fb1d1f1366edbfec65a2e73db2b37ebf4e21f465abde1cb": {
+      "canvasSha256": "609084c575192a858b62224fe0c2111f19e61699960fbe51a5ede3709cde7a47",
+      "pngSha256": "9134f9c898a1113c4edd5c34fcd392ba33fc4ef84344f2beff5f760251bc2f02",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s70",
+        "composition": "strata",
+        "drawMs": 0.20000000298023224
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "compression-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 70,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 70,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 70,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "5d009dd1086b24eae53a7c297f1691236f4e0a20f527ef504eed8a3e5efc6164"
+        },
+        "artworkId": "f7a0f9125c41a3435fb1d1f1366edbfec65a2e73db2b37ebf4e21f465abde1cb",
+        "collectionId": "9a6d9341a3970cf0dafb4657668fcbd99650342b50b7807a0eae2fcc31c39d64",
+        "printArtworkIds": [
+          "4df858e1a91f1f5af5ea6b99545d677eec5794517d4ffc1dddc275d1ae41ba12",
+          "0f9dc6512d21f8bcdbaee69a289fb4b809d439ec5273679af9457a5b8c516c9f",
+          "bcf0472e84d9a278e97c345f8eab492a919c2af64f42c45d0e08f6ea9585d0ca",
+          "f7a0f9125c41a3435fb1d1f1366edbfec65a2e73db2b37ebf4e21f465abde1cb",
+          "bef415e3fe4c93aa6285b177cf1fffbb1946bdfb92684b0bf12ef6d800d25184",
+          "6dc82ed146fb8546edd71bbf83dc834ea326dfe15893451dc2986f14cf2a46d5"
+        ]
+      }
+    },
+    "3c3bec1e5d6cc614848c16d7c317d202e13860c3731b187251a145a525cd4aad": {
+      "canvasSha256": "c7d1e52158ef3e12437ff8a5cc7722d716bab1cea3e564d9b158ed46fe2e1ea5",
+      "pngSha256": "cb1581d5263bff9b9680fb70c59a5719caf45a73c38e955db7ae8de892717d74",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s70",
+        "composition": "strata",
+        "drawMs": 0.20000000298023224
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "seam-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 70,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 70,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 70,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "5d009dd1086b24eae53a7c297f1691236f4e0a20f527ef504eed8a3e5efc6164"
+        },
+        "artworkId": "3c3bec1e5d6cc614848c16d7c317d202e13860c3731b187251a145a525cd4aad",
+        "collectionId": "ded82ec77088b8cf02ae6eb3d01c47a0e886ce9359b5ab48c63bf9bf19685b99",
+        "printArtworkIds": [
+          "74ab6d548a6c0db902c9d1ff8c2fe488e5d8ad376b53fc4fc9f96e406ff9451d",
+          "81191ccfa82bc5b214719754492acc51191980bfb8c34ca06a50e10c62697b5c",
+          "be86a4bacdd4766198fe14e93dbad1ccdfa8647210a2023f3c8446220b95d9c1",
+          "3c3bec1e5d6cc614848c16d7c317d202e13860c3731b187251a145a525cd4aad",
+          "c266d3c415da1528449d2248ac15d91311f72921fbc10147e963a8a60d5ca4aa",
+          "912cf428fdc2ff107ad85c0add0d4bf388009c96725163a8e9a923df31293c7c"
+        ]
+      }
+    },
+    "0b6edd94f8578a54b34a8823e18123f10f11910f2b29e955dd4b2fd4f07482f1": {
+      "canvasSha256": "de0eb9fd9cb7b2ee56706d49c165687269197e057c637c6f590b9f2a8ba36f63",
+      "pngSha256": "27e2cde05a396affe17415482f4cce9fd9b4b401d7f57dc96812a9791b595a9f",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s101",
+        "composition": "streams",
+        "drawMs": 0.09999999403953552
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "radial-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 101,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 101,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 101,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "0628fa1b8483c4cebffded93b9c132a6a4fd57c74719da87444107e6855e31dc"
+        },
+        "artworkId": "0b6edd94f8578a54b34a8823e18123f10f11910f2b29e955dd4b2fd4f07482f1",
+        "collectionId": "fba802cebbe0fe65f346086f7891433a071b4f13250ed85b814b87e2f085fa91",
+        "printArtworkIds": [
+          "0e9af25a15075d88c3389f2086c6b2d6304647303b36db8344764ca2fbb1bbd2",
+          "98316f0b2a4ec06427b74a1a76e46d5983a37389cee01d11fccf789822e594ac",
+          "5c9506b01f1d00d3f3ebfc0bccd74932b91830daf14f8c445d7e0981cb0f060e",
+          "0b6edd94f8578a54b34a8823e18123f10f11910f2b29e955dd4b2fd4f07482f1",
+          "742c73bcb1a0c1d3e5d2c00368232211ab1e9f4f83ee0119d9008ddc31e0e966",
+          "f1f8618d44a042d93f15cf3a0cf47e58c0ebae1b22f950388d094e6be371f5d0"
+        ]
+      }
+    },
+    "e0e9b1dca9d56064ab92774d8fd34e213c60c772c9c8fba6ec638a833789ef77": {
+      "canvasSha256": "5dc2074dc621e0fdf3a8b35366d96c56a6749293c9280697ffdca308dc124228",
+      "pngSha256": "335af0c3d434ca416fd137912b506a70668d566e4da5d9005b956b746861c715",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s101",
+        "composition": "streams",
+        "drawMs": 0.20000000298023224
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "broken-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 101,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 101,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 101,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "0628fa1b8483c4cebffded93b9c132a6a4fd57c74719da87444107e6855e31dc"
+        },
+        "artworkId": "e0e9b1dca9d56064ab92774d8fd34e213c60c772c9c8fba6ec638a833789ef77",
+        "collectionId": "29ced3d49b9c82d3007020f87e609888c5b02c75997062719826013c7e54ee33",
+        "printArtworkIds": [
+          "a1d423cd3591d351b9bd9f76ca08af352dc62a37ec14de3c769bba00820113ff",
+          "c9c180382bbcdc01a2468864d1387917601f7d054336285a19d3385a6f515968",
+          "c1aa90ba8e29d7799ed30aab7e574d633ed965fe89183734454943213ef3d65f",
+          "e0e9b1dca9d56064ab92774d8fd34e213c60c772c9c8fba6ec638a833789ef77",
+          "20634ec653d6da90ba7f640f6a5f8faad021d19693fd1449dc77895fcf8149ff",
+          "a14a3583280aaf812529857473f243acac7405944ebc2921a9b227a77ef5c37c"
+        ]
+      }
+    },
+    "4dc48eae6c045910ed47ec5648c052ee32b8f28c629dd11198a54ad109db2a95": {
+      "canvasSha256": "8a0a39065583057575c4a16e4fe1edf5588cea15c8f4d6f9e99fb6032deb77ea",
+      "pngSha256": "18368a5ceb6c95662e13795864171209cb00e8b07edf01119098784af982270a",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s101",
+        "composition": "streams",
+        "drawMs": 0.09999999403953552
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "gesture-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 101,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 101,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 101,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "0628fa1b8483c4cebffded93b9c132a6a4fd57c74719da87444107e6855e31dc"
+        },
+        "artworkId": "4dc48eae6c045910ed47ec5648c052ee32b8f28c629dd11198a54ad109db2a95",
+        "collectionId": "91ee585e7b35122022991ac674a8879a2d6179351827969df3492a1e2cb8dfac",
+        "printArtworkIds": [
+          "abde3404007599111279220be0f938799cb837f47f5cfabbe0bbe5214e68ecf1",
+          "5e964f06321d2aac9f5fed38848c1d97f4ea74a6a74ba424156ed390f7454747",
+          "e70d30b0217cd26c72c4c69cb89d176ee6bccf5f4e20a881b4400befd10242ea",
+          "4dc48eae6c045910ed47ec5648c052ee32b8f28c629dd11198a54ad109db2a95",
+          "5980f502c997db152a332203e93b1edb7195653b6115cf9fb4eb46cb2144371d",
+          "742526db0ab381c83920e3788e83dcecd579952aba8da4b59b1f2a5db5cbc54d"
+        ]
+      }
+    },
+    "045600a8f203435e18e817a8ff40cad611c559c18cc6550fc3062c99293a52e1": {
+      "canvasSha256": "d797ab4104e61896a9afb48778c3eb09fb88e04b9d0cc2ea1c9714196db39fc3",
+      "pngSha256": "e84f850acc1a873fcc1571bd112ccc33c7dabd0d4a08e67b37a398e7c79fa2d7",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s101",
+        "composition": "streams",
+        "drawMs": 0.10000000894069672
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "compression-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 101,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 101,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 101,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "0628fa1b8483c4cebffded93b9c132a6a4fd57c74719da87444107e6855e31dc"
+        },
+        "artworkId": "045600a8f203435e18e817a8ff40cad611c559c18cc6550fc3062c99293a52e1",
+        "collectionId": "a7e3b8e75d45fcd626a006584eb986ff90d20bc3e192c6906d18d2f27ff96fd1",
+        "printArtworkIds": [
+          "2e57ebf80569f8bc9862a607055c5fe1413d676c479efc1252531bd123b3c22b",
+          "79cb1a0f0a15000bad3f9ca6cee48b4f38121d304a65ea3d4ab942f0fca0e7c8",
+          "16323f14bf8fa1c4fb988b0bf0647b2f551047448c03aaa434218f1d414236cf",
+          "045600a8f203435e18e817a8ff40cad611c559c18cc6550fc3062c99293a52e1",
+          "c05d486d24724fab4a812ae05a11e75e12e61686433eef2164da7b88807d85cf",
+          "706e70cb17aacaca3fa6acde4af064c5340ca778bb5a1879123fd6bdcbddce16"
+        ]
+      }
+    },
+    "1c069ef2d3a33a89ffd26bed88af4a1a17837b2a290b7eae1f00e5c53ab57470": {
+      "canvasSha256": "a2121fea696352d54f533f3eb20efc4ce33cd82cc26938b4872e4864d1aafb9d",
+      "pngSha256": "4d2f88b8709de7b94e0d312984a193dcfe7e2e6cec2a55f0d6e4617af6032a89",
+      "details": {
+        "gpuRenderer": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+        "harmony": "gen-s101",
+        "composition": "streams",
+        "drawMs": 0.29999999701976776
+      },
+      "record": {
+        "rendererVersion": "050-v1",
+        "config": {
+          "spiral": "seam-050",
+          "spiralStrength": "balanced",
+          "spiralVoid": "reduced",
+          "spiralPull": "moderate",
+          "spiralDepth": "shallow",
+          "horizonSize": "medium",
+          "horizonPosition": "seeded",
+          "compression": "balanced",
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 101,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "moments": [
+          0,
+          0.14,
+          0.22,
+          0.52,
+          0.81,
+          1
+        ],
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 101,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 101,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "0628fa1b8483c4cebffded93b9c132a6a4fd57c74719da87444107e6855e31dc"
+        },
+        "artworkId": "1c069ef2d3a33a89ffd26bed88af4a1a17837b2a290b7eae1f00e5c53ab57470",
+        "collectionId": "df74eab8609a43ffd36cf565af8308a949f58e49a412c9e2f1c0dbfccbbb2b74",
+        "printArtworkIds": [
+          "f0099cb94898883f9484ce1fc4c2d943e9ef29ab26e0dedeb55fa86cf2fdcd06",
+          "2728667aba3f0e10acf1e7ac213200dac0c3940fbd161e60b624f265815ba44a",
+          "b5776c8834647ad344ea931f9261c20aa928232ba71c729d0a2cd4ec24cd0cca",
+          "1c069ef2d3a33a89ffd26bed88af4a1a17837b2a290b7eae1f00e5c53ab57470",
+          "c853f7e517e6703aef2a53b224d826062db2e35e02eea5d0dd4aa6232b466728",
+          "49e1ecb44ed01f1193de2a34e45f8be26adc4f170fa73419e3c0ef3cf105744a"
+        ]
+      }
+    }
+  },
+  "checks": [],
+  "errors": [],
+  "rendererSourceSha256": "fbeb829b571ac4a5fa0aa9ecdda70f884e9beadca08b225f4723eb5c40494ac3"
+}

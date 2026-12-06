@@ -1,0 +1,73 @@
+{
+  "rendererVersion": "050-v1",
+  "config": {
+    "spiral": "compression-050",
+    "spiralStrength": "balanced",
+    "spiralVoid": "reduced",
+    "spiralPull": "moderate",
+    "spiralDepth": "shallow",
+    "horizonSize": "medium",
+    "horizonPosition": "seeded",
+    "compression": "balanced",
+    "time": 0.52,
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 1,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1,
+    "seed": 172,
+    "composition": "auto",
+    "harmony": "auto"
+  },
+  "moments": [
+    0,
+    0.14,
+    0.22,
+    0.52,
+    0.81,
+    1
+  ],
+  "genesis": {
+    "schemaVersion": 1,
+    "derivationVersion": "genesis-sha256-v1",
+    "mode": "Manual",
+    "derivedSeed": 172,
+    "initialConfig": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 172,
+      "composition": "auto",
+      "harmony": "auto"
+    },
+    "rendererVersion": "039",
+    "originId": "35c66fff3ea6b0bb0f8459cbeb9eb5e784da15e95894cf67e2a96791d4fff905"
+  },
+  "artworkId": "5d489d1d3cb13dd6971c75dc6ffc40a0f4877116a0fa1f5d992ba938bd37d60d",
+  "collectionId": "f3d3a6f2b028ce77c6dd8ff99e727b3cf15035b4866f0579f768ba00359102d4",
+  "printArtworkIds": [
+    "ae472e005f429d925aa6c19a22568644576cc54c549cb3da44940fa8ee191abf",
+    "4d64c10bd4f3f6aa8b3e941da96645e2fd5accc1a181888d2d868147b8736196",
+    "12cb05e48156037b3abd3e49cc83db10c34b4e3116844bda9078904b19135011",
+    "5d489d1d3cb13dd6971c75dc6ffc40a0f4877116a0fa1f5d992ba938bd37d60d",
+    "e353a1061a181c3f758fb8526ff68d995889b88f57a9d3269b01a0ecc3f07d0c",
+    "55b852412f3bf73ad97618cdf913889e71f83b45a86c6d9a137d908f8262fe7f"
+  ]
+}

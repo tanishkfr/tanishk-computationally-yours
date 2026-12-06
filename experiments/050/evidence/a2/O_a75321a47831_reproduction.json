@@ -1,0 +1,73 @@
+{
+  "rendererVersion": "050-v1",
+  "config": {
+    "spiral": "seam-050",
+    "spiralStrength": "balanced",
+    "spiralVoid": "reduced",
+    "spiralPull": "moderate",
+    "spiralDepth": "shallow",
+    "horizonSize": "medium",
+    "horizonPosition": "seeded",
+    "compression": "balanced",
+    "seed": 132,
+    "time": 0.52,
+    "composition": "auto",
+    "harmony": "auto",
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 1,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1
+  },
+  "moments": [
+    0,
+    0.14,
+    0.22,
+    0.52,
+    0.81,
+    1
+  ],
+  "genesis": {
+    "schemaVersion": 1,
+    "derivationVersion": "genesis-sha256-v1",
+    "mode": "Manual",
+    "derivedSeed": 132,
+    "initialConfig": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 132,
+      "composition": "auto",
+      "harmony": "auto"
+    },
+    "rendererVersion": "039",
+    "originId": "f7a2b20757d3fcda6f2f8ef46a03191513d454eec01888f226e312c7a26e6b7e"
+  },
+  "artworkId": "a75321a4783110b001f65a99f705004389e19973969b9221430e197255f8c3bb",
+  "collectionId": "6badddb9f813b50c13350474a0276f026e31773125e629a98a31f5ee166e61fb",
+  "printArtworkIds": [
+    "199d28d39521d3e97726519daccc82333d0c22cef872da5a7012f440b42f8c7f",
+    "e6b3d94d2bf25e0764dcc74b62e1b0d4d5c49f9cce138c3c4ead428ef571b9d3",
+    "dbfde7bd5068628176865cfde88c53453d878051fc177157df64cde767acb6ce",
+    "a75321a4783110b001f65a99f705004389e19973969b9221430e197255f8c3bb",
+    "3076403f9f9483354617e432b8adf4383ef62957b45e02caa4575329f8a2166d",
+    "77da2f282f7372e8673d0340f70c808c2437109add976b87c17dab47d249b75c"
+  ]
+}

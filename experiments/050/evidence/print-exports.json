@@ -1,0 +1,322 @@
+[
+  {
+    "title": "Vermilion Plume",
+    "slug": "vermilion-plume",
+    "row": "treatments",
+    "index": 0,
+    "variant": 2,
+    "master": true,
+    "description": "Layered red folds enter a high opening between cobalt and gold.",
+    "details": [
+      [
+        0.46,
+        0.39
+      ],
+      [
+        0.36,
+        0.63
+      ],
+      [
+        0.78,
+        0.17
+      ]
+    ],
+    "id": "a52df8b5ec6538417811557306ee43c3749b51445823b1492272247e40643000",
+    "artworkId": "a52df8b5ec6538417811557306ee43c3749b51445823b1492272247e40643000",
+    "record": "evidence/records/vermilion-plume.json",
+    "print": {
+      "file": "evidence/a2/O_a52df8b5ec65_seed-305572_t-0.52_4961x7016.png",
+      "bytes": 34702915,
+      "sha256": "cdc8e8089549eb1fd0a1787387c2cfc286482417bc9fa33be67a3cc45f3474fb"
+    },
+    "centre": [
+      2608,
+      2283
+    ],
+    "edgeOffset": 230,
+    "join": [
+      1920,
+      2944,
+      256,
+      256
+    ],
+    "resolution": [
+      4961,
+      7016
+    ],
+    "ppi": 300,
+    "profile": "sRGB",
+    "opaque": true,
+    "joinDifference": {
+      "maxChannelDifference": 0,
+      "meanChannelDifference": 0.0
+    },
+    "nativeCropCentres": {
+      "Edge of the opening": [
+        2810,
+        2283
+      ],
+      "Inner material": [
+        2282,
+        2736
+      ],
+      "Middle pigments": [
+        1786,
+        4420
+      ],
+      "Outer surface": [
+        3870,
+        1193
+      ]
+    }
+  },
+  {
+    "title": "Seed 132",
+    "slug": "seed-132",
+    "row": "alternates",
+    "index": 2,
+    "variant": 5,
+    "master": true,
+    "description": "A diagonal magenta seam turns red as it enters the opening between teal and yellow.",
+    "details": [
+      [
+        0.38,
+        0.58
+      ],
+      [
+        0.19,
+        0.38
+      ],
+      [
+        0.69,
+        0.25
+      ]
+    ],
+    "id": "a75321a4783110b001f65a99f705004389e19973969b9221430e197255f8c3bb",
+    "artworkId": "a75321a4783110b001f65a99f705004389e19973969b9221430e197255f8c3bb",
+    "record": "evidence/records/seed-132.json",
+    "print": {
+      "file": "evidence/a2/O_a75321a47831_seed-132_t-0.52_4961x7016.png",
+      "bytes": 31217211,
+      "sha256": "0b1cf2d332da91e99c5624d9dd4c30abaad84cbb21fac7bc89fc2db05a09d964"
+    },
+    "centre": [
+      1470,
+      3656
+    ],
+    "edgeOffset": 171,
+    "join": [
+      1920,
+      2944,
+      256,
+      256
+    ],
+    "resolution": [
+      4961,
+      7016
+    ],
+    "ppi": 300,
+    "profile": "sRGB",
+    "opaque": true,
+    "joinDifference": {
+      "maxChannelDifference": 0,
+      "meanChannelDifference": 0.0
+    },
+    "nativeCropCentres": {
+      "Edge of the opening": [
+        1620,
+        3656
+      ],
+      "Inner material": [
+        1885,
+        4069
+      ],
+      "Middle pigments": [
+        943,
+        2666
+      ],
+      "Outer surface": [
+        3423,
+        1754
+      ]
+    }
+  },
+  {
+    "title": "Seed 160",
+    "slug": "seed-160",
+    "row": "automatic",
+    "index": 39,
+    "variant": 0,
+    "master": true,
+    "description": "A fine indigo arc and a small yellow deposit interrupt an expansive magenta surface.",
+    "details": [
+      [
+        0.64,
+        0.62
+      ],
+      [
+        0.54,
+        0.78
+      ],
+      [
+        0.28,
+        0.33
+      ]
+    ],
+    "id": "ab3c5139d6c5d2f710a8a970b9e9525c2f6ef5b03873aa368e157ab8f76ca2ef",
+    "artworkId": "ab3c5139d6c5d2f710a8a970b9e9525c2f6ef5b03873aa368e157ab8f76ca2ef",
+    "record": "evidence/records/seed-160.json",
+    "print": {
+      "file": "evidence/a2/O_ab3c5139d6c5_seed-160_t-0.52_4961x7016.png",
+      "bytes": 38576349,
+      "sha256": "4bfe09b0a8d73ddeed1c88a59400c0245d0b6ebc69874b4f4083b0af5bbd464a"
+    },
+    "centre": [
+      3056,
+      4918
+    ],
+    "edgeOffset": 213,
+    "join": [
+      1920,
+      2944,
+      256,
+      256
+    ],
+    "resolution": [
+      4961,
+      7016
+    ],
+    "ppi": 300,
+    "profile": "sRGB",
+    "opaque": true,
+    "joinDifference": {
+      "maxChannelDifference": 0,
+      "meanChannelDifference": 0.0
+    },
+    "nativeCropCentres": {
+      "Edge of the opening": [
+        3243,
+        4918
+      ],
+      "Inner material": [
+        3175,
+        4350
+      ],
+      "Middle pigments": [
+        2679,
+        5472
+      ],
+      "Outer surface": [
+        1389,
+        2315
+      ]
+    }
+  },
+  {
+    "title": "Seed 172",
+    "slug": "seed-172",
+    "row": "alternates",
+    "index": 10,
+    "variant": 3,
+    "master": true,
+    "description": "A blue current tightens into the opening and leaves a wide field of green around it.",
+    "details": [
+      [
+        0.55,
+        0.39
+      ],
+      [
+        0.75,
+        0.67
+      ],
+      [
+        0.26,
+        0.4
+      ]
+    ],
+    "id": "5d489d1d3cb13dd6971c75dc6ffc40a0f4877116a0fa1f5d992ba938bd37d60d",
+    "artworkId": "5d489d1d3cb13dd6971c75dc6ffc40a0f4877116a0fa1f5d992ba938bd37d60d",
+    "record": "evidence/records/seed-172.json",
+    "print": {
+      "file": "evidence/a2/O_5d489d1d3cb1_seed-172_t-0.52_4961x7016.png",
+      "bytes": 34011618,
+      "sha256": "80f755160eb534e4451d748b5d3f3291170b3abd506c0d4416d05f4b859c3efa"
+    },
+    "centre": [
+      3285,
+      1957
+    ],
+    "edgeOffset": 160,
+    "join": [
+      1920,
+      2944,
+      256,
+      256
+    ],
+    "resolution": [
+      4961,
+      7016
+    ],
+    "ppi": 300,
+    "profile": "sRGB",
+    "opaque": true,
+    "joinDifference": {
+      "maxChannelDifference": 0,
+      "meanChannelDifference": 0.0
+    },
+    "nativeCropCentres": {
+      "Edge of the opening": [
+        3426,
+        1957
+      ],
+      "Inner material": [
+        2729,
+        2736
+      ],
+      "Middle pigments": [
+        3721,
+        4701
+      ],
+      "Outer surface": [
+        1290,
+        2806
+      ]
+    }
+  },
+  {
+    "title": "Orange Descent",
+    "slug": "orange-descent",
+    "row": "treatments",
+    "index": 2,
+    "variant": 5,
+    "master": false,
+    "description": "Gold rides the boundary between a large ochre field and a wedge of cobalt.",
+    "id": "f562ac67239872744f81fd35c501d908521e7123bd3650442a9b86ed1a867223",
+    "artworkId": "f562ac67239872744f81fd35c501d908521e7123bd3650442a9b86ed1a867223",
+    "record": "evidence/records/orange-descent.json"
+  },
+  {
+    "title": "Moment 39236",
+    "slug": "moment-39236",
+    "row": "genesis",
+    "index": 2,
+    "variant": 1,
+    "master": false,
+    "description": "Broken yellow flashes and a pink bank cross the blue at different angles.",
+    "id": "ac1af3e9fda9e23f6b5bb92819e9a7fc54d5730209889e944a2854e2d2e3ce59",
+    "artworkId": "ac1af3e9fda9e23f6b5bb92819e9a7fc54d5730209889e944a2854e2d2e3ce59",
+    "record": "evidence/records/moment-39236.json"
+  },
+  {
+    "title": "Seed 162",
+    "slug": "seed-162",
+    "row": "alternates",
+    "index": 8,
+    "variant": 4,
+    "master": false,
+    "description": "A granular pink current narrows into black above a quiet green field.",
+    "id": "26c33d7f413d013a497ff862b0bac576ebba8c9d5e088859b4a38343b9d01ed1",
+    "artworkId": "26c33d7f413d013a497ff862b0bac576ebba8c9d5e088859b4a38343b9d01ed1",
+    "record": "evidence/records/seed-162.json"
+  }
+]

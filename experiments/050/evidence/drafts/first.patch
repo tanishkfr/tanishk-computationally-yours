@@ -1,0 +1,71 @@
+--- a/experiments/050/collapse.js
++++ b/experiments/050/collapse.js
+@@ -8,6 +8,5 @@
+-  'radial-050':      [0.74, 0.22, 0.19, 0.05, 0.94, 1.05],
+-  'broken-050':      [2.05, 1.12, 0.83, 0.25, 1.00, 0.90],
+-  'gesture-050':     [0.87, 0.62, 1.32, 0.72, 0.84, 0.94],
+-  'compression-050': [1.89, 0.32, 0.28, 0.10, 2.02, 0.88],
+-  'synthesis-050':   [1.24, 0.82, 0.98, 0.89, 1.26, 0.90],
+-  'seam-050':        [0.65, 0.49, 0.63, 1.46, 0.80, 0.82],
++  'radial-050':      [0.94, 0.36, 0.30, 0.12, 1.00, 1.00],
++  'broken-050':      [1.93, 0.87, 0.64, 0.25, 1.00, 0.89],
++  'gesture-050':     [0.59, 0.61, 1.25, 0.72, 0.82, 0.94],
++  'compression-050': [1.74, 0.53, 0.38, 0.14, 1.61, 0.88],
++  'seam-050':        [0.51, 0.42, 0.58, 1.56, 0.80, 0.79],
+@@ -56,4 +54,0 @@
+-    if (config.spiral === 'compression-050' && !outer) {
+-      shapes[index + 1] = 1.02 + 0.29 * (i - source.bankCount) + range(-0.18, 0.28);
+-      shapes[index + 2] *= 0.86;
+-    }
+@@ -115,6 +110,2 @@
+-  float shedding = smoothstep(0.08, 0.74, end);
+-  float transportAngle = relative + uMovement.x * end * (0.43 + 0.25 * near);
+-  float lanes = cos(transportAngle - 0.69) + 0.53 * cos(transportAngle * 3.0 + phase);
+-  float speed = (0.88 + 0.24 * cos(relative) + shedding * 0.22 * lanes) * pull;
+-  float contraction = mix(0.85, 1.0, gather) +
+-    4.55 * speed * end * end / max(0.055, 1.0 - end);
++  float speed = (0.82 + 0.24 * cos(relative) + 0.13 * cos(2.0 * relative + phase)) * pull;
++  float contraction = 1.0 + 4.2 * speed * end * end / max(0.075, 1.0 - end);
+@@ -122,6 +113,2 @@
+-  float extent = 571.0 + 142.0 * cos(transportAngle - 0.7) +
+-    104.0 * cos(transportAngle * 2.0 + phase) + 73.0 * sin(transportAngle * 3.0 - phase);
+-  vec2 grainOrigin = uSink + rotatePaper(offset, transportAngle - relative) * min(contraction, 8.0);
+-  float tear = field2(grainOrigin * 0.14, uSeed + 671);
+-  float fragments = (162.0 * tear + 31.0 * weather + 16.0 * sediment) * shedding;
+-  extent = mix(790.0, extent, smoothstep(0.0, 0.25, end));
++  float extent = 585.0 + 123.0 * cos(relative - 0.7) + 74.0 * cos(2.0 * relative + phase);
++  float fragments = 36.0 * weather + 18.0 * sediment;
+@@ -148 +135 @@
+-  vec2 gesture = rotatePaper(offset, -uGesture.x + turn * (0.16 * near + 0.23 * end)) * contraction;
++  vec2 gesture = rotatePaper(offset, -uGesture.x + turn * 0.16 * near);
+@@ -160,3 +147 @@
+-    float fork = smoothstep(0.69, 1.15, uMovement.y) * sin(index * 2.27 + phase) *
+-      (0.66 * tanh(advance) + 0.35 * sin(relative - advance * 1.22));
+-    float lane = wrapPhase(arc - shape.x + fork + flex * (0.32 + uMovement.y * 0.31));
++    float lane = wrapPhase(arc - shape.x + flex * (0.36 + uMovement.y * 0.29));
+@@ -166 +150,0 @@
+-    float quiet = smoothstep(0.52, 1.28, uMovement.z) * press;
+@@ -177,2 +161 @@
+-      float allowance = mix(0.0, 0.13, quiet) * (0.39 + 0.61 * sin(phase + index * 1.9) * sin(phase + index * 1.9));
+-      score = (deposit < 3 ? 0.68 : 0.55 - allowance) - length(vec2(across, along)) * 0.55 + weather * 0.10;
++      score = (deposit < 3 ? 0.68 : 0.55) - length(vec2(across, along)) * 0.55 + weather * 0.10;
+@@ -180,11 +163,5 @@
+-        float side = deposit == 0 ? -0.12 : 0.075;
+-        float direction = sin(phase) > 0.0 ? 1.0 : -1.0;
+-        float feed = alongPage * direction;
+-        float flank = deposit == 0 ? feed : -feed;
+-        float taper = mix(0.47, 1.85, smoothstep(-0.17, 0.89, flank));
+-        float driftSide = side * (0.34 + abs(alongPage)) + 0.086 * sin(alongPage * 3.8 + index + phase);
+-        float ridge = (cross - driftSide) / ((0.085 * uGesture.w + 0.12 * abs(alongPage)) * taper);
+-        float lengthwise = (flank - (deposit == 0 ? 0.82 : 0.40)) * (deposit == 0 ? 0.23 : 0.56);
+-        float breakOff = smoothstep(0.10, 0.80, -flank + weather * 0.51) * 0.27;
+-        float cut = 0.72 - length(vec2(ridge, lengthwise)) * 0.59 + 0.17 * weather + 0.09 * sediment - breakOff;
+-        score = mix(score, max(score, cut), clamp(seam * 0.76, 0.0, 1.0));
++        float side = deposit == 0 ? -0.12 : 0.08;
++        float ridge = (cross - side * (1.0 + abs(alongPage))) / (0.095 * uGesture.w + 0.12 * abs(alongPage));
++        float lengthwise = (alongPage - (deposit == 0 ? 0.64 : -0.72)) * 0.26;
++        float cut = 0.74 - length(vec2(ridge, lengthwise)) * 0.59 + 0.15 * weather + 0.08 * sediment;
++        score = mix(score, max(score, cut), clamp(seam * 0.73, 0.0, 1.0));
+@@ -240 +217 @@
+-  float trace = 0.28 * smoothstep(0.31, 0.78, weather + sediment * 0.47)
++  float trace = 0.075 * smoothstep(0.46, 0.82, weather + sediment * 0.47)

@@ -1,0 +1,73 @@
+{
+  "rendererVersion": "050-v1",
+  "config": {
+    "spiral": "synthesis-050",
+    "spiralStrength": "balanced",
+    "spiralVoid": "reduced",
+    "spiralPull": "moderate",
+    "spiralDepth": "shallow",
+    "horizonSize": "medium",
+    "horizonPosition": "seeded",
+    "compression": "balanced",
+    "time": 0.52,
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 1,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1,
+    "seed": 162,
+    "composition": "auto",
+    "harmony": "auto"
+  },
+  "moments": [
+    0,
+    0.14,
+    0.22,
+    0.52,
+    0.81,
+    1
+  ],
+  "genesis": {
+    "schemaVersion": 1,
+    "derivationVersion": "genesis-sha256-v1",
+    "mode": "Manual",
+    "derivedSeed": 162,
+    "initialConfig": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 162,
+      "composition": "auto",
+      "harmony": "auto"
+    },
+    "rendererVersion": "039",
+    "originId": "5eaf12bbf4277c50c5fd088ee0d09a593f2fa56da74112d4810f6978ebd92f91"
+  },
+  "artworkId": "26c33d7f413d013a497ff862b0bac576ebba8c9d5e088859b4a38343b9d01ed1",
+  "collectionId": "ce00a1be5a968fa8b0ff1e9e6a0dff3c2d2ed781b8e49d73c96685f50ca16e49",
+  "printArtworkIds": [
+    "0e134ce59c94ab3a165aa173f9463d0c5cfc558fa3372286b6143aa93b6d71cf",
+    "3329e7450b736bf6902cdf742691197ced01d66c4c5143f4f3308c1ac272c14c",
+    "a7666b05ed293599e6165921225181161173958c50fa1917beb1e5156a081b32",
+    "26c33d7f413d013a497ff862b0bac576ebba8c9d5e088859b4a38343b9d01ed1",
+    "31ae5f66654ed926c250948aa55365789fcf07ecbe4dfd07377f9afb99c63620",
+    "16aaebae51c7a5308ee76e034268146cb8b094f704ae167801d318b8694609cd"
+  ]
+}

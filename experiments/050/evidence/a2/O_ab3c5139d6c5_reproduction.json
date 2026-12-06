@@ -1,0 +1,73 @@
+{
+  "rendererVersion": "050-v1",
+  "config": {
+    "spiral": "gesture-050",
+    "spiralStrength": "balanced",
+    "spiralVoid": "reduced",
+    "spiralPull": "moderate",
+    "spiralDepth": "shallow",
+    "horizonSize": "medium",
+    "horizonPosition": "seeded",
+    "compression": "balanced",
+    "seed": 160,
+    "time": 0.52,
+    "composition": "auto",
+    "harmony": "auto",
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 1,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1
+  },
+  "moments": [
+    0,
+    0.14,
+    0.22,
+    0.52,
+    0.81,
+    1
+  ],
+  "genesis": {
+    "schemaVersion": 1,
+    "derivationVersion": "genesis-sha256-v1",
+    "mode": "Manual",
+    "derivedSeed": 160,
+    "initialConfig": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 160,
+      "composition": "auto",
+      "harmony": "auto"
+    },
+    "rendererVersion": "039",
+    "originId": "5c469f5c3f45cda53b83992d371d0629e2da0f1479bf62e3ebf0f3b3e77241bc"
+  },
+  "artworkId": "ab3c5139d6c5d2f710a8a970b9e9525c2f6ef5b03873aa368e157ab8f76ca2ef",
+  "collectionId": "a4fbba81b1d61e8d3240affec612169603e894b46694476c83eb0089c1846bd9",
+  "printArtworkIds": [
+    "0a0f17599c583e741e3b8154844ffc6344745e6b5bb438994382d9181b5bba6a",
+    "eb739af4597fbc6786efb9e8bedbc1aaae2ce9ef4848c9433ff4d9192c3f3a26",
+    "83655748c44b3538852b83d5d9957a1ee392e938a38dde1f7ddfd45c3b7701ef",
+    "ab3c5139d6c5d2f710a8a970b9e9525c2f6ef5b03873aa368e157ab8f76ca2ef",
+    "25dd2b3a5be415c4a7006baaf40b536a152ec1ef469c5145bf5ffdf66f1ad3ee",
+    "d90faa25352e1991423c6d3e7a4b4d8784aa6c3abcdff99c792a46b24d841362"
+  ]
+}
