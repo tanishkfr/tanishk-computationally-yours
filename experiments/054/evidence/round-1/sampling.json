@@ -1,0 +1,434 @@
+{
+  "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+  "chromium": "159.0.8154.6",
+  "rows": [
+    {
+      "slug": "teal-fault",
+      "raster": [
+        2484,
+        3665,
+        4961,
+        7016
+      ],
+      "size": [
+        384,
+        384
+      ],
+      "sources": [
+        {
+          "file": "experiments/054/work/diagnosis/teal-fault-0.png",
+          "offset": [
+            0,
+            0
+          ],
+          "sha256": "712e94cb40dd22b6cdf227ff368e4b53cf5293809db31045f78be75106de5372"
+        },
+        {
+          "file": "experiments/054/work/diagnosis/teal-fault-1.png",
+          "offset": [
+            -0.25,
+            -0.25
+          ],
+          "sha256": "a86fedd421f1215fbeded109f69d7c4304e07436c3700e9bbb24d39219886e7e"
+        },
+        {
+          "file": "experiments/054/work/diagnosis/teal-fault-2.png",
+          "offset": [
+            0.25,
+            -0.25
+          ],
+          "sha256": "75020ad3cf80ae07fe8434a525afd8c2e7bc484a5f3979f23c2aaf097deaad92"
+        },
+        {
+          "file": "experiments/054/work/diagnosis/teal-fault-3.png",
+          "offset": [
+            -0.25,
+            0.25
+          ],
+          "sha256": "bdbbb737042f16488e207578d550052b979278c26283a5d5e1b2a5ed8980abd0"
+        },
+        {
+          "file": "experiments/054/work/diagnosis/teal-fault-4.png",
+          "offset": [
+            0.25,
+            0.25
+          ],
+          "sha256": "8bfa1d2b4739e91feec8e07d5240ddc11e223613b3077f4398519067958f5cb1"
+        }
+      ],
+      "horizonReplaySha256": "b02fd352289c39e7f1679aef80e0c9b5342cc28d41c6aa3425a911a9a7871f85",
+      "record": {
+        "artworkId": "8685a26e7f6f264775b55cab6691b9c2fe93804fc5a3fc85a07b5618cf221682",
+        "rendererVersion": "053-round3-v1",
+        "config": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 19,
+          "composition": "auto",
+          "harmony": "auto",
+          "study": "C"
+        },
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 19,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 19,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "f7049c89db1908b7e6a2fc008e6020bd10987e5b1c7a0ceff95fad1269241ca6"
+        }
+      },
+      "baselineMasterSha256": "89b1e731807bebf52ada7a3ea453f9d2e5371a7c4a17e30a9a8e39d4a51816f2",
+      "baselinePixelsMatchMaster": true
+    },
+    {
+      "slug": "seed-122",
+      "raster": [
+        2908,
+        4038,
+        4961,
+        7016
+      ],
+      "size": [
+        384,
+        384
+      ],
+      "sources": [
+        {
+          "file": "experiments/054/work/diagnosis/seed-122-0.png",
+          "offset": [
+            0,
+            0
+          ],
+          "sha256": "88ccf51407b4352a6038f8155f9ee836cf0fe97f936b8539637ef63884f68a88"
+        },
+        {
+          "file": "experiments/054/work/diagnosis/seed-122-1.png",
+          "offset": [
+            -0.25,
+            -0.25
+          ],
+          "sha256": "86d922fc7c062a8bc873a9a18b1f528849a8681af81cb4d86fb2ebd51bf709d9"
+        },
+        {
+          "file": "experiments/054/work/diagnosis/seed-122-2.png",
+          "offset": [
+            0.25,
+            -0.25
+          ],
+          "sha256": "6cc2cd5a43969f793d3926f4f8944bc1f6e77157fd3cd905528ad99cdca727d8"
+        },
+        {
+          "file": "experiments/054/work/diagnosis/seed-122-3.png",
+          "offset": [
+            -0.25,
+            0.25
+          ],
+          "sha256": "34b4af89aa5acc0cdd1b53573de37e5c43b0147df5e912a337e00268d0868991"
+        },
+        {
+          "file": "experiments/054/work/diagnosis/seed-122-4.png",
+          "offset": [
+            0.25,
+            0.25
+          ],
+          "sha256": "1295258615f6041ea8f135c522b4b14f789f3e5461c592d3aa65f2d650b7b848"
+        }
+      ],
+      "horizonReplaySha256": "73b960bab2774efa699e7db34c5c2713ca432e3012ff660de736da2a88425670",
+      "record": {
+        "artworkId": "7492de621ace57b1218c606c13b3fa7c3c3226317ce361299e1c814ae9caf200",
+        "rendererVersion": "053-round3-v1",
+        "config": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 122,
+          "composition": "auto",
+          "harmony": "auto",
+          "study": "C"
+        },
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 122,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 122,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "db28c954ff82a2302ad6dbbc62bac997cef2ba8cfc76b074f0309b8ad247da4d"
+        }
+      },
+      "baselineMasterSha256": "2ee1701c532470abff611f20e42245f55259b737783924951ece791f8d7cab9d",
+      "baselinePixelsMatchMaster": true
+    },
+    {
+      "slug": "seed-159",
+      "raster": [
+        3048,
+        5351,
+        4961,
+        7016
+      ],
+      "size": [
+        384,
+        384
+      ],
+      "sources": [
+        {
+          "file": "experiments/054/work/diagnosis/seed-159-0.png",
+          "offset": [
+            0,
+            0
+          ],
+          "sha256": "3fe9d1d348660dacb9787dbc3109535451833412c5f94b11832f5f8a2c42961c"
+        },
+        {
+          "file": "experiments/054/work/diagnosis/seed-159-1.png",
+          "offset": [
+            -0.25,
+            -0.25
+          ],
+          "sha256": "341870ff60f92bcc02be077776b44f1eca9665a4fccfe53dc6550bc4557882ca"
+        },
+        {
+          "file": "experiments/054/work/diagnosis/seed-159-2.png",
+          "offset": [
+            0.25,
+            -0.25
+          ],
+          "sha256": "18514f2f14271321d0f90153349165f71b3e59b982b4571ac82ac6b04a9287b9"
+        },
+        {
+          "file": "experiments/054/work/diagnosis/seed-159-3.png",
+          "offset": [
+            -0.25,
+            0.25
+          ],
+          "sha256": "7ca82fd7b7ac147eecacc36bb451a76853d20d23eb421d677e244cd7ec088088"
+        },
+        {
+          "file": "experiments/054/work/diagnosis/seed-159-4.png",
+          "offset": [
+            0.25,
+            0.25
+          ],
+          "sha256": "d232e8d734f1ce488049f76a5687e7ef16f5445c037e91d255cec2269f08a89e"
+        }
+      ],
+      "horizonReplaySha256": "03d8b0905fc2a5ab6a79031353787891d854cf9f1a35cc44ed0abb38395ddb22",
+      "record": {
+        "artworkId": "c9bbcc9bc3051a4acb39ac89cea31ac0ae2958332888e78bd69500f668909ea0",
+        "rendererVersion": "053-round3-v1",
+        "config": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 159,
+          "composition": "auto",
+          "harmony": "auto",
+          "study": "C"
+        },
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 159,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 159,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "87edb6f93ccbb5de684647937d7dfa91201378a7024e0d82bb10a7e66f92f151"
+        }
+      },
+      "baselineMasterSha256": "9fb90e5594e0729cc7feba21ba78fe03a262a83155e30120dc8d0d9bd76cf168",
+      "baselinePixelsMatchMaster": true
+    },
+    {
+      "slug": "seed-172",
+      "raster": [
+        2003,
+        4153,
+        4961,
+        7016
+      ],
+      "size": [
+        384,
+        384
+      ],
+      "sources": [
+        {
+          "file": "experiments/054/work/diagnosis/seed-172-0.png",
+          "offset": [
+            0,
+            0
+          ],
+          "sha256": "f669bcf43ddf5b073f0b8bec04cfe7bbbddfb668d082b0554122663a13f2cb19"
+        },
+        {
+          "file": "experiments/054/work/diagnosis/seed-172-1.png",
+          "offset": [
+            -0.25,
+            -0.25
+          ],
+          "sha256": "c138956cf2c1312e1b6f94b457f65da2ddc4d085be3a21f8519085d44207b74f"
+        },
+        {
+          "file": "experiments/054/work/diagnosis/seed-172-2.png",
+          "offset": [
+            0.25,
+            -0.25
+          ],
+          "sha256": "886be2f21ea7924521ef7f080bebe659d45a3ce009960f4b30f66a73c3f7f4f3"
+        },
+        {
+          "file": "experiments/054/work/diagnosis/seed-172-3.png",
+          "offset": [
+            -0.25,
+            0.25
+          ],
+          "sha256": "1521fab809cf86e6cbc68e9d2f44f89606b663e0267bb04a986f414fb67243d7"
+        },
+        {
+          "file": "experiments/054/work/diagnosis/seed-172-4.png",
+          "offset": [
+            0.25,
+            0.25
+          ],
+          "sha256": "f1e977437f35b1b7196b08e7c1026d423f9de842d7956f7ecf70c4ff09bb3dc5"
+        }
+      ],
+      "horizonReplaySha256": "ef27a6e9f91edfb03ba05882f2f6740ecd2ca08da4b8c435e29cc55f2daef651",
+      "record": {
+        "artworkId": "eb16d63a8362377492f611f8b6986201d0f0977774e0bf3c42cea9a74a21b714",
+        "rendererVersion": "053-round3-v1",
+        "config": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 172,
+          "composition": "auto",
+          "harmony": "auto",
+          "study": "C"
+        },
+        "genesis": {
+          "schemaVersion": 1,
+          "derivationVersion": "genesis-sha256-v1",
+          "mode": "Manual",
+          "derivedSeed": 172,
+          "initialConfig": {
+            "time": 0.52,
+            "regionScale": 1.08,
+            "dominance": 0.74,
+            "richness": 1,
+            "density": 0.52,
+            "diversity": 0.45,
+            "markScale": 1,
+            "depth": 1,
+            "attraction": 1,
+            "distortion": 1.05,
+            "turbulence": 1,
+            "destruction": 1,
+            "memory": 1,
+            "seed": 172,
+            "composition": "auto",
+            "harmony": "auto"
+          },
+          "rendererVersion": "039",
+          "originId": "35c66fff3ea6b0bb0f8459cbeb9eb5e784da15e95894cf67e2a96791d4fff905"
+        }
+      },
+      "baselineMasterSha256": "540e77707ce375f1aa4c11305389fe02b991272bd4609ea9322cf3f25ae42d2f",
+      "baselinePixelsMatchMaster": true
+    }
+  ]
+}

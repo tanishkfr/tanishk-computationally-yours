@@ -1,0 +1,115 @@
+{
+  "chromium": "159.0.8154.6",
+  "replay": [
+    {
+      "round": 1,
+      "matchingCaptures": 16
+    },
+    {
+      "round": 2,
+      "matchingCaptures": 64
+    },
+    {
+      "round": 3,
+      "matchingCaptures": 48
+    }
+  ],
+  "nativeA2Patches": [
+    {
+      "slug": "teal-fault",
+      "zone": "warm",
+      "baselineMatchesMaster": true,
+      "opaque": true,
+      "overlapMaxChannelDifference": 0,
+      "blackVoidInteriorMatches": null
+    },
+    {
+      "slug": "teal-fault",
+      "zone": "horizon",
+      "baselineMatchesMaster": true,
+      "opaque": true,
+      "overlapMaxChannelDifference": 0,
+      "blackVoidInteriorMatches": true
+    },
+    {
+      "slug": "teal-fault",
+      "zone": "foreground",
+      "baselineMatchesMaster": true,
+      "opaque": true,
+      "overlapMaxChannelDifference": 0,
+      "blackVoidInteriorMatches": null
+    },
+    {
+      "slug": "seed-122",
+      "zone": "warm",
+      "baselineMatchesMaster": true,
+      "opaque": true,
+      "overlapMaxChannelDifference": 0,
+      "blackVoidInteriorMatches": null
+    },
+    {
+      "slug": "seed-122",
+      "zone": "horizon",
+      "baselineMatchesMaster": true,
+      "opaque": true,
+      "overlapMaxChannelDifference": 0,
+      "blackVoidInteriorMatches": true
+    },
+    {
+      "slug": "seed-122",
+      "zone": "foreground",
+      "baselineMatchesMaster": true,
+      "opaque": true,
+      "overlapMaxChannelDifference": 0,
+      "blackVoidInteriorMatches": null
+    },
+    {
+      "slug": "seed-159",
+      "zone": "warm",
+      "baselineMatchesMaster": true,
+      "opaque": true,
+      "overlapMaxChannelDifference": 0,
+      "blackVoidInteriorMatches": null
+    },
+    {
+      "slug": "seed-159",
+      "zone": "horizon",
+      "baselineMatchesMaster": true,
+      "opaque": true,
+      "overlapMaxChannelDifference": 0,
+      "blackVoidInteriorMatches": true
+    },
+    {
+      "slug": "seed-159",
+      "zone": "foreground",
+      "baselineMatchesMaster": true,
+      "opaque": true,
+      "overlapMaxChannelDifference": 0,
+      "blackVoidInteriorMatches": null
+    },
+    {
+      "slug": "seed-172",
+      "zone": "warm",
+      "baselineMatchesMaster": true,
+      "opaque": true,
+      "overlapMaxChannelDifference": 0,
+      "blackVoidInteriorMatches": null
+    },
+    {
+      "slug": "seed-172",
+      "zone": "horizon",
+      "baselineMatchesMaster": true,
+      "opaque": true,
+      "overlapMaxChannelDifference": 0,
+      "blackVoidInteriorMatches": true
+    },
+    {
+      "slug": "seed-172",
+      "zone": "foreground",
+      "baselineMatchesMaster": true,
+      "opaque": true,
+      "overlapMaxChannelDifference": 0,
+      "blackVoidInteriorMatches": null
+    }
+  ]
+}
