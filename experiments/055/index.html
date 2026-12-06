@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>O · Experiment 055 print study</title>
+<script type="module">
+  import { createRenderer as create053 } from '../053/render.js';
+  import { createRenderer as create055 } from './render.js';
+
+  const archived = create053(document.createElement('canvas'));
+  let material;
+  window.render055 = (config, size, raster, mode) => {
+    if (mode) {
+      material ??= create055(document.createElement('canvas'));
+      return material(config, ...size, raster, mode);
+    }
+    return archived(config, ...size, raster, '053-round3-v1');
+  };
+</script>
+</html>

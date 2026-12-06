@@ -1,0 +1,2010 @@
+[
+  {
+    "slug": "teal-fault",
+    "patch": "grid-1-1",
+    "rasterBox": [
+      699,
+      1041,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.09742,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 12,
+        "pixelsChanged": 13032
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "teal-fault",
+    "patch": "grid-1-2",
+    "rasterBox": [
+      2353,
+      1041,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.1063,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 25,
+        "pixelsChanged": 15831
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "teal-fault",
+    "patch": "grid-1-3",
+    "rasterBox": [
+      4006,
+      1041,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.12105,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 5,
+        "pixelsChanged": 18993
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "teal-fault",
+    "patch": "grid-2-1",
+    "rasterBox": [
+      699,
+      3380,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.17613,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 25,
+        "pixelsChanged": 23850
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "teal-fault",
+    "patch": "grid-2-2",
+    "rasterBox": [
+      2353,
+      3380,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.50071,
+        "p95PixelMaxRgbSteps": 4.0,
+        "maximumRgbSteps": 49,
+        "pixelsChanged": 26398
+      },
+      "B": {
+        "meanRgbSteps": 0.40969,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 72,
+        "pixelsChanged": 3366
+      }
+    }
+  },
+  {
+    "slug": "teal-fault",
+    "patch": "grid-2-3",
+    "rasterBox": [
+      4006,
+      3380,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.16588,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 6,
+        "pixelsChanged": 23960
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "teal-fault",
+    "patch": "grid-3-1",
+    "rasterBox": [
+      699,
+      5719,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.24237,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 20,
+        "pixelsChanged": 23225
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "teal-fault",
+    "patch": "grid-3-2",
+    "rasterBox": [
+      2353,
+      5719,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.10748,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 6,
+        "pixelsChanged": 14603
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "teal-fault",
+    "patch": "grid-3-3",
+    "rasterBox": [
+      4006,
+      5719,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.10619,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 3,
+        "pixelsChanged": 17481
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "teal-fault",
+    "patch": "warm",
+    "rasterBox": [
+      2484,
+      3665,
+      384,
+      384
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.79638,
+        "p95PixelMaxRgbSteps": 8.0,
+        "maximumRgbSteps": 57,
+        "pixelsChanged": 51493
+      },
+      "A4": {
+        "meanRgbSteps": 0.81452,
+        "p95PixelMaxRgbSteps": 9.0,
+        "maximumRgbSteps": 55,
+        "pixelsChanged": 43361
+      },
+      "B": {
+        "meanRgbSteps": 0.65224,
+        "p95PixelMaxRgbSteps": 2.0,
+        "maximumRgbSteps": 98,
+        "pixelsChanged": 9053
+      },
+      "coverage": {
+        "meanRgbSteps": 0.92697,
+        "p95PixelMaxRgbSteps": 10.0,
+        "maximumRgbSteps": 49,
+        "pixelsChanged": 28257
+      }
+    },
+    "comparisonWith4x4": {
+      "053": {
+        "meanRgbSteps": 0.81452,
+        "p95PixelMaxRgbSteps": 9.0,
+        "maximumRgbSteps": 55,
+        "pixelsChanged": 43361
+      },
+      "A2": {
+        "meanRgbSteps": 0.24325,
+        "p95PixelMaxRgbSteps": 2.0,
+        "maximumRgbSteps": 35,
+        "pixelsChanged": 43229
+      },
+      "adaptive": {
+        "meanRgbSteps": 0.12545,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 35,
+        "pixelsChanged": 31070
+      }
+    }
+  },
+  {
+    "slug": "teal-fault",
+    "patch": "transition",
+    "rasterBox": [
+      2563,
+      3948,
+      384,
+      384
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.36021,
+        "p95PixelMaxRgbSteps": 2.0,
+        "maximumRgbSteps": 47,
+        "pixelsChanged": 60899
+      },
+      "A4": {
+        "meanRgbSteps": 0.33314,
+        "p95PixelMaxRgbSteps": 2.0,
+        "maximumRgbSteps": 38,
+        "pixelsChanged": 49045
+      },
+      "B": {
+        "meanRgbSteps": 0.09738,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 54,
+        "pixelsChanged": 2047
+      },
+      "coverage": {
+        "meanRgbSteps": 0.16721,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 32,
+        "pixelsChanged": 7857
+      }
+    },
+    "comparisonWith4x4": {
+      "053": {
+        "meanRgbSteps": 0.33314,
+        "p95PixelMaxRgbSteps": 2.0,
+        "maximumRgbSteps": 38,
+        "pixelsChanged": 49045
+      },
+      "A2": {
+        "meanRgbSteps": 0.1447,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 17,
+        "pixelsChanged": 43307
+      },
+      "adaptive": {
+        "meanRgbSteps": 0.11452,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 17,
+        "pixelsChanged": 39827
+      }
+    }
+  },
+  {
+    "slug": "teal-fault",
+    "patch": "horizon",
+    "rasterBox": [
+      2224,
+      3673,
+      512,
+      512
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.39294,
+        "p95PixelMaxRgbSteps": 3.0,
+        "maximumRgbSteps": 57,
+        "pixelsChanged": 75545
+      },
+      "A4": {
+        "meanRgbSteps": 0.38616,
+        "p95PixelMaxRgbSteps": 3.0,
+        "maximumRgbSteps": 55,
+        "pixelsChanged": 64627
+      },
+      "B": {
+        "meanRgbSteps": 0.26599,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 98,
+        "pixelsChanged": 9430
+      },
+      "coverage": {
+        "meanRgbSteps": 0.32329,
+        "p95PixelMaxRgbSteps": 3.0,
+        "maximumRgbSteps": 49,
+        "pixelsChanged": 24942
+      }
+    },
+    "comparisonWith4x4": {
+      "053": {
+        "meanRgbSteps": 0.38616,
+        "p95PixelMaxRgbSteps": 3.0,
+        "maximumRgbSteps": 55,
+        "pixelsChanged": 64627
+      },
+      "A2": {
+        "meanRgbSteps": 0.13309,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 35,
+        "pixelsChanged": 56357
+      },
+      "adaptive": {
+        "meanRgbSteps": 0.08767,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 35,
+        "pixelsChanged": 47306
+      }
+    }
+  },
+  {
+    "slug": "teal-fault",
+    "patch": "tile-join",
+    "rasterBox": [
+      1536,
+      3200,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.12836,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 10,
+        "pixelsChanged": 19721
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "teal-fault",
+    "patch": "whole",
+    "rasterBox": [
+      0,
+      0,
+      756,
+      1069
+    ],
+    "rasterSize": [
+      756,
+      1069
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.96435,
+        "p95PixelMaxRgbSteps": 6.0,
+        "maximumRgbSteps": 89,
+        "pixelsChanged": 569803
+      },
+      "B": {
+        "meanRgbSteps": 0.00475,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 64,
+        "pixelsChanged": 642
+      }
+    },
+    "lowFrequencyComparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.17711,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 3,
+        "pixelsChanged": 342990
+      },
+      "B": {
+        "meanRgbSteps": 0.00428,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 2,
+        "pixelsChanged": 6089
+      }
+    }
+  },
+  {
+    "slug": "seed-122",
+    "patch": "grid-1-1",
+    "rasterBox": [
+      699,
+      1041,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.0868,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 2,
+        "pixelsChanged": 15455
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-122",
+    "patch": "grid-1-2",
+    "rasterBox": [
+      2353,
+      1041,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.08025,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 1,
+        "pixelsChanged": 14018
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-122",
+    "patch": "grid-1-3",
+    "rasterBox": [
+      4006,
+      1041,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.06855,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 1,
+        "pixelsChanged": 12311
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-122",
+    "patch": "grid-2-1",
+    "rasterBox": [
+      699,
+      3380,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.24432,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 31,
+        "pixelsChanged": 25181
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-122",
+    "patch": "grid-2-2",
+    "rasterBox": [
+      2353,
+      3380,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.45619,
+        "p95PixelMaxRgbSteps": 5.0,
+        "maximumRgbSteps": 35,
+        "pixelsChanged": 27275
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-122",
+    "patch": "grid-2-3",
+    "rasterBox": [
+      4006,
+      3380,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.063,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 2,
+        "pixelsChanged": 11533
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-122",
+    "patch": "grid-3-1",
+    "rasterBox": [
+      699,
+      5719,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.13788,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 12,
+        "pixelsChanged": 13211
+      },
+      "B": {
+        "meanRgbSteps": 2.14528,
+        "p95PixelMaxRgbSteps": 30.0,
+        "maximumRgbSteps": 72,
+        "pixelsChanged": 11215
+      }
+    }
+  },
+  {
+    "slug": "seed-122",
+    "patch": "grid-3-2",
+    "rasterBox": [
+      2353,
+      5719,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.0869,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 16,
+        "pixelsChanged": 11756
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-122",
+    "patch": "grid-3-3",
+    "rasterBox": [
+      4006,
+      5719,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.13772,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 15,
+        "pixelsChanged": 17669
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-122",
+    "patch": "warm",
+    "rasterBox": [
+      2908,
+      4038,
+      384,
+      384
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.41703,
+        "p95PixelMaxRgbSteps": 4.0,
+        "maximumRgbSteps": 48,
+        "pixelsChanged": 67845
+      },
+      "A4": {
+        "meanRgbSteps": 0.37653,
+        "p95PixelMaxRgbSteps": 5.0,
+        "maximumRgbSteps": 40,
+        "pixelsChanged": 44765
+      },
+      "B": {
+        "meanRgbSteps": 1.06084,
+        "p95PixelMaxRgbSteps": 18.0,
+        "maximumRgbSteps": 99,
+        "pixelsChanged": 18014
+      },
+      "coverage": {
+        "meanRgbSteps": 0.46655,
+        "p95PixelMaxRgbSteps": 7.0,
+        "maximumRgbSteps": 34,
+        "pixelsChanged": 28433
+      }
+    },
+    "comparisonWith4x4": {
+      "053": {
+        "meanRgbSteps": 0.37653,
+        "p95PixelMaxRgbSteps": 5.0,
+        "maximumRgbSteps": 40,
+        "pixelsChanged": 44765
+      },
+      "A2": {
+        "meanRgbSteps": 0.15243,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 15,
+        "pixelsChanged": 50784
+      },
+      "adaptive": {
+        "meanRgbSteps": 0.11648,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 12,
+        "pixelsChanged": 41832
+      }
+    }
+  },
+  {
+    "slug": "seed-122",
+    "patch": "transition",
+    "rasterBox": [
+      2638,
+      3908,
+      384,
+      384
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.40633,
+        "p95PixelMaxRgbSteps": 4.0,
+        "maximumRgbSteps": 42,
+        "pixelsChanged": 63327
+      },
+      "A4": {
+        "meanRgbSteps": 0.3779,
+        "p95PixelMaxRgbSteps": 4.0,
+        "maximumRgbSteps": 35,
+        "pixelsChanged": 45057
+      },
+      "B": {
+        "meanRgbSteps": 0.46846,
+        "p95PixelMaxRgbSteps": 3.0,
+        "maximumRgbSteps": 84,
+        "pixelsChanged": 9915
+      },
+      "coverage": {
+        "meanRgbSteps": 0.26655,
+        "p95PixelMaxRgbSteps": 4.0,
+        "maximumRgbSteps": 34,
+        "pixelsChanged": 17519
+      }
+    },
+    "comparisonWith4x4": {
+      "053": {
+        "meanRgbSteps": 0.3779,
+        "p95PixelMaxRgbSteps": 4.0,
+        "maximumRgbSteps": 35,
+        "pixelsChanged": 45057
+      },
+      "A2": {
+        "meanRgbSteps": 0.14618,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 15,
+        "pixelsChanged": 47121
+      },
+      "adaptive": {
+        "meanRgbSteps": 0.11074,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 15,
+        "pixelsChanged": 39372
+      }
+    }
+  },
+  {
+    "slug": "seed-122",
+    "patch": "horizon",
+    "rasterBox": [
+      2224,
+      3673,
+      512,
+      512
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.19536,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 34,
+        "pixelsChanged": 63049
+      },
+      "A4": {
+        "meanRgbSteps": 0.16887,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 30,
+        "pixelsChanged": 43308
+      },
+      "B": {
+        "meanRgbSteps": 0.02727,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 32,
+        "pixelsChanged": 2041
+      },
+      "coverage": {
+        "meanRgbSteps": 0.02317,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 13,
+        "pixelsChanged": 4543
+      }
+    },
+    "comparisonWith4x4": {
+      "053": {
+        "meanRgbSteps": 0.16887,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 30,
+        "pixelsChanged": 43308
+      },
+      "A2": {
+        "meanRgbSteps": 0.08253,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 13,
+        "pixelsChanged": 47982
+      },
+      "adaptive": {
+        "meanRgbSteps": 0.0677,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 12,
+        "pixelsChanged": 43465
+      }
+    }
+  },
+  {
+    "slug": "seed-122",
+    "patch": "tile-join",
+    "rasterBox": [
+      1536,
+      3200,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.4203,
+        "p95PixelMaxRgbSteps": 4.0,
+        "maximumRgbSteps": 32,
+        "pixelsChanged": 32555
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-122",
+    "patch": "whole",
+    "rasterBox": [
+      0,
+      0,
+      756,
+      1069
+    ],
+    "rasterSize": [
+      756,
+      1069
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.99429,
+        "p95PixelMaxRgbSteps": 9.0,
+        "maximumRgbSteps": 84,
+        "pixelsChanged": 513283
+      },
+      "B": {
+        "meanRgbSteps": 0.18232,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 98,
+        "pixelsChanged": 17047
+      }
+    },
+    "lowFrequencyComparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.18342,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 3,
+        "pixelsChanged": 354504
+      },
+      "B": {
+        "meanRgbSteps": 0.1478,
+        "p95PixelMaxRgbSteps": 2.0,
+        "maximumRgbSteps": 13,
+        "pixelsChanged": 119829
+      }
+    }
+  },
+  {
+    "slug": "seed-159",
+    "patch": "grid-1-1",
+    "rasterBox": [
+      699,
+      1041,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.19055,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 7,
+        "pixelsChanged": 28003
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-159",
+    "patch": "grid-1-2",
+    "rasterBox": [
+      2353,
+      1041,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.15453,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 21,
+        "pixelsChanged": 19228
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-159",
+    "patch": "grid-1-3",
+    "rasterBox": [
+      4006,
+      1041,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.05818,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 9,
+        "pixelsChanged": 8606
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-159",
+    "patch": "grid-2-1",
+    "rasterBox": [
+      699,
+      3380,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.14003,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 6,
+        "pixelsChanged": 20788
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-159",
+    "patch": "grid-2-2",
+    "rasterBox": [
+      2353,
+      3380,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.35173,
+        "p95PixelMaxRgbSteps": 2.0,
+        "maximumRgbSteps": 33,
+        "pixelsChanged": 33107
+      },
+      "B": {
+        "meanRgbSteps": 0.008,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 12,
+        "pixelsChanged": 276
+      }
+    }
+  },
+  {
+    "slug": "seed-159",
+    "patch": "grid-2-3",
+    "rasterBox": [
+      4006,
+      3380,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.1385,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 14,
+        "pixelsChanged": 19893
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-159",
+    "patch": "grid-3-1",
+    "rasterBox": [
+      699,
+      5719,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.11188,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 27,
+        "pixelsChanged": 10814
+      },
+      "B": {
+        "meanRgbSteps": 0.4217,
+        "p95PixelMaxRgbSteps": 4.0,
+        "maximumRgbSteps": 51,
+        "pixelsChanged": 5593
+      }
+    }
+  },
+  {
+    "slug": "seed-159",
+    "patch": "grid-3-2",
+    "rasterBox": [
+      2353,
+      5719,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.13071,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 2,
+        "pixelsChanged": 21859
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-159",
+    "patch": "grid-3-3",
+    "rasterBox": [
+      4006,
+      5719,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.1407,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 2,
+        "pixelsChanged": 23199
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-159",
+    "patch": "warm",
+    "rasterBox": [
+      3048,
+      5351,
+      384,
+      384
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.2191,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 17,
+        "pixelsChanged": 63709
+      },
+      "A4": {
+        "meanRgbSteps": 0.13517,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 14,
+        "pixelsChanged": 35050
+      },
+      "B": {
+        "meanRgbSteps": 0.25678,
+        "p95PixelMaxRgbSteps": 2.0,
+        "maximumRgbSteps": 33,
+        "pixelsChanged": 12442
+      },
+      "coverage": {
+        "meanRgbSteps": 0.05531,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 12,
+        "pixelsChanged": 9665
+      }
+    },
+    "comparisonWith4x4": {
+      "053": {
+        "meanRgbSteps": 0.13517,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 14,
+        "pixelsChanged": 35050
+      },
+      "A2": {
+        "meanRgbSteps": 0.12042,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 7,
+        "pixelsChanged": 44852
+      },
+      "adaptive": {
+        "meanRgbSteps": 0.11585,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 6,
+        "pixelsChanged": 43948
+      }
+    }
+  },
+  {
+    "slug": "seed-159",
+    "patch": "transition",
+    "rasterBox": [
+      3028,
+      5528,
+      384,
+      384
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.21163,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 17,
+        "pixelsChanged": 63545
+      },
+      "A4": {
+        "meanRgbSteps": 0.11932,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 14,
+        "pixelsChanged": 31871
+      },
+      "B": {
+        "meanRgbSteps": 0.18555,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 33,
+        "pixelsChanged": 7243
+      },
+      "coverage": {
+        "meanRgbSteps": 0.03905,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 12,
+        "pixelsChanged": 5876
+      }
+    },
+    "comparisonWith4x4": {
+      "053": {
+        "meanRgbSteps": 0.11932,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 14,
+        "pixelsChanged": 31871
+      },
+      "A2": {
+        "meanRgbSteps": 0.12385,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 7,
+        "pixelsChanged": 46067
+      },
+      "adaptive": {
+        "meanRgbSteps": 0.11936,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 6,
+        "pixelsChanged": 45261
+      }
+    }
+  },
+  {
+    "slug": "seed-159",
+    "patch": "horizon",
+    "rasterBox": [
+      2224,
+      3673,
+      512,
+      512
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.16505,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 37,
+        "pixelsChanged": 59781
+      },
+      "A4": {
+        "meanRgbSteps": 0.14503,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 37,
+        "pixelsChanged": 46383
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      },
+      "coverage": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    },
+    "comparisonWith4x4": {
+      "053": {
+        "meanRgbSteps": 0.14503,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 37,
+        "pixelsChanged": 46383
+      },
+      "A2": {
+        "meanRgbSteps": 0.07249,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 24,
+        "pixelsChanged": 41022
+      },
+      "adaptive": {
+        "meanRgbSteps": 0.06067,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 24,
+        "pixelsChanged": 38837
+      }
+    }
+  },
+  {
+    "slug": "seed-159",
+    "patch": "tile-join",
+    "rasterBox": [
+      1536,
+      3200,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.33321,
+        "p95PixelMaxRgbSteps": 3.0,
+        "maximumRgbSteps": 20,
+        "pixelsChanged": 25596
+      },
+      "B": {
+        "meanRgbSteps": 0.47407,
+        "p95PixelMaxRgbSteps": 6.0,
+        "maximumRgbSteps": 40,
+        "pixelsChanged": 5737
+      }
+    }
+  },
+  {
+    "slug": "seed-159",
+    "patch": "whole",
+    "rasterBox": [
+      0,
+      0,
+      756,
+      1069
+    ],
+    "rasterSize": [
+      756,
+      1069
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 1.11752,
+        "p95PixelMaxRgbSteps": 7.0,
+        "maximumRgbSteps": 83,
+        "pixelsChanged": 619786
+      },
+      "B": {
+        "meanRgbSteps": 0.13274,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 113,
+        "pixelsChanged": 12388
+      }
+    },
+    "lowFrequencyComparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.21317,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 7,
+        "pixelsChanged": 362999
+      },
+      "B": {
+        "meanRgbSteps": 0.11981,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 11,
+        "pixelsChanged": 85070
+      }
+    }
+  },
+  {
+    "slug": "seed-172",
+    "patch": "grid-1-1",
+    "rasterBox": [
+      699,
+      1041,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.06279,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 1,
+        "pixelsChanged": 11196
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-172",
+    "patch": "grid-1-2",
+    "rasterBox": [
+      2353,
+      1041,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.03401,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 1,
+        "pixelsChanged": 6390
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-172",
+    "patch": "grid-1-3",
+    "rasterBox": [
+      4006,
+      1041,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.01905,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 1,
+        "pixelsChanged": 3604
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-172",
+    "patch": "grid-2-1",
+    "rasterBox": [
+      699,
+      3380,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.06042,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 2,
+        "pixelsChanged": 10818
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-172",
+    "patch": "grid-2-2",
+    "rasterBox": [
+      2353,
+      3380,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.18693,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 11,
+        "pixelsChanged": 24921
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-172",
+    "patch": "grid-2-3",
+    "rasterBox": [
+      4006,
+      3380,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.05481,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 1,
+        "pixelsChanged": 10093
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-172",
+    "patch": "grid-3-1",
+    "rasterBox": [
+      699,
+      5719,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.17102,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 28,
+        "pixelsChanged": 16965
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-172",
+    "patch": "grid-3-2",
+    "rasterBox": [
+      2353,
+      5719,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.11278,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 41,
+        "pixelsChanged": 13522
+      },
+      "B": {
+        "meanRgbSteps": 0.03965,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 32,
+        "pixelsChanged": 487
+      }
+    }
+  },
+  {
+    "slug": "seed-172",
+    "patch": "grid-3-3",
+    "rasterBox": [
+      4006,
+      5719,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.18582,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 17,
+        "pixelsChanged": 21621
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-172",
+    "patch": "warm",
+    "rasterBox": [
+      2003,
+      4153,
+      384,
+      384
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.37753,
+        "p95PixelMaxRgbSteps": 3.0,
+        "maximumRgbSteps": 34,
+        "pixelsChanged": 59327
+      },
+      "A4": {
+        "meanRgbSteps": 0.35817,
+        "p95PixelMaxRgbSteps": 3.0,
+        "maximumRgbSteps": 30,
+        "pixelsChanged": 45283
+      },
+      "B": {
+        "meanRgbSteps": 0.19553,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 63,
+        "pixelsChanged": 5376
+      },
+      "coverage": {
+        "meanRgbSteps": 0.40207,
+        "p95PixelMaxRgbSteps": 5.0,
+        "maximumRgbSteps": 34,
+        "pixelsChanged": 21112
+      }
+    },
+    "comparisonWith4x4": {
+      "053": {
+        "meanRgbSteps": 0.35817,
+        "p95PixelMaxRgbSteps": 3.0,
+        "maximumRgbSteps": 30,
+        "pixelsChanged": 45283
+      },
+      "A2": {
+        "meanRgbSteps": 0.1393,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 11,
+        "pixelsChanged": 43589
+      },
+      "adaptive": {
+        "meanRgbSteps": 0.10728,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 11,
+        "pixelsChanged": 37738
+      }
+    }
+  },
+  {
+    "slug": "seed-172",
+    "patch": "transition",
+    "rasterBox": [
+      2083,
+      4278,
+      384,
+      384
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.38406,
+        "p95PixelMaxRgbSteps": 3.0,
+        "maximumRgbSteps": 33,
+        "pixelsChanged": 59239
+      },
+      "A4": {
+        "meanRgbSteps": 0.37503,
+        "p95PixelMaxRgbSteps": 4.0,
+        "maximumRgbSteps": 30,
+        "pixelsChanged": 46516
+      },
+      "B": {
+        "meanRgbSteps": 0.22395,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 69,
+        "pixelsChanged": 6053
+      },
+      "coverage": {
+        "meanRgbSteps": 0.41792,
+        "p95PixelMaxRgbSteps": 5.0,
+        "maximumRgbSteps": 34,
+        "pixelsChanged": 21286
+      }
+    },
+    "comparisonWith4x4": {
+      "053": {
+        "meanRgbSteps": 0.37503,
+        "p95PixelMaxRgbSteps": 4.0,
+        "maximumRgbSteps": 30,
+        "pixelsChanged": 46516
+      },
+      "A2": {
+        "meanRgbSteps": 0.13661,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 10,
+        "pixelsChanged": 43056
+      },
+      "adaptive": {
+        "meanRgbSteps": 0.10164,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 7,
+        "pixelsChanged": 36481
+      }
+    }
+  },
+  {
+    "slug": "seed-172",
+    "patch": "horizon",
+    "rasterBox": [
+      2224,
+      3673,
+      512,
+      512
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.1203,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 63,
+        "pixelsChanged": 56539
+      },
+      "A4": {
+        "meanRgbSteps": 0.09636,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 62,
+        "pixelsChanged": 41209
+      },
+      "B": {
+        "meanRgbSteps": 0.00228,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 36,
+        "pixelsChanged": 211
+      },
+      "coverage": {
+        "meanRgbSteps": 0.02137,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 24,
+        "pixelsChanged": 2421
+      }
+    },
+    "comparisonWith4x4": {
+      "053": {
+        "meanRgbSteps": 0.09636,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 62,
+        "pixelsChanged": 41209
+      },
+      "A2": {
+        "meanRgbSteps": 0.06182,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 22,
+        "pixelsChanged": 39856
+      },
+      "adaptive": {
+        "meanRgbSteps": 0.05793,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 22,
+        "pixelsChanged": 38739
+      }
+    }
+  },
+  {
+    "slug": "seed-172",
+    "patch": "tile-join",
+    "rasterBox": [
+      1536,
+      3200,
+      256,
+      256
+    ],
+    "rasterSize": [
+      4961,
+      7016
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.17353,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 7,
+        "pixelsChanged": 25870
+      },
+      "B": {
+        "meanRgbSteps": 0.0,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 0,
+        "pixelsChanged": 0
+      }
+    }
+  },
+  {
+    "slug": "seed-172",
+    "patch": "whole",
+    "rasterBox": [
+      0,
+      0,
+      756,
+      1069
+    ],
+    "rasterSize": [
+      756,
+      1069
+    ],
+    "comparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.63095,
+        "p95PixelMaxRgbSteps": 5.0,
+        "maximumRgbSteps": 83,
+        "pixelsChanged": 474538
+      },
+      "B": {
+        "meanRgbSteps": 0.04587,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 87,
+        "pixelsChanged": 5422
+      }
+    },
+    "lowFrequencyComparisonWith053": {
+      "A2": {
+        "meanRgbSteps": 0.15664,
+        "p95PixelMaxRgbSteps": 1.0,
+        "maximumRgbSteps": 4,
+        "pixelsChanged": 313813
+      },
+      "B": {
+        "meanRgbSteps": 0.0385,
+        "p95PixelMaxRgbSteps": 0.0,
+        "maximumRgbSteps": 10,
+        "pixelsChanged": 40201
+      }
+    }
+  }
+]

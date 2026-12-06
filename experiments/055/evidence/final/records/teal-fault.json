@@ -1,0 +1,84 @@
+{
+  "artworkId": "69422672f3c6f78ade22b48138d970d00a4df69dae46b482c0eb38bd6380397e",
+  "rendererVersion": "055-a2-v1",
+  "config": {
+    "time": 0.52,
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 1,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1,
+    "seed": 19,
+    "composition": "auto",
+    "harmony": "auto",
+    "study": "C"
+  },
+  "genesis": {
+    "schemaVersion": 1,
+    "derivationVersion": "genesis-sha256-v1",
+    "mode": "Manual",
+    "derivedSeed": 19,
+    "initialConfig": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 19,
+      "composition": "auto",
+      "harmony": "auto"
+    },
+    "rendererVersion": "039",
+    "originId": "f7049c89db1908b7e6a2fc008e6020bd10987e5b1c7a0ceff95fad1269241ca6"
+  },
+  "source": {
+    "artworkId": "8685a26e7f6f264775b55cab6691b9c2fe93804fc5a3fc85a07b5618cf221682",
+    "rendererVersion": "053-round3-v1",
+    "commit": "b46e244eb0d75e9b72eb520bf2dc9f38e1e2edbc"
+  },
+  "production": {
+    "size": [
+      4961,
+      7016
+    ],
+    "ppi": 300,
+    "offsets": [
+      [
+        -0.25,
+        -0.25
+      ],
+      [
+        0.25,
+        -0.25
+      ],
+      [
+        -0.25,
+        0.25
+      ],
+      [
+        0.25,
+        0.25
+      ]
+    ],
+    "averaging": "srgb-linear-light",
+    "silhouetteHold": [
+      0.78,
+      0.72
+    ]
+  }
+}

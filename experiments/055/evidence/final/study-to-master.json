@@ -1,0 +1,550 @@
+{
+  "rendererVersion": "055-a2-v1",
+  "matchedNativeCrops": 52,
+  "masters": [
+    {
+      "slug": "teal-fault",
+      "master": "a2/O_69422672f3c6_seed-19_t-0.52_4961x7016.png",
+      "matchedNativeCrops": [
+        {
+          "label": "grid-1-1",
+          "box": [
+            699,
+            1041,
+            256,
+            256
+          ],
+          "pixelSha256": "26199c435509673544b396878ca061ae21bbfe4c8bfe3e94c5d314627e9d7652"
+        },
+        {
+          "label": "grid-1-2",
+          "box": [
+            2353,
+            1041,
+            256,
+            256
+          ],
+          "pixelSha256": "1eb6f2c792930c25158f7c49677831461d05c9cb8638bd747170d863e0b5f2fa"
+        },
+        {
+          "label": "grid-1-3",
+          "box": [
+            4006,
+            1041,
+            256,
+            256
+          ],
+          "pixelSha256": "67320fc5814b3de35fd32258f670f74a145186e97182b15281af85837658fb86"
+        },
+        {
+          "label": "grid-2-1",
+          "box": [
+            699,
+            3380,
+            256,
+            256
+          ],
+          "pixelSha256": "a2832217cafe1885d92f03e599f3e0921e7db0b9e09e15114870c7e537326370"
+        },
+        {
+          "label": "grid-2-2",
+          "box": [
+            2353,
+            3380,
+            256,
+            256
+          ],
+          "pixelSha256": "7315d07718185a7af7780e9186a3ff26307b35079f912c8727aededa86567e6c"
+        },
+        {
+          "label": "grid-2-3",
+          "box": [
+            4006,
+            3380,
+            256,
+            256
+          ],
+          "pixelSha256": "f2866c16113bee9b317a7230c43c0dcc7a74e489454fbde27a1b46da231148b5"
+        },
+        {
+          "label": "grid-3-1",
+          "box": [
+            699,
+            5719,
+            256,
+            256
+          ],
+          "pixelSha256": "ef2c96d0d54dae3538e86eca0499504f796bf4176ac60fc0c85d52c5f2cc66e4"
+        },
+        {
+          "label": "grid-3-2",
+          "box": [
+            2353,
+            5719,
+            256,
+            256
+          ],
+          "pixelSha256": "68a6650952e76dfb367e4dc549eb42c51347eb278fe4184ca8e162fe5530c04b"
+        },
+        {
+          "label": "grid-3-3",
+          "box": [
+            4006,
+            5719,
+            256,
+            256
+          ],
+          "pixelSha256": "f68a88e8b10733155aa63490b98dac3524ee3b1e32683f03dcc2872aac2b20a9"
+        },
+        {
+          "label": "warm",
+          "box": [
+            2484,
+            3665,
+            384,
+            384
+          ],
+          "pixelSha256": "925f7b4de05b4689cd935918af82d846f51647a05fbeba133d71bed333a65e16"
+        },
+        {
+          "label": "transition",
+          "box": [
+            2563,
+            3948,
+            384,
+            384
+          ],
+          "pixelSha256": "fec20c18ff799b7e6137ea8b98938768996a07cf3cc85e404ad38b270324e600"
+        },
+        {
+          "label": "horizon",
+          "box": [
+            2224,
+            3673,
+            512,
+            512
+          ],
+          "pixelSha256": "38bff05475bb6a68232503d40f7abc84d60662412ece77393b9f5abee7ff4879"
+        },
+        {
+          "label": "tile-join",
+          "box": [
+            1536,
+            3200,
+            256,
+            256
+          ],
+          "pixelSha256": "74895325a7d76ac578ef15a5bbf9ef431ead6ce2ad017fcd4c8a7b204a2ba972"
+        }
+      ]
+    },
+    {
+      "slug": "seed-122",
+      "master": "a2/O_4960aeb48001_seed-122_t-0.52_4961x7016.png",
+      "matchedNativeCrops": [
+        {
+          "label": "grid-1-1",
+          "box": [
+            699,
+            1041,
+            256,
+            256
+          ],
+          "pixelSha256": "a94a81de1b30a2c40cdcfff264966d4dc12e52694826cd27032bd1583fa6e9e1"
+        },
+        {
+          "label": "grid-1-2",
+          "box": [
+            2353,
+            1041,
+            256,
+            256
+          ],
+          "pixelSha256": "57f2d95fefece9c0de041e2c857e85366d4a582108b19209bf69cd54435b36a3"
+        },
+        {
+          "label": "grid-1-3",
+          "box": [
+            4006,
+            1041,
+            256,
+            256
+          ],
+          "pixelSha256": "5eecf66ca7bdc2cc3031cf0f7aeb30a09e2a9d2f00b8bbc10c0e0ad0ded9c694"
+        },
+        {
+          "label": "grid-2-1",
+          "box": [
+            699,
+            3380,
+            256,
+            256
+          ],
+          "pixelSha256": "41d3efa99b01f4a38fb780c9db3369bbc9785e11844dfde05577c8664f9fc523"
+        },
+        {
+          "label": "grid-2-2",
+          "box": [
+            2353,
+            3380,
+            256,
+            256
+          ],
+          "pixelSha256": "337bd68fde7f0c6da0eb9c0e3accd4c685f0c0bbb5e829222a6d22abe5fe2d23"
+        },
+        {
+          "label": "grid-2-3",
+          "box": [
+            4006,
+            3380,
+            256,
+            256
+          ],
+          "pixelSha256": "c277336a94ca22844be56414510bbb4923bc6444113db781dd849a7906552baf"
+        },
+        {
+          "label": "grid-3-1",
+          "box": [
+            699,
+            5719,
+            256,
+            256
+          ],
+          "pixelSha256": "e66261eae1401fb9d0a7f0782e5746a129f20c888ed43d238d1bf78f4ad3e518"
+        },
+        {
+          "label": "grid-3-2",
+          "box": [
+            2353,
+            5719,
+            256,
+            256
+          ],
+          "pixelSha256": "45ca095ef011d9c9cac41d49128083e30aa801cf492c4caa56c729fd64859d25"
+        },
+        {
+          "label": "grid-3-3",
+          "box": [
+            4006,
+            5719,
+            256,
+            256
+          ],
+          "pixelSha256": "7daf16ac9e00ae09efb598fa69bfa15e9d1021864da22c7b31c2ef80ee39a39d"
+        },
+        {
+          "label": "warm",
+          "box": [
+            2908,
+            4038,
+            384,
+            384
+          ],
+          "pixelSha256": "e8d850452e2920df0eacadc9ae1e66c76959c0c83f84a40f87113337beb293bc"
+        },
+        {
+          "label": "transition",
+          "box": [
+            2638,
+            3908,
+            384,
+            384
+          ],
+          "pixelSha256": "74199ebf386b8977e53eb1238c22b40ac1f464c1843930dbdda86a15ec464e59"
+        },
+        {
+          "label": "horizon",
+          "box": [
+            2224,
+            3673,
+            512,
+            512
+          ],
+          "pixelSha256": "c4160a61c62655b7b8268db180ee8019120785749bd13f9105dfd14e7c080db0"
+        },
+        {
+          "label": "tile-join",
+          "box": [
+            1536,
+            3200,
+            256,
+            256
+          ],
+          "pixelSha256": "9373f1644e58bb4497cb8c9bd60ba8287dcf225ab121293d4cc86711694bf0a8"
+        }
+      ]
+    },
+    {
+      "slug": "seed-159",
+      "master": "a2/O_cdd3a174cd24_seed-159_t-0.52_4961x7016.png",
+      "matchedNativeCrops": [
+        {
+          "label": "grid-1-1",
+          "box": [
+            699,
+            1041,
+            256,
+            256
+          ],
+          "pixelSha256": "8b9a0e86e6eaa65dba11f8251deb64c17883a17875ea75d678c7ff957d4e7bbd"
+        },
+        {
+          "label": "grid-1-2",
+          "box": [
+            2353,
+            1041,
+            256,
+            256
+          ],
+          "pixelSha256": "ca089ee53d8567d315011db8f74f8a30e1a0e609e5d09ae7395b9e3ee2d146ef"
+        },
+        {
+          "label": "grid-1-3",
+          "box": [
+            4006,
+            1041,
+            256,
+            256
+          ],
+          "pixelSha256": "b2f45ea49f5735af1110d03520a0f04ec5563f8da7b133e842808122a435e171"
+        },
+        {
+          "label": "grid-2-1",
+          "box": [
+            699,
+            3380,
+            256,
+            256
+          ],
+          "pixelSha256": "e3170f81aa5e3393c19ab4e8f78fb22fe5dd04228d099258ebf71371f441a2c2"
+        },
+        {
+          "label": "grid-2-2",
+          "box": [
+            2353,
+            3380,
+            256,
+            256
+          ],
+          "pixelSha256": "9810395de8e8b954aaf5c70d39d48bf2b3edb7c244bc5cc7bbd0b22938aba64f"
+        },
+        {
+          "label": "grid-2-3",
+          "box": [
+            4006,
+            3380,
+            256,
+            256
+          ],
+          "pixelSha256": "60c7a5030c1314f03edd01ad55bbf18831b0c44d9f46e00da13647f5a1111f9e"
+        },
+        {
+          "label": "grid-3-1",
+          "box": [
+            699,
+            5719,
+            256,
+            256
+          ],
+          "pixelSha256": "af1b17dbad6ca463d3058c823e78342f418c3d7f9d7cf39de1f91f27f9e8b912"
+        },
+        {
+          "label": "grid-3-2",
+          "box": [
+            2353,
+            5719,
+            256,
+            256
+          ],
+          "pixelSha256": "6770ebbed20b821aa2210899e857bd08f2e5330ecd79dc279acbb034d3d18c23"
+        },
+        {
+          "label": "grid-3-3",
+          "box": [
+            4006,
+            5719,
+            256,
+            256
+          ],
+          "pixelSha256": "8053136466fe1bda3ac7ed3c97807ff21a3fa567abeff46298a014d931cd3d4f"
+        },
+        {
+          "label": "warm",
+          "box": [
+            3048,
+            5351,
+            384,
+            384
+          ],
+          "pixelSha256": "14d9475287954155be7a0a830210c536170a1c2964a8e770c722d5b387110b74"
+        },
+        {
+          "label": "transition",
+          "box": [
+            3028,
+            5528,
+            384,
+            384
+          ],
+          "pixelSha256": "699b021c52434e1747b21b0fdb597c37ffb7cba0ab6a2a2c9d0d3b9c96b4ee01"
+        },
+        {
+          "label": "horizon",
+          "box": [
+            2224,
+            3673,
+            512,
+            512
+          ],
+          "pixelSha256": "e8f69d38bfb53fbcc7aef574a1b3f704bc53c4bee67651d92ad178eae33b888f"
+        },
+        {
+          "label": "tile-join",
+          "box": [
+            1536,
+            3200,
+            256,
+            256
+          ],
+          "pixelSha256": "a650cb825a259f007944ab7635984499530cffac44b7d61fc07201d13f9ecefe"
+        }
+      ]
+    },
+    {
+      "slug": "seed-172",
+      "master": "a2/O_709e7c658148_seed-172_t-0.52_4961x7016.png",
+      "matchedNativeCrops": [
+        {
+          "label": "grid-1-1",
+          "box": [
+            699,
+            1041,
+            256,
+            256
+          ],
+          "pixelSha256": "9c3d5847b742ea3b47af9569480bf3b9a94c3809d27069d56306b3687ecdf4d3"
+        },
+        {
+          "label": "grid-1-2",
+          "box": [
+            2353,
+            1041,
+            256,
+            256
+          ],
+          "pixelSha256": "38203094a037a9adf6d28e8a6a0de2202fb2ab6dd3a0a368f87498a158179d27"
+        },
+        {
+          "label": "grid-1-3",
+          "box": [
+            4006,
+            1041,
+            256,
+            256
+          ],
+          "pixelSha256": "f9b654de7f07a862259db63509b88cb0f8a65fed8164bc984d3fe0b71e121ef3"
+        },
+        {
+          "label": "grid-2-1",
+          "box": [
+            699,
+            3380,
+            256,
+            256
+          ],
+          "pixelSha256": "32f9359fd42df18580c71b9b977fee1581910992283bc0764ffb9e01ea347551"
+        },
+        {
+          "label": "grid-2-2",
+          "box": [
+            2353,
+            3380,
+            256,
+            256
+          ],
+          "pixelSha256": "99e4bfe2134c5e659ae0cfb996783e80f98eb382aa85463ca2f46ffe169dd228"
+        },
+        {
+          "label": "grid-2-3",
+          "box": [
+            4006,
+            3380,
+            256,
+            256
+          ],
+          "pixelSha256": "fa0ddd9265768b550d05b570d4d33a5a38c11b638ed1936fd8510933a925d199"
+        },
+        {
+          "label": "grid-3-1",
+          "box": [
+            699,
+            5719,
+            256,
+            256
+          ],
+          "pixelSha256": "86f600848e0eb81567bbdff8bb29e6d76e33798e58a5af94a4e96c8822b7b3c3"
+        },
+        {
+          "label": "grid-3-2",
+          "box": [
+            2353,
+            5719,
+            256,
+            256
+          ],
+          "pixelSha256": "b0e52a66d97b156481788ee0d10b280fdb96ed0a0b0cbca8e9cc77b5a974faa8"
+        },
+        {
+          "label": "grid-3-3",
+          "box": [
+            4006,
+            5719,
+            256,
+            256
+          ],
+          "pixelSha256": "29c64cddacc1113c71e87d7ff899b09b372fca9fbf382837bebf5aa7889810e5"
+        },
+        {
+          "label": "warm",
+          "box": [
+            2003,
+            4153,
+            384,
+            384
+          ],
+          "pixelSha256": "5f1cf3854b433a27cfc21f3d5ce3e770763729d1ca361ff4288415562da8d22f"
+        },
+        {
+          "label": "transition",
+          "box": [
+            2083,
+            4278,
+            384,
+            384
+          ],
+          "pixelSha256": "3564b1d5317f97dd96c7eded89d4cc3cdda4d79c72b159db33d6993abad22ac6"
+        },
+        {
+          "label": "horizon",
+          "box": [
+            2224,
+            3673,
+            512,
+            512
+          ],
+          "pixelSha256": "0cf6cdef5ff7150526018956b85048c4111ef1a5b2f3d5b0f4e3650a602b7efa"
+        },
+        {
+          "label": "tile-join",
+          "box": [
+            1536,
+            3200,
+            256,
+            256
+          ],
+          "pixelSha256": "1e777a577cd7a41a46864cbdb25de86155598cbb3a2b2184b7e4e0da2996d000"
+        }
+      ]
+    }
+  ]
+}

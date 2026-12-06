@@ -1,0 +1,46 @@
+[
+  {
+    "seed": 19,
+    "rendererVersion": "053-round3-v1",
+    "pngSha256": "89b1e731807bebf52ada7a3ea453f9d2e5371a7c4a17e30a9a8e39d4a51816f2",
+    "pixelSha256": "ae0e402c7e48b91c2985b6dd149d1da5efd6e964542a72053887ab2cc9c47419",
+    "matchingReplayTiles": 15,
+    "matchingHorizon": true,
+    "matchingJoin": true,
+    "chromium": "159.0.8154.6",
+    "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+  },
+  {
+    "seed": 122,
+    "rendererVersion": "053-round3-v1",
+    "pngSha256": "2ee1701c532470abff611f20e42245f55259b737783924951ece791f8d7cab9d",
+    "pixelSha256": "3f977dc5cdab06c522ca74c722f6fbd6f3956d56c54abfdb45bd062ee653a3c3",
+    "matchingReplayTiles": 15,
+    "matchingHorizon": true,
+    "matchingJoin": true,
+    "chromium": "159.0.8154.6",
+    "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+  },
+  {
+    "seed": 159,
+    "rendererVersion": "053-round3-v1",
+    "pngSha256": "9fb90e5594e0729cc7feba21ba78fe03a262a83155e30120dc8d0d9bd76cf168",
+    "pixelSha256": "5a958c14b8e3590b1421feb5a476a227d717bce41b4d2e8ab5660707ab08ce55",
+    "matchingReplayTiles": 15,
+    "matchingHorizon": true,
+    "matchingJoin": true,
+    "chromium": "159.0.8154.6",
+    "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+  },
+  {
+    "seed": 172,
+    "rendererVersion": "053-round3-v1",
+    "pngSha256": "540e77707ce375f1aa4c11305389fe02b991272bd4609ea9322cf3f25ae42d2f",
+    "pixelSha256": "7236d8e9838e3a714e46214430be673649de732c1ebc03fc7fae87aee1a089f1",
+    "matchingReplayTiles": 15,
+    "matchingHorizon": true,
+    "matchingJoin": true,
+    "chromium": "159.0.8154.6",
+    "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+  }
+]
