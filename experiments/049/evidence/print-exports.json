@@ -1,0 +1,322 @@
+[
+  {
+    "title": "Vermilion Plume",
+    "slug": "vermilion-plume",
+    "row": "treatments",
+    "index": 0,
+    "variant": 4,
+    "master": true,
+    "description": "A broad magenta bank carries a broken orange-and-cobalt passage to a tilted opening.",
+    "details": [
+      [
+        0.54,
+        0.55
+      ],
+      [
+        0.31,
+        0.37
+      ],
+      [
+        0.3,
+        0.27
+      ]
+    ],
+    "id": "f3ae0c587dc85e7660d91ed67e4bf5621e5072e8f408475d7ae81e0f1344ca65",
+    "artworkId": "f3ae0c587dc85e7660d91ed67e4bf5621e5072e8f408475d7ae81e0f1344ca65",
+    "record": "evidence/records/vermilion-plume.json",
+    "print": {
+      "file": "evidence/a2/O_f3ae0c587dc8_seed-305572_t-0.52_4961x7016.png",
+      "bytes": 34909877,
+      "sha256": "bb5693117532beb7c911ec0a60d3953051f9dc020bbf8d23bbbec1b2931105ee"
+    },
+    "centre": [
+      1648,
+      3934
+    ],
+    "edgeOffset": 399,
+    "join": [
+      1920,
+      2944,
+      256,
+      256
+    ],
+    "resolution": [
+      4961,
+      7016
+    ],
+    "ppi": 300,
+    "profile": "sRGB",
+    "opaque": true,
+    "joinDifference": {
+      "maxChannelDifference": 0,
+      "meanChannelDifference": 0.0
+    },
+    "nativeCropCentres": {
+      "Edge of the opening": [
+        1999,
+        3934
+      ],
+      "Inner material": [
+        2679,
+        3859
+      ],
+      "Middle pigments": [
+        1538,
+        2596
+      ],
+      "Outer surface": [
+        1488,
+        1894
+      ]
+    }
+  },
+  {
+    "title": "Seed 76",
+    "slug": "seed-76",
+    "row": "required",
+    "index": 5,
+    "variant": 1,
+    "master": true,
+    "description": "A red seam enters from the top, folds through wide green pigment and breaks against the opening.",
+    "details": [
+      [
+        0.46,
+        0.46
+      ],
+      [
+        0.48,
+        0.63
+      ],
+      [
+        0.68,
+        0.22
+      ]
+    ],
+    "id": "b2f38becc9ab0e1e0d7d9578713703cbc09fe98815a31cdb0211e8fd753ebf11",
+    "artworkId": "b2f38becc9ab0e1e0d7d9578713703cbc09fe98815a31cdb0211e8fd753ebf11",
+    "record": "evidence/records/seed-76.json",
+    "print": {
+      "file": "evidence/a2/O_b2f38becc9ab_seed-76_t-0.52_4961x7016.png",
+      "bytes": 32697023,
+      "sha256": "2a853c0cae567cc385dd07f9871bdfa8e30d877d46c19d3c68baffa490451a07"
+    },
+    "centre": [
+      1906,
+      2783
+    ],
+    "edgeOffset": 258,
+    "join": [
+      1920,
+      2944,
+      256,
+      256
+    ],
+    "resolution": [
+      4961,
+      7016
+    ],
+    "ppi": 300,
+    "profile": "sRGB",
+    "opaque": true,
+    "joinDifference": {
+      "maxChannelDifference": 0,
+      "meanChannelDifference": 0.0
+    },
+    "nativeCropCentres": {
+      "Edge of the opening": [
+        2133,
+        2783
+      ],
+      "Inner material": [
+        2282,
+        3227
+      ],
+      "Middle pigments": [
+        2381,
+        4420
+      ],
+      "Outer surface": [
+        3373,
+        1544
+      ]
+    }
+  },
+  {
+    "title": "Seed 85",
+    "slug": "seed-85",
+    "row": "automatic",
+    "index": 4,
+    "variant": 0,
+    "master": true,
+    "description": "An orange bank drives diagonally across a blue field toward a narrow dark opening.",
+    "details": [
+      [
+        0.47,
+        0.36
+      ],
+      [
+        0.53,
+        0.54
+      ],
+      [
+        0.73,
+        0.65
+      ]
+    ],
+    "id": "e1c97fe63bcfc00c63d405504630ed2bad863126b3605babb69c1c5b5a99a536",
+    "artworkId": "e1c97fe63bcfc00c63d405504630ed2bad863126b3605babb69c1c5b5a99a536",
+    "record": "evidence/records/seed-85.json",
+    "print": {
+      "file": "evidence/a2/O_e1c97fe63bcf_seed-85_t-0.52_4961x7016.png",
+      "bytes": 33779002,
+      "sha256": "358edd3eac0eb864e89321c0a95ceaccbbba8f5c31e394264fdd6152e5cd4244"
+    },
+    "centre": [
+      1680,
+      2439
+    ],
+    "edgeOffset": 296,
+    "join": [
+      1920,
+      2944,
+      256,
+      256
+    ],
+    "resolution": [
+      4961,
+      7016
+    ],
+    "ppi": 300,
+    "profile": "sRGB",
+    "opaque": true,
+    "joinDifference": {
+      "maxChannelDifference": 0,
+      "meanChannelDifference": 0.0
+    },
+    "nativeCropCentres": {
+      "Edge of the opening": [
+        1940,
+        2439
+      ],
+      "Inner material": [
+        2332,
+        2526
+      ],
+      "Middle pigments": [
+        2629,
+        3789
+      ],
+      "Outer surface": [
+        3622,
+        4560
+      ]
+    }
+  },
+  {
+    "title": "Seed 101",
+    "slug": "seed-101",
+    "row": "automatic-alternates",
+    "index": 5,
+    "variant": 1,
+    "master": true,
+    "description": "A knife-thin orange seam turns through blue and green before the green breaks down at the edge.",
+    "details": [
+      [
+        0.46,
+        0.71
+      ],
+      [
+        0.6,
+        0.68
+      ],
+      [
+        0.74,
+        0.26
+      ]
+    ],
+    "id": "45c23a9dfd1350cff08a94e754f23b99fb4dfc41045cca4f4a7ce8afc573f8be",
+    "artworkId": "45c23a9dfd1350cff08a94e754f23b99fb4dfc41045cca4f4a7ce8afc573f8be",
+    "record": "evidence/records/seed-101.json",
+    "print": {
+      "file": "evidence/a2/O_45c23a9dfd13_seed-101_t-0.52_4961x7016.png",
+      "bytes": 35784512,
+      "sha256": "b24ff09d924375ca128ed6ae698450c368df7537fc31eccee51ffe3298322cf7"
+    },
+    "centre": [
+      1772,
+      4576
+    ],
+    "edgeOffset": 434,
+    "join": [
+      1920,
+      2944,
+      256,
+      256
+    ],
+    "resolution": [
+      4961,
+      7016
+    ],
+    "ppi": 300,
+    "profile": "sRGB",
+    "opaque": true,
+    "joinDifference": {
+      "maxChannelDifference": 0,
+      "meanChannelDifference": 0.0
+    },
+    "nativeCropCentres": {
+      "Edge of the opening": [
+        2154,
+        4576
+      ],
+      "Inner material": [
+        2282,
+        4981
+      ],
+      "Middle pigments": [
+        2977,
+        4771
+      ],
+      "Outer surface": [
+        3671,
+        1824
+      ]
+    }
+  },
+  {
+    "title": "Seed 65",
+    "slug": "seed-65",
+    "row": "required",
+    "index": 2,
+    "variant": 1,
+    "master": false,
+    "description": "Angular orange deposits meet a broad cyan field around a narrow, slanted opening.",
+    "id": "db61400912746e524fb826c2c64d589ae59d9cb5cd6c8695b9d40e409bd73d30",
+    "artworkId": "db61400912746e524fb826c2c64d589ae59d9cb5cd6c8695b9d40e409bd73d30",
+    "record": "evidence/records/seed-65.json"
+  },
+  {
+    "title": "Seed 79",
+    "slug": "seed-79",
+    "row": "required",
+    "index": 6,
+    "variant": 0,
+    "master": false,
+    "description": "Wide gold seams cross the sheet horizontally, leaving an opening within a quiet teal pocket.",
+    "id": "a628be31e7548e4515047edaa046ccb791c99f4e1183c4512327bda084ad07b3",
+    "artworkId": "a628be31e7548e4515047edaa046ccb791c99f4e1183c4512327bda084ad07b3",
+    "record": "evidence/records/seed-79.json"
+  },
+  {
+    "title": "Moment 39236",
+    "slug": "moment-39236",
+    "row": "genesis",
+    "index": 2,
+    "variant": 2,
+    "master": false,
+    "description": "A broken yellow passage turns into violet while a broad cobalt field sweeps past the opening.",
+    "id": "9a45357a55d8407efd3a52a12ccb2a84abc6474fd14496893ac98cda3b5298a4",
+    "artworkId": "9a45357a55d8407efd3a52a12ccb2a84abc6474fd14496893ac98cda3b5298a4",
+    "record": "evidence/records/moment-39236.json"
+  }
+]

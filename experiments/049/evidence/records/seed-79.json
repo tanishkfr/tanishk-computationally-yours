@@ -1,0 +1,73 @@
+{
+  "rendererVersion": "049-v1",
+  "config": {
+    "time": 0.52,
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 1,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1,
+    "seed": 79,
+    "composition": "auto",
+    "harmony": "auto",
+    "spiral": "irregular",
+    "spiralStrength": "balanced",
+    "spiralVoid": "reduced",
+    "spiralPull": "moderate",
+    "spiralDepth": "shallow",
+    "horizonSize": "medium",
+    "horizonPosition": "seeded",
+    "compression": "balanced"
+  },
+  "moments": [
+    0,
+    0.14,
+    0.22,
+    0.52,
+    0.81,
+    1
+  ],
+  "genesis": {
+    "schemaVersion": 1,
+    "derivationVersion": "genesis-sha256-v1",
+    "mode": "Manual",
+    "derivedSeed": 79,
+    "initialConfig": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 79,
+      "composition": "auto",
+      "harmony": "auto"
+    },
+    "rendererVersion": "039",
+    "originId": "81c1b3dbd793ca238e03348648efa859776bb05ca7878f3d8485954e2e6e0f60"
+  },
+  "artworkId": "a628be31e7548e4515047edaa046ccb791c99f4e1183c4512327bda084ad07b3",
+  "collectionId": "8f6bcd449b3f4de6b5671330f91dcef9c8d0bc239c05e8d672a4132c74fca443",
+  "printArtworkIds": [
+    "ab600307657fff60ce1edc32ea2b5d8e1a560fb7b07690a4606e856b971db9b1",
+    "584464711afddf06e62f959946bd3d260efbb6d4d99fc2c0b183d31f073ad1a2",
+    "37d050d966c40248b88b54a6fb8570c2d0fb99c3ed3e91f211a1c4ab2183e159",
+    "a628be31e7548e4515047edaa046ccb791c99f4e1183c4512327bda084ad07b3",
+    "f3b6c96dc345f4784be30d57bd85b25e7feaf11bce30d8fa1634b57170cfb2e6",
+    "e59b3328c67196a486d3271fd1467eb53942c7ecbb359df467ba79d88ab66998"
+  ]
+}

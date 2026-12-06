@@ -1,0 +1,17 @@
+✔ canonical keys, UTC Moment, seed and origin are stable (20.7325ms)
+✔ Daily uses the UTC date and only changes on explicit construction (2.4389ms)
+✔ astronomical phase tracks reference new and full moons approximately (0.2349ms)
+✔ artwork and collection IDs change while origin stays fixed (1.198ms)
+✔ mass is conserved, radius grows, and matter reaches the horizon (339.5544ms)
+✔ line crossing the entire horizon is split at its boundary (0.4104ms)
+✔ fragmentation splits existing mass instead of adding mass (46.1005ms)
+✔ rendered matter segments stay outside the horizon (96.793ms)
+✔ seeking another time does not change a seeded render (138.5156ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 732.7095

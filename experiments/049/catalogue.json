@@ -1,0 +1,55 @@
+[
+  {
+    "number": "049 · 01",
+    "title": "Vermilion Plume",
+    "description": "A broad magenta bank carries a broken orange-and-cobalt passage to a tilted opening.",
+    "preview": "evidence/finalists/vermilion-plume.jpg",
+    "record": "evidence/records/vermilion-plume.json",
+    "print": "evidence/a2/O_f3ae0c587dc8_seed-305572_t-0.52_4961x7016.png"
+  },
+  {
+    "number": "049 · 02",
+    "title": "Seed 76",
+    "description": "A red seam enters from the top, folds through wide green pigment and breaks against the opening.",
+    "preview": "evidence/finalists/seed-76.jpg",
+    "record": "evidence/records/seed-76.json",
+    "print": "evidence/a2/O_b2f38becc9ab_seed-76_t-0.52_4961x7016.png"
+  },
+  {
+    "number": "049 · 03",
+    "title": "Seed 85",
+    "description": "An orange bank drives diagonally across a blue field toward a narrow dark opening.",
+    "preview": "evidence/finalists/seed-85.jpg",
+    "record": "evidence/records/seed-85.json",
+    "print": "evidence/a2/O_e1c97fe63bcf_seed-85_t-0.52_4961x7016.png"
+  },
+  {
+    "number": "049 · 04",
+    "title": "Seed 101",
+    "description": "A knife-thin orange seam turns through blue and green before the green breaks down at the edge.",
+    "preview": "evidence/finalists/seed-101.jpg",
+    "record": "evidence/records/seed-101.json",
+    "print": "evidence/a2/O_45c23a9dfd13_seed-101_t-0.52_4961x7016.png"
+  },
+  {
+    "number": "049 · 05",
+    "title": "Seed 65",
+    "description": "Angular orange deposits meet a broad cyan field around a narrow, slanted opening.",
+    "preview": "evidence/finalists/seed-65.jpg",
+    "record": "evidence/records/seed-65.json"
+  },
+  {
+    "number": "049 · 06",
+    "title": "Seed 79",
+    "description": "Wide gold seams cross the sheet horizontally, leaving an opening within a quiet teal pocket.",
+    "preview": "evidence/finalists/seed-79.jpg",
+    "record": "evidence/records/seed-79.json"
+  },
+  {
+    "number": "049 · 07",
+    "title": "Moment 39236",
+    "description": "A broken yellow passage turns into violet while a broad cobalt field sweeps past the opening.",
+    "preview": "evidence/finalists/moment-39236.jpg",
+    "record": "evidence/records/moment-39236.json"
+  }
+]

@@ -1,0 +1,164 @@
+{
+  "archiveChecks": [
+    {
+      "title": "Vermilion Plume",
+      "renderer": "045",
+      "current": "a5cf142aaa58a1c0598fade9c4c16d39332f96e7b96d1a2df28c90b351bf834e",
+      "archivedPress": "a5cf142aaa58a1c0598fade9c4c16d39332f96e7b96d1a2df28c90b351bf834e",
+      "savedPng": "a5cf142aaa58a1c0598fade9c4c16d39332f96e7b96d1a2df28c90b351bf834e",
+      "matchesSaved": true
+    },
+    {
+      "title": "Vermilion Plume",
+      "renderer": "047 Hybrid",
+      "current": "b8c1b45998517a8f8a0b6f43afd02c5db820c325e2af30f4f47377f1258cee32",
+      "archivedPress": "b8c1b45998517a8f8a0b6f43afd02c5db820c325e2af30f4f47377f1258cee32",
+      "savedPng": "b8c1b45998517a8f8a0b6f43afd02c5db820c325e2af30f4f47377f1258cee32",
+      "matchesSaved": true
+    },
+    {
+      "title": "Vermilion Plume",
+      "renderer": "048 Native",
+      "current": "20467d192ac0549dfa1b6ab522f596e2ee848d3e9c77568df1fd9ca22b0849b3",
+      "archivedPress": "20467d192ac0549dfa1b6ab522f596e2ee848d3e9c77568df1fd9ca22b0849b3",
+      "savedPng": "20467d192ac0549dfa1b6ab522f596e2ee848d3e9c77568df1fd9ca22b0849b3",
+      "matchesSaved": true
+    },
+    {
+      "title": "Vermilion Plume",
+      "renderer": "048 Reprojected",
+      "current": "adaede556d72b10540cef41893d5073455b6b991ef8f51786ed240e4d4828764",
+      "archivedPress": "adaede556d72b10540cef41893d5073455b6b991ef8f51786ed240e4d4828764",
+      "savedPng": "adaede556d72b10540cef41893d5073455b6b991ef8f51786ed240e4d4828764",
+      "matchesSaved": true
+    },
+    {
+      "title": "Teal Fault",
+      "renderer": "045",
+      "current": "5081e6fef169718ad4608ba24d3a05a70fc611951094c0ba3dcdab83328befe7",
+      "archivedPress": "5081e6fef169718ad4608ba24d3a05a70fc611951094c0ba3dcdab83328befe7",
+      "savedPng": "5081e6fef169718ad4608ba24d3a05a70fc611951094c0ba3dcdab83328befe7",
+      "matchesSaved": true
+    },
+    {
+      "title": "Teal Fault",
+      "renderer": "047 Hybrid",
+      "current": "0ffe231bfb7e289bcca02ca4083364c7ec5ffb90fce127b8dfc97b17c241b938",
+      "archivedPress": "0ffe231bfb7e289bcca02ca4083364c7ec5ffb90fce127b8dfc97b17c241b938",
+      "savedPng": "0ffe231bfb7e289bcca02ca4083364c7ec5ffb90fce127b8dfc97b17c241b938",
+      "matchesSaved": true
+    },
+    {
+      "title": "Teal Fault",
+      "renderer": "048 Native",
+      "current": "1840b9b2606fc7646f4b674eee413ff1a04cd28e4d8826cca960cdd6ac5db422",
+      "archivedPress": "1840b9b2606fc7646f4b674eee413ff1a04cd28e4d8826cca960cdd6ac5db422",
+      "savedPng": "1840b9b2606fc7646f4b674eee413ff1a04cd28e4d8826cca960cdd6ac5db422",
+      "matchesSaved": true
+    },
+    {
+      "title": "Teal Fault",
+      "renderer": "048 Reprojected",
+      "current": "fb4f71b7a3c1423144550984bd495d29bd4e5043badd86d8bd8ddea043a3b54b",
+      "archivedPress": "fb4f71b7a3c1423144550984bd495d29bd4e5043badd86d8bd8ddea043a3b54b",
+      "savedPng": "fb4f71b7a3c1423144550984bd495d29bd4e5043badd86d8bd8ddea043a3b54b",
+      "matchesSaved": true
+    },
+    {
+      "title": "Orange Descent",
+      "renderer": "045",
+      "current": "ef12da3de8abde40c1c26aa6247588cc61e906fa60caffd6e9cd7b10a933f196",
+      "archivedPress": "ef12da3de8abde40c1c26aa6247588cc61e906fa60caffd6e9cd7b10a933f196",
+      "savedPng": "ef12da3de8abde40c1c26aa6247588cc61e906fa60caffd6e9cd7b10a933f196",
+      "matchesSaved": true
+    },
+    {
+      "title": "Orange Descent",
+      "renderer": "047 Hybrid",
+      "current": "51157258f73b4003148bce5b559550fbda33095efe03a5bb9fa6ead1afedaff5",
+      "archivedPress": "51157258f73b4003148bce5b559550fbda33095efe03a5bb9fa6ead1afedaff5",
+      "savedPng": "51157258f73b4003148bce5b559550fbda33095efe03a5bb9fa6ead1afedaff5",
+      "matchesSaved": true
+    },
+    {
+      "title": "Orange Descent",
+      "renderer": "048 Native",
+      "current": "580fcc8fa081744f81a23684973cd55508c52986ec7e19c5be8289e226d98e6d",
+      "archivedPress": "580fcc8fa081744f81a23684973cd55508c52986ec7e19c5be8289e226d98e6d",
+      "savedPng": "580fcc8fa081744f81a23684973cd55508c52986ec7e19c5be8289e226d98e6d",
+      "matchesSaved": true
+    },
+    {
+      "title": "Orange Descent",
+      "renderer": "048 Reprojected",
+      "current": "d546c35536c44c178807993297af14ab3ae44085fdcd70934e113b679a1d3ad3",
+      "archivedPress": "d546c35536c44c178807993297af14ab3ae44085fdcd70934e113b679a1d3ad3",
+      "savedPng": "d546c35536c44c178807993297af14ab3ae44085fdcd70934e113b679a1d3ad3",
+      "matchesSaved": true
+    }
+  ],
+  "errors": [],
+  "layout": {
+    "320": {
+      "horizontalOverflow": false,
+      "controlsFocusable": true
+    },
+    "390": {
+      "horizontalOverflow": false,
+      "controlsFocusable": true
+    }
+  },
+  "browser": "159.0.8154.6",
+  "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+  "keyboardStudySelection": true,
+  "accessibility": [],
+  "reproduction": {
+    "fingerprint": "630f5fd84f758663409cb0fb17a3b5a9cfc73287ff662a8389de54c234dee45f",
+    "artworkId": "6632e1581c4e818822fcb75641c955bcb0003d1ab374df59e5ee46ebb54db086",
+    "originId": "1bffe76f801ace02e78c31c96a71c40a8ccc39e0827bde3e2825c5e43af47368",
+    "historicalVersions": [
+      "039",
+      "047-v1",
+      "048-v1"
+    ],
+    "restoredHistoricalRecords": 5,
+    "invalidRecordPreservedArtwork": true,
+    "restoredArchivedLocalStorage": true
+  },
+  "tiles": {
+    "width": 420,
+    "height": 594,
+    "tileSize": 127,
+    "maxChannelDifference": 0
+  },
+  "exports": {
+    "png": "O_6632e1581c4e_seed-4_t-0.52_420x594.png",
+    "zip": "O_seed-4_six-prints_review.zip",
+    "zipEntries": 8
+  },
+  "catalogue": {
+    "artworks": 15,
+    "candidateRestored": true,
+    "downloadableMasters": 4
+  },
+  "fallback": {
+    "artworks": 15,
+    "preparedDownloadsAvailable": true
+  },
+  "motion": [
+    {
+      "file": "motion.mp4",
+      "duration": 8,
+      "playedToEnd": true,
+      "width": 840,
+      "height": 594
+    },
+    {
+      "file": "motion-matched.mp4",
+      "duration": 8,
+      "playedToEnd": true,
+      "width": 840,
+      "height": 594
+    }
+  ]
+}

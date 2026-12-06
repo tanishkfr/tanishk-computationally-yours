@@ -1,0 +1,260 @@
+[
+  {
+    "title": "Vermilion Plume",
+    "artworkId": "f3ae0c587dc85e7660d91ed67e4bf5621e5072e8f408475d7ae81e0f1344ca65",
+    "record": {
+      "rendererVersion": "049-v1",
+      "config": {
+        "seed": 305572,
+        "time": 0.52,
+        "composition": "auto",
+        "harmony": "auto",
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "spiral": "synthesis",
+        "spiralStrength": "balanced",
+        "spiralVoid": "reduced",
+        "spiralPull": "moderate",
+        "spiralDepth": "shallow",
+        "horizonSize": "medium",
+        "horizonPosition": "seeded",
+        "compression": "balanced"
+      },
+      "moments": [
+        0,
+        0.14,
+        0.22,
+        0.52,
+        0.81,
+        1
+      ],
+      "genesis": {
+        "schemaVersion": 1,
+        "derivationVersion": "genesis-sha256-v1",
+        "mode": "Moment",
+        "timestampUtc": "2026-12-01T17:18:59.500Z",
+        "lunarVersion": "mean-synodic-2024-v1",
+        "astronomy": {
+          "phase": 0.74424846,
+          "illumination": 0.51806505
+        },
+        "derivedSeed": 305572,
+        "initialConfig": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 305572,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "rendererVersion": "039",
+        "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd"
+      },
+      "artworkId": "f3ae0c587dc85e7660d91ed67e4bf5621e5072e8f408475d7ae81e0f1344ca65",
+      "collectionId": "ed661346e0653f0a17c9be4c695c10fb6bdf244a2747bf81060407a9ef97d425",
+      "printArtworkIds": [
+        "d4fb1ab8eeb590790aaf80ed3a548ba303d69d7593b220e54e597baf628b5274",
+        "c7a5b548e397e8efadf7920c29abbfcbe0ca13598fcda279a914f992f3b27e8d",
+        "595a1600b7cf455a40309c1841d5781d5c6df50d31ea9d32da2ad1d4233ba9ec",
+        "f3ae0c587dc85e7660d91ed67e4bf5621e5072e8f408475d7ae81e0f1344ca65",
+        "bd43490181aefc188f64b04e8616e0fbf3715ef2861f5b50a2a4954031ba6642",
+        "98a64d4ab9c792a2e73d6c8ed1c23e37d18b025f0d71039b8d6cd0f1a46b3ae7"
+      ]
+    },
+    "frames": 192,
+    "fps": 24,
+    "timeline": [
+      0,
+      1
+    ]
+  },
+  {
+    "title": "Seed 70",
+    "artworkId": "611443cb4b973caeccebd76a2f7f9fcd8ba504b90f058878d920c47528449661",
+    "record": {
+      "rendererVersion": "049-v1",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 70,
+        "composition": "auto",
+        "harmony": "auto",
+        "spiral": "synthesis",
+        "spiralStrength": "balanced",
+        "spiralVoid": "reduced",
+        "spiralPull": "moderate",
+        "spiralDepth": "shallow",
+        "horizonSize": "medium",
+        "horizonPosition": "seeded",
+        "compression": "balanced"
+      },
+      "moments": [
+        0,
+        0.14,
+        0.22,
+        0.52,
+        0.81,
+        1
+      ],
+      "genesis": {
+        "schemaVersion": 1,
+        "derivationVersion": "genesis-sha256-v1",
+        "mode": "Manual",
+        "derivedSeed": 70,
+        "initialConfig": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 70,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "rendererVersion": "039",
+        "originId": "5d009dd1086b24eae53a7c297f1691236f4e0a20f527ef504eed8a3e5efc6164"
+      },
+      "artworkId": "611443cb4b973caeccebd76a2f7f9fcd8ba504b90f058878d920c47528449661",
+      "collectionId": "1577054548e34f1e5992d0311257ac8ed15c48a83153dd6710e5546434e30e58",
+      "printArtworkIds": [
+        "af176c5c6dd4840475302201ea731062f1001b4747a15c7a94022c8995371f33",
+        "9a283a8f3b28956ff0a5e4c5f37f6fa99c64151c75b3917edde117ee5ed9e57a",
+        "4b6a7a350d33da691ce5bd05e904c5fec00fb68d3b7c9ca24e9274d339d5e854",
+        "611443cb4b973caeccebd76a2f7f9fcd8ba504b90f058878d920c47528449661",
+        "e2ead0e07fc2b716506b4a03e5ff74508f4dadf997404dd9e31c620af3ef23a2",
+        "21df5702363719d4c9a0007f0979191cb19bde661dfe8e826c9a093b66f66fde"
+      ]
+    },
+    "frames": 192,
+    "fps": 24,
+    "timeline": [
+      0,
+      1
+    ]
+  },
+  {
+    "title": "Vermilion Plume / 048 Native",
+    "artworkId": "deb5410b363d09673a9615127c1a1a4b578d738c664ee31879f493bd42fc4e83",
+    "record": {
+      "rendererVersion": "048-v1",
+      "config": {
+        "seed": 305572,
+        "time": 0.52,
+        "composition": "auto",
+        "harmony": "auto",
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "spiral": "native",
+        "spiralStrength": "balanced",
+        "spiralVoid": "absent",
+        "spiralPull": "moderate",
+        "spiralDepth": "flat"
+      },
+      "moments": [
+        0,
+        0.14,
+        0.22,
+        0.52,
+        0.81,
+        1
+      ],
+      "genesis": {
+        "schemaVersion": 1,
+        "derivationVersion": "genesis-sha256-v1",
+        "mode": "Moment",
+        "timestampUtc": "2026-12-01T17:18:59.500Z",
+        "lunarVersion": "mean-synodic-2024-v1",
+        "astronomy": {
+          "phase": 0.74424846,
+          "illumination": 0.51806505
+        },
+        "derivedSeed": 305572,
+        "initialConfig": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 305572,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "rendererVersion": "039",
+        "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd"
+      },
+      "artworkId": "deb5410b363d09673a9615127c1a1a4b578d738c664ee31879f493bd42fc4e83",
+      "collectionId": "36c76e610f8dd67d5c01d228dc8b13025a9e6363eb2606a6173b3193071c10a0",
+      "printArtworkIds": [
+        "41f5b31a33edd551423e796e9e14a463f004aab513784e3c8f32c95bd4517bc9",
+        "f0aaba98026809b52a1eb63937d6973c04b8dc5dd55faf3df8ba59e2c35aa10c",
+        "76f4af722b2b4f1aaa686950a77ac4857c0e55c5dc49660ab38532ca28659546",
+        "deb5410b363d09673a9615127c1a1a4b578d738c664ee31879f493bd42fc4e83",
+        "a8bb3fe796c0064c7ac96bf30679c9dd221d4e0455da27d5f8c4d59ce2be5cac",
+        "08e763b80ffa03707bab905fd69d13555792f2dd6aafa6f77969bcfc78a9d663"
+      ]
+    },
+    "frames": 192,
+    "fps": 24,
+    "timeline": [
+      0,
+      1
+    ]
+  }
+]

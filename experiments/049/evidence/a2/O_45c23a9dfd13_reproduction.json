@@ -1,0 +1,73 @@
+{
+  "rendererVersion": "049-v1",
+  "config": {
+    "seed": 101,
+    "time": 0.52,
+    "composition": "auto",
+    "harmony": "auto",
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 1,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1,
+    "spiral": "dissolution",
+    "spiralStrength": "balanced",
+    "spiralVoid": "reduced",
+    "spiralPull": "moderate",
+    "spiralDepth": "shallow",
+    "horizonSize": "medium",
+    "horizonPosition": "seeded",
+    "compression": "balanced"
+  },
+  "moments": [
+    0,
+    0.14,
+    0.22,
+    0.52,
+    0.81,
+    1
+  ],
+  "genesis": {
+    "schemaVersion": 1,
+    "derivationVersion": "genesis-sha256-v1",
+    "mode": "Manual",
+    "derivedSeed": 101,
+    "initialConfig": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 101,
+      "composition": "auto",
+      "harmony": "auto"
+    },
+    "rendererVersion": "039",
+    "originId": "0628fa1b8483c4cebffded93b9c132a6a4fd57c74719da87444107e6855e31dc"
+  },
+  "artworkId": "45c23a9dfd1350cff08a94e754f23b99fb4dfc41045cca4f4a7ce8afc573f8be",
+  "collectionId": "05920713d8f726c2ce81a729f4f675608760ecc357fde1c3db0ecb3e019d74b1",
+  "printArtworkIds": [
+    "1cb57b5f292935d38c4a3731b974a39d179f3418f69ca80d9dd3b804eee3f740",
+    "8ba86d5e52be2d273aee176aa84050e9e6ee7778566ba3339e435b2305a844c7",
+    "749fb2768c31dafe577782e6aa7688303ed93330842f082a13ba1be6dcc2c509",
+    "45c23a9dfd1350cff08a94e754f23b99fb4dfc41045cca4f4a7ce8afc573f8be",
+    "ff7a65a325f29ba0d64d4eccb041d897ce6f1afd944efc840ace8f1602e766cc",
+    "0a456fcb3f7881e54fb4b97a996d61bbaf6a50e2c3955b40468bd435b9f16770"
+  ]
+}

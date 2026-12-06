@@ -1,0 +1,73 @@
+{
+  "rendererVersion": "049-v1",
+  "config": {
+    "time": 0.52,
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 1,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1,
+    "seed": 85,
+    "composition": "auto",
+    "harmony": "auto",
+    "spiral": "synthesis",
+    "spiralStrength": "balanced",
+    "spiralVoid": "reduced",
+    "spiralPull": "moderate",
+    "spiralDepth": "shallow",
+    "horizonSize": "medium",
+    "horizonPosition": "seeded",
+    "compression": "balanced"
+  },
+  "moments": [
+    0,
+    0.14,
+    0.22,
+    0.52,
+    0.81,
+    1
+  ],
+  "genesis": {
+    "schemaVersion": 1,
+    "derivationVersion": "genesis-sha256-v1",
+    "mode": "Manual",
+    "derivedSeed": 85,
+    "initialConfig": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 85,
+      "composition": "auto",
+      "harmony": "auto"
+    },
+    "rendererVersion": "039",
+    "originId": "876b942317d0dc889380ec31c68a0889aca91a6d9706a6e7c6201c3e4c9464c2"
+  },
+  "artworkId": "e1c97fe63bcfc00c63d405504630ed2bad863126b3605babb69c1c5b5a99a536",
+  "collectionId": "caa248fd5097e5d40170a97f83e1f7b0b647653895792f337fbf8968d707a443",
+  "printArtworkIds": [
+    "f13ffbc5940fc7274dbcbf984f56f09a76d8c0146a4da3ae8c2500731361af81",
+    "6a63e4376867e401b676b6a9f0a6b2f7ca0502f962c3070bdcfa81fcf73e9b50",
+    "86c6577bfc2338c16d58ec3410425364e23357d82b8903406861194875c5358f",
+    "e1c97fe63bcfc00c63d405504630ed2bad863126b3605babb69c1c5b5a99a536",
+    "8fd550be663be0d0db00bf089de625356157e11ff8ba810ca33944c205499011",
+    "04007b9ca0f2269cc6c13d9c5f1482bfaf9e9d235dad434feaaf1d67b3cfc0b2"
+  ]
+}

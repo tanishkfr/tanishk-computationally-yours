@@ -1,0 +1,79 @@
+{
+  "rendererVersion": "049-v1",
+  "config": {
+    "time": 0.52,
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 1,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1,
+    "seed": 39236,
+    "composition": "auto",
+    "harmony": "auto",
+    "spiral": "synthesis",
+    "spiralStrength": "balanced",
+    "spiralVoid": "reduced",
+    "spiralPull": "moderate",
+    "spiralDepth": "shallow",
+    "horizonSize": "medium",
+    "horizonPosition": "seeded",
+    "compression": "balanced"
+  },
+  "moments": [
+    0,
+    0.14,
+    0.22,
+    0.52,
+    0.81,
+    1
+  ],
+  "genesis": {
+    "schemaVersion": 1,
+    "derivationVersion": "genesis-sha256-v1",
+    "mode": "Moment",
+    "timestampUtc": "2026-12-01T17:19:01.581Z",
+    "lunarVersion": "mean-synodic-2024-v1",
+    "astronomy": {
+      "phase": 0.74424928,
+      "illumination": 0.51806249
+    },
+    "derivedSeed": 39236,
+    "initialConfig": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 39236,
+      "composition": "auto",
+      "harmony": "auto"
+    },
+    "rendererVersion": "039",
+    "originId": "5d95eae5b748b37dab2518fae30069d5c0e3c254b8478d5888ae7eeb4e3546c0"
+  },
+  "artworkId": "9a45357a55d8407efd3a52a12ccb2a84abc6474fd14496893ac98cda3b5298a4",
+  "collectionId": "484c5363d8afb36089aeb6ac8e4ca45e35a612818e354ef746118344ffdcfeed",
+  "printArtworkIds": [
+    "59813b7ae618fe826ca24b4ff9948f3ee5557aa91757cb14d4b262c4ba89a6e4",
+    "cae7d6cbaf7c48c42805924c814284b26f9b659d8caa20322601ff25a36210f1",
+    "e7d021f4d1ed5eea50178510a3d2c444dc8aa68ee3d98ccd3c96961212125e4c",
+    "9a45357a55d8407efd3a52a12ccb2a84abc6474fd14496893ac98cda3b5298a4",
+    "1e04cfe785bcb869142578c1204d53d971b7fdc4a61293db8e61bd316f536f4a",
+    "a1033c48c34a94261faee367620982bddc0b4e8bf6b8f7d723413a008c69ad0e"
+  ]
+}

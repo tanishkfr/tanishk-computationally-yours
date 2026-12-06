@@ -1,0 +1,79 @@
+{
+  "rendererVersion": "049-v1",
+  "config": {
+    "seed": 305572,
+    "time": 0.52,
+    "composition": "auto",
+    "harmony": "auto",
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 1,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1,
+    "spiral": "synthesis",
+    "spiralStrength": "balanced",
+    "spiralVoid": "reduced",
+    "spiralPull": "moderate",
+    "spiralDepth": "shallow",
+    "horizonSize": "medium",
+    "horizonPosition": "seeded",
+    "compression": "balanced"
+  },
+  "moments": [
+    0,
+    0.14,
+    0.22,
+    0.52,
+    0.81,
+    1
+  ],
+  "genesis": {
+    "schemaVersion": 1,
+    "derivationVersion": "genesis-sha256-v1",
+    "mode": "Moment",
+    "timestampUtc": "2026-12-01T17:18:59.500Z",
+    "lunarVersion": "mean-synodic-2024-v1",
+    "astronomy": {
+      "phase": 0.74424846,
+      "illumination": 0.51806505
+    },
+    "derivedSeed": 305572,
+    "initialConfig": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 305572,
+      "composition": "auto",
+      "harmony": "auto"
+    },
+    "rendererVersion": "039",
+    "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd"
+  },
+  "artworkId": "f3ae0c587dc85e7660d91ed67e4bf5621e5072e8f408475d7ae81e0f1344ca65",
+  "collectionId": "ed661346e0653f0a17c9be4c695c10fb6bdf244a2747bf81060407a9ef97d425",
+  "printArtworkIds": [
+    "d4fb1ab8eeb590790aaf80ed3a548ba303d69d7593b220e54e597baf628b5274",
+    "c7a5b548e397e8efadf7920c29abbfcbe0ca13598fcda279a914f992f3b27e8d",
+    "595a1600b7cf455a40309c1841d5781d5c6df50d31ea9d32da2ad1d4233ba9ec",
+    "f3ae0c587dc85e7660d91ed67e4bf5621e5072e8f408475d7ae81e0f1344ca65",
+    "bd43490181aefc188f64b04e8616e0fbf3715ef2861f5b50a2a4954031ba6642",
+    "98a64d4ab9c792a2e73d6c8ed1c23e37d18b025f0d71039b8d6cd0f1a46b3ae7"
+  ]
+}

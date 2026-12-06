@@ -1,0 +1,137 @@
+[
+  {
+    "title": "Vermilion Plume",
+    "canvas": [
+      4961,
+      7016
+    ],
+    "crop": [
+      2420,
+      3348,
+      320,
+      320
+    ],
+    "cells": [
+      {
+        "label": "045",
+        "renderId": "7de39defcf4c434fd2b1ad22f3cc095e084764b41fdf47a315c875175c9ad3f2-2",
+        "sha256": "590dde27726fafe4b2fc9018b09c18cb5d38ba7660daceb79e79661f14711ca7"
+      },
+      {
+        "label": "046",
+        "renderId": "b497aa167074a438b71c41af5a78d6f6733ef984f8765ddff444973795c6c610-2",
+        "sha256": "d4892961f53cbce92d7a3272287d770f9a37c3dd80dd97f405f60b4445c33fc0"
+      },
+      {
+        "label": "047 Hybrid",
+        "renderId": "7c8fab65a0058e7feacbb15110f90d80ebdaba5c5a42a3fdbeb8eeea9e7c3784-2",
+        "sha256": "9564dc1ed4ae28cb27c911109ca48ee90d41f7217b303acc9bb87c19868ff8d3"
+      },
+      {
+        "label": "048 Native",
+        "renderId": "deb5410b363d09673a9615127c1a1a4b578d738c664ee31879f493bd42fc4e83-2",
+        "sha256": "855a8f364654370a28a4e9250c87e597536d28aaa11142b3d82898b2ec682b4a"
+      },
+      {
+        "label": "048 Reprojected",
+        "renderId": "51aacf0ed81bcf856a39f7414c53bf10c29f41d3a5a03c789a448141532aeb52-2",
+        "sha256": "01fb4576a44edae95cf9b738967af2ab877f0389bdac9e6806ab7b575bdc4bef"
+      },
+      {
+        "label": "049 Integrated",
+        "renderId": "f3ae0c587dc85e7660d91ed67e4bf5621e5072e8f408475d7ae81e0f1344ca65-2",
+        "sha256": "0470b70a90234660e343c983be4157a59ece758798073b8d1f6ff4516c4e62cf"
+      }
+    ]
+  },
+  {
+    "title": "Teal Fault",
+    "canvas": [
+      4961,
+      7016
+    ],
+    "crop": [
+      2221,
+      3629,
+      320,
+      320
+    ],
+    "cells": [
+      {
+        "label": "045",
+        "renderId": "ab97693eb54c3670e633a9d286a66f792be3c884bb22a7ff1f1308f47a94c800-2",
+        "sha256": "2dd15fa150c02de2b14b0e18ee3af8866d3d82132f17e1cf6faeb6975012dcfe"
+      },
+      {
+        "label": "046",
+        "renderId": "70b1d112fb7b7bdf0028ff80af1daec8773f806fb2dde47db145f88e5cb52935-2",
+        "sha256": "741eba8384c5c0d8d4ecc9b3755792aa996e3f6821ebbfc5c5a646ee7ca3043a"
+      },
+      {
+        "label": "047 Hybrid",
+        "renderId": "b504069ee69033128b94b2067b60c102db56b1c50ec794c259e0375577c74de2-2",
+        "sha256": "4222e2469213b5558cc47e640edde74624b28e51a4f026d0298fae82434f460e"
+      },
+      {
+        "label": "048 Native",
+        "renderId": "d042ac14a14e180edf3b772489f48d6b156b7b974ba033c6d879cee92f424655-2",
+        "sha256": "36bf13052a740bb22a4f71167befc37fb7e1910c2e084cc05aa9a4284f3cf0d9"
+      },
+      {
+        "label": "048 Reprojected",
+        "renderId": "4c6c9143dae965dcb6aafd4ca289b64a64865b5d56cdfc2711228b7feb4d2ff2-2",
+        "sha256": "73bab72ac93e998ac941a7ace72511f7a6ad0831cf9e4a9141f51dd89b3817d2"
+      },
+      {
+        "label": "049 Integrated",
+        "renderId": "9dfffab7b5e9c0ede9cb1b75d9f513b30ae6c610d28b4bd55b55d91d0a0ad259-2",
+        "sha256": "6e2d115d485cc670afb8bd33de1c5fc534e3849fa003a7f179162ffa8b297bd6"
+      }
+    ]
+  },
+  {
+    "title": "Orange Descent",
+    "canvas": [
+      4961,
+      7016
+    ],
+    "crop": [
+      2965,
+      3208,
+      320,
+      320
+    ],
+    "cells": [
+      {
+        "label": "045",
+        "renderId": "0d3460b2f6231e69e7a78eedd39627e42fab60983da1335a4f56188c5be127ac-2",
+        "sha256": "2fadbd7ccbc65125ab039a1fa3bee25374100de7bfd18431f8f027875e49470f"
+      },
+      {
+        "label": "046",
+        "renderId": "5c2fd9719e149259d314f1dfe2b0627a6fc2effb7cd958c14a530bc350082461-2",
+        "sha256": "daf350961f473775e8c4fe02a2a5427a6d769970c3a725fd7bab6d0313eb4ad8"
+      },
+      {
+        "label": "047 Hybrid",
+        "renderId": "ecad043cea35cca931319ae34841bf80688463d41fd0a11f966a66f8c27f5db5-2",
+        "sha256": "47a3a46c9974abdad2e2a09e94de53dd3dd31ede4f74a954ddb8a9737ec15306"
+      },
+      {
+        "label": "048 Native",
+        "renderId": "3de521cefac2ed964319432de0203aeba7f72d133a9405df22f1b577f28d6e5f-2",
+        "sha256": "c2c023a865df65e7122d22b6d0e5376b1b223d6a3331ab8459e85d6feb209b3f"
+      },
+      {
+        "label": "048 Reprojected",
+        "renderId": "fd8fc02a70928c4cba98baf1edd5887db4e4a058566550fd912f778be01efd33-2",
+        "sha256": "c184464f82abc30f033f9dad5f8f314ff087fba96b5ebce878f669f12641b971"
+      },
+      {
+        "label": "049 Integrated",
+        "renderId": "3b4add4b10688ea62c4caf4e15b7f89a0ef4a1e68ecb7d448761be7141aa0661-2",
+        "sha256": "4c3a63188754fb6f22877393a6fee8b61ded287b23de330bc5ecf1952b59c931"
+      }
+    ]
+  }
+]

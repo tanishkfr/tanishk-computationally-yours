@@ -1,0 +1,12 @@
+#horizon-controls,
+#historical-controls {
+  min-inline-size: 0;
+  border: 0;
+  padding: 0;
+  margin: .65rem 0 0;
+}
+
+#spiral-options #horizon-controls legend,
+#spiral-options #historical-controls legend {
+  padding: 0;
+}

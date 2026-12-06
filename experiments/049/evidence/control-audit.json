@@ -1,0 +1,166 @@
+{
+  "sizes": [
+    {
+      "title": "Vermilion Plume",
+      "comparisons": [
+        {
+          "settings": [
+            "small",
+            "large"
+          ],
+          "maxChannelDifference": 248,
+          "meanChannelDifference": 40.5543
+        }
+      ]
+    },
+    {
+      "title": "Teal Fault",
+      "comparisons": [
+        {
+          "settings": [
+            "small",
+            "large"
+          ],
+          "maxChannelDifference": 230,
+          "meanChannelDifference": 31.4662
+        }
+      ]
+    },
+    {
+      "title": "Orange Descent",
+      "comparisons": [
+        {
+          "settings": [
+            "small",
+            "large"
+          ],
+          "maxChannelDifference": 234,
+          "meanChannelDifference": 39.9109
+        }
+      ]
+    }
+  ],
+  "positions": [
+    {
+      "title": "Vermilion Plume",
+      "comparisons": [
+        {
+          "settings": [
+            "central",
+            "offset"
+          ],
+          "maxChannelDifference": 250,
+          "meanChannelDifference": 56.6604
+        }
+      ]
+    },
+    {
+      "title": "Teal Fault",
+      "comparisons": [
+        {
+          "settings": [
+            "central",
+            "offset"
+          ],
+          "maxChannelDifference": 243,
+          "meanChannelDifference": 51.3228
+        }
+      ]
+    },
+    {
+      "title": "Orange Descent",
+      "comparisons": [
+        {
+          "settings": [
+            "central",
+            "offset"
+          ],
+          "maxChannelDifference": 237,
+          "meanChannelDifference": 53.9262
+        }
+      ]
+    }
+  ],
+  "turns": [
+    {
+      "title": "Vermilion Plume",
+      "comparisons": [
+        {
+          "settings": [
+            "loose",
+            "strong"
+          ],
+          "maxChannelDifference": 251,
+          "meanChannelDifference": 71.7242
+        }
+      ]
+    },
+    {
+      "title": "Teal Fault",
+      "comparisons": [
+        {
+          "settings": [
+            "loose",
+            "strong"
+          ],
+          "maxChannelDifference": 246,
+          "meanChannelDifference": 57.9537
+        }
+      ]
+    },
+    {
+      "title": "Orange Descent",
+      "comparisons": [
+        {
+          "settings": [
+            "loose",
+            "strong"
+          ],
+          "maxChannelDifference": 222,
+          "meanChannelDifference": 56.4117
+        }
+      ]
+    }
+  ],
+  "compression": [
+    {
+      "title": "Vermilion Plume",
+      "comparisons": [
+        {
+          "settings": [
+            "gentle",
+            "steep"
+          ],
+          "maxChannelDifference": 237,
+          "meanChannelDifference": 13.9852
+        }
+      ]
+    },
+    {
+      "title": "Teal Fault",
+      "comparisons": [
+        {
+          "settings": [
+            "gentle",
+            "steep"
+          ],
+          "maxChannelDifference": 219,
+          "meanChannelDifference": 10.6425
+        }
+      ]
+    },
+    {
+      "title": "Orange Descent",
+      "comparisons": [
+        {
+          "settings": [
+            "gentle",
+            "steep"
+          ],
+          "maxChannelDifference": 211,
+          "meanChannelDifference": 12.4527
+        }
+      ]
+    }
+  ]
+}

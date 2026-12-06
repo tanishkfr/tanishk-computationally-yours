@@ -1,0 +1,73 @@
+{
+  "rendererVersion": "049-v1",
+  "config": {
+    "time": 0.52,
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 1,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1,
+    "seed": 76,
+    "composition": "auto",
+    "harmony": "auto",
+    "spiral": "dissolution",
+    "spiralStrength": "balanced",
+    "spiralVoid": "reduced",
+    "spiralPull": "moderate",
+    "spiralDepth": "shallow",
+    "horizonSize": "medium",
+    "horizonPosition": "seeded",
+    "compression": "balanced"
+  },
+  "moments": [
+    0,
+    0.14,
+    0.22,
+    0.52,
+    0.81,
+    1
+  ],
+  "genesis": {
+    "schemaVersion": 1,
+    "derivationVersion": "genesis-sha256-v1",
+    "mode": "Manual",
+    "derivedSeed": 76,
+    "initialConfig": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 76,
+      "composition": "auto",
+      "harmony": "auto"
+    },
+    "rendererVersion": "039",
+    "originId": "028b8df073dbb664b23c4fc9d9db92fb09d496722d5f8787e09ae05397992248"
+  },
+  "artworkId": "b2f38becc9ab0e1e0d7d9578713703cbc09fe98815a31cdb0211e8fd753ebf11",
+  "collectionId": "63e04f2cccb77a7cc006879f2c58baeffedebcdad0d7cf49d3739c2d9c0996fe",
+  "printArtworkIds": [
+    "7acd0d556f57a1758d0e4fddb06dec3f9349672e424f245e2217a17f9bb06ac9",
+    "6a45685e1b438c13de95f2ceea019ccb2e50481201e0360a486325580a78ae74",
+    "0425623bacb2395b5c9b5cf66b94e511276279bcb7d819346daffa515705798a",
+    "b2f38becc9ab0e1e0d7d9578713703cbc09fe98815a31cdb0211e8fd753ebf11",
+    "e8489c3b44056cae28982d313b6df6375dc42aad420d062f414f6e097dfd5acd",
+    "86203f32058f0961d73481ab1e231f7c33ff087198ffa3a19dc62c207698366d"
+  ]
+}

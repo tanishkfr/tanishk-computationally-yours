@@ -1,0 +1,121 @@
+[
+  {
+    "title": "Vermilion Plume",
+    "slug": "vermilion-plume",
+    "row": "treatments",
+    "index": 0,
+    "variant": 4,
+    "master": true,
+    "description": "A broad magenta bank carries a broken orange-and-cobalt passage to a tilted opening.",
+    "details": [
+      [
+        0.54,
+        0.55
+      ],
+      [
+        0.31,
+        0.37
+      ],
+      [
+        0.3,
+        0.27
+      ]
+    ]
+  },
+  {
+    "title": "Seed 76",
+    "slug": "seed-76",
+    "row": "required",
+    "index": 5,
+    "variant": 1,
+    "master": true,
+    "description": "A red seam enters from the top, folds through wide green pigment and breaks against the opening.",
+    "details": [
+      [
+        0.46,
+        0.46
+      ],
+      [
+        0.48,
+        0.63
+      ],
+      [
+        0.68,
+        0.22
+      ]
+    ]
+  },
+  {
+    "title": "Seed 85",
+    "slug": "seed-85",
+    "row": "automatic",
+    "index": 4,
+    "variant": 0,
+    "master": true,
+    "description": "An orange bank drives diagonally across a blue field toward a narrow dark opening.",
+    "details": [
+      [
+        0.47,
+        0.36
+      ],
+      [
+        0.53,
+        0.54
+      ],
+      [
+        0.73,
+        0.65
+      ]
+    ]
+  },
+  {
+    "title": "Seed 101",
+    "slug": "seed-101",
+    "row": "automatic-alternates",
+    "index": 5,
+    "variant": 1,
+    "master": true,
+    "description": "A knife-thin orange seam turns through blue and green before the green breaks down at the edge.",
+    "details": [
+      [
+        0.46,
+        0.71
+      ],
+      [
+        0.6,
+        0.68
+      ],
+      [
+        0.74,
+        0.26
+      ]
+    ]
+  },
+  {
+    "title": "Seed 65",
+    "slug": "seed-65",
+    "row": "required",
+    "index": 2,
+    "variant": 1,
+    "master": false,
+    "description": "Angular orange deposits meet a broad cyan field around a narrow, slanted opening."
+  },
+  {
+    "title": "Seed 79",
+    "slug": "seed-79",
+    "row": "required",
+    "index": 6,
+    "variant": 0,
+    "master": false,
+    "description": "Wide gold seams cross the sheet horizontally, leaving an opening within a quiet teal pocket."
+  },
+  {
+    "title": "Moment 39236",
+    "slug": "moment-39236",
+    "row": "genesis",
+    "index": 2,
+    "variant": 2,
+    "master": false,
+    "description": "A broken yellow passage turns into violet while a broad cobalt field sweeps past the opening."
+  }
+]
