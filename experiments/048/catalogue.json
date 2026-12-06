@@ -1,0 +1,34 @@
+[
+  {
+    "number": "048 · 01",
+    "title": "Vermilion Plume",
+    "description": "A broken orange deposit passes between vermilion, magenta and cobalt.",
+    "preview": "evidence/candidates/vermilion-plume.jpg",
+    "record": "evidence/a2/O_bd16bf4680ad_reproduction.json",
+    "print": "evidence/a2/O_bd16bf4680ad_seed-305572_t-0.52_4961x7016.png"
+  },
+  {
+    "number": "048 · 02",
+    "title": "Seed 48",
+    "description": "A yellow seam leads into violet through a broad engraved blue field.",
+    "preview": "evidence/candidates/seed-48.jpg",
+    "record": "evidence/a2/O_f9ac61aaf689_reproduction.json",
+    "print": "evidence/a2/O_f9ac61aaf689_seed-48_t-0.52_4961x7016.png"
+  },
+  {
+    "number": "048 · 03",
+    "title": "Seed 70",
+    "description": "Ochre and yellow deposits break around an irregular blue turn.",
+    "preview": "evidence/candidates/seed-70.jpg",
+    "record": "evidence/a2/O_2b5417d412d3_reproduction.json",
+    "print": "evidence/a2/O_2b5417d412d3_seed-70_t-0.52_4961x7016.png"
+  },
+  {
+    "number": "048 · 04",
+    "title": "Seed 76",
+    "description": "A slanted green current and a narrow yellow seam recede inside red and blue material.",
+    "preview": "evidence/candidates/seed-76.jpg",
+    "record": "evidence/a2/O_26e2a2b2a156_reproduction.json",
+    "print": "evidence/a2/O_26e2a2b2a156_seed-76_t-0.52_4961x7016.png"
+  }
+]

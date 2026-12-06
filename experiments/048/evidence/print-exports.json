@@ -1,0 +1,350 @@
+[
+  {
+    "title": "Vermilion Plume",
+    "slug": "vermilion-plume",
+    "id": "bd16bf4680ad877070905cad5344412b7624d18e4142d9d45a84bb675d060262-2",
+    "description": "A broken orange deposit passes between vermilion, magenta and cobalt.",
+    "artworkId": "bd16bf4680ad877070905cad5344412b7624d18e4142d9d45a84bb675d060262",
+    "print": {
+      "file": "evidence/a2/O_bd16bf4680ad_seed-305572_t-0.52_4961x7016.png",
+      "bytes": 34705586,
+      "sha256": "dfc0ed43dd6233dccfd63bad33f5ef85bd2c386aee1add8c5cd5cfd162d5a7e0"
+    },
+    "reproduction": {
+      "file": "evidence/a2/O_bd16bf4680ad_reproduction.json",
+      "bytes": 2068,
+      "sha256": "d635bf15892326d7bf9b7748dce8887de35d014d44f1be20ae986d3cba3da689"
+    },
+    "nativeCentre": [
+      2760,
+      3746
+    ],
+    "join": [
+      1920,
+      2944,
+      256,
+      256
+    ],
+    "joinDifference": {
+      "maxChannelDifference": 0,
+      "meanChannelDifference": 0.0
+    },
+    "previewDownsampleDifference": {
+      "maxChannelDifference": 86,
+      "meanChannelDifference": 1.5877067634012079
+    },
+    "parameters": {
+      "seed": 305572,
+      "time": 0.52,
+      "composition": "auto",
+      "harmony": "auto",
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "spiral": "combined",
+      "spiralStrength": "balanced",
+      "spiralVoid": "absent",
+      "spiralPull": "moderate",
+      "spiralDepth": "flat"
+    },
+    "palette": "gen-s305572",
+    "resolution": [
+      4961,
+      7016
+    ],
+    "ppi": 300,
+    "profile": "sRGB",
+    "nativeCropCentres": {
+      "Inner turns": [
+        2760,
+        3746
+      ],
+      "Compressed structures": [
+        2183,
+        3718
+      ],
+      "Pigment boundary": [
+        1538,
+        2385
+      ],
+      "Outer surface": [
+        3622,
+        1193
+      ],
+      "Horizontal and vertical tile joins": [
+        2048,
+        3072
+      ]
+    }
+  },
+  {
+    "title": "Seed 48",
+    "slug": "seed-48",
+    "id": "f9ac61aaf68961359f34c5c86e2c5fc8d789207acbd878411a61a2c8c10248f6",
+    "description": "A yellow seam leads into violet through a broad engraved blue field.",
+    "artworkId": "f9ac61aaf68961359f34c5c86e2c5fc8d789207acbd878411a61a2c8c10248f6",
+    "print": {
+      "file": "evidence/a2/O_f9ac61aaf689_seed-48_t-0.52_4961x7016.png",
+      "bytes": 35068843,
+      "sha256": "81d3f9accb706fbbb4e31aa77601048e844282069163a14afced168a5049b925"
+    },
+    "reproduction": {
+      "file": "evidence/a2/O_f9ac61aaf689_reproduction.json",
+      "bytes": 1876,
+      "sha256": "f7664c70a387e725f8789037d9bfda6ffff4af4f38f12f5b8bc4d8868bedccbe"
+    },
+    "nativeCentre": [
+      3092,
+      3288
+    ],
+    "join": [
+      1920,
+      2944,
+      256,
+      256
+    ],
+    "joinDifference": {
+      "maxChannelDifference": 0,
+      "meanChannelDifference": 0.0
+    },
+    "previewDownsampleDifference": {
+      "maxChannelDifference": 117,
+      "meanChannelDifference": 2.4825824381379937
+    },
+    "parameters": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 48,
+      "composition": "auto",
+      "harmony": "auto",
+      "spiral": "native",
+      "spiralStrength": "balanced",
+      "spiralVoid": "absent",
+      "spiralPull": "moderate",
+      "spiralDepth": "flat"
+    },
+    "palette": "gen-s48",
+    "resolution": [
+      4961,
+      7016
+    ],
+    "ppi": 300,
+    "profile": "sRGB",
+    "nativeCropCentres": {
+      "Inner turns": [
+        3092,
+        3288
+      ],
+      "Compressed structures": [
+        2629,
+        2947
+      ],
+      "Pigment boundary": [
+        2084,
+        3298
+      ],
+      "Outer surface": [
+        1240,
+        5192
+      ],
+      "Horizontal and vertical tile joins": [
+        2048,
+        3072
+      ]
+    }
+  },
+  {
+    "title": "Seed 70",
+    "slug": "seed-70",
+    "id": "2b5417d412d3604e0c4510f1f9f10392a333c6b7f34e7b134dea8eb488385601",
+    "description": "Ochre and yellow deposits break around an irregular blue turn.",
+    "artworkId": "2b5417d412d3604e0c4510f1f9f10392a333c6b7f34e7b134dea8eb488385601",
+    "print": {
+      "file": "evidence/a2/O_2b5417d412d3_seed-70_t-0.52_4961x7016.png",
+      "bytes": 32716657,
+      "sha256": "fe0adf937f769f3f2cabd2f8a2ba08b49f039a4e9cb1ef0d031c9bc8fff6aa80"
+    },
+    "reproduction": {
+      "file": "evidence/a2/O_2b5417d412d3_reproduction.json",
+      "bytes": 1876,
+      "sha256": "a287a04bd891af4f760b36f620bde75a7aaaf8b750ead68ac9490ad95c33820f"
+    },
+    "nativeCentre": [
+      2827,
+      3062
+    ],
+    "join": [
+      1920,
+      2944,
+      256,
+      256
+    ],
+    "joinDifference": {
+      "maxChannelDifference": 0,
+      "meanChannelDifference": 0.0
+    },
+    "previewDownsampleDifference": {
+      "maxChannelDifference": 111,
+      "meanChannelDifference": 2.8186374325263213
+    },
+    "parameters": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 70,
+      "composition": "auto",
+      "harmony": "auto",
+      "spiral": "native",
+      "spiralStrength": "balanced",
+      "spiralVoid": "absent",
+      "spiralPull": "moderate",
+      "spiralDepth": "flat"
+    },
+    "palette": "gen-s70",
+    "resolution": [
+      4961,
+      7016
+    ],
+    "ppi": 300,
+    "profile": "sRGB",
+    "nativeCropCentres": {
+      "Inner turns": [
+        2827,
+        3062
+      ],
+      "Compressed structures": [
+        2530,
+        3157
+      ],
+      "Pigment boundary": [
+        3274,
+        2596
+      ],
+      "Outer surface": [
+        1091,
+        5262
+      ],
+      "Horizontal and vertical tile joins": [
+        2048,
+        3072
+      ]
+    }
+  },
+  {
+    "title": "Seed 76",
+    "slug": "seed-76",
+    "id": "26e2a2b2a1565c7783c048d3a0a912aad7631663bdf042baa8fcd001e241427a",
+    "description": "A slanted green current and a narrow yellow seam recede inside red and blue material.",
+    "artworkId": "26e2a2b2a1565c7783c048d3a0a912aad7631663bdf042baa8fcd001e241427a",
+    "print": {
+      "file": "evidence/a2/O_26e2a2b2a156_seed-76_t-0.52_4961x7016.png",
+      "bytes": 31648627,
+      "sha256": "1a8c9b970bc24df7c830622d0bec50326a8530db3fc6c73544dddf680b99bc02"
+    },
+    "reproduction": {
+      "file": "evidence/a2/O_26e2a2b2a156_reproduction.json",
+      "bytes": 1876,
+      "sha256": "3a504cd62c1d2bbad2e93daba6d56ea24d855a5346f1d38af9bac4ee9ed79867"
+    },
+    "nativeCentre": [
+      2260,
+      3416
+    ],
+    "join": [
+      1920,
+      2944,
+      256,
+      256
+    ],
+    "joinDifference": {
+      "maxChannelDifference": 0,
+      "meanChannelDifference": 0.0
+    },
+    "previewDownsampleDifference": {
+      "maxChannelDifference": 119,
+      "meanChannelDifference": 3.335475121586233
+    },
+    "parameters": {
+      "time": 0.52,
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1,
+      "seed": 76,
+      "composition": "auto",
+      "harmony": "auto",
+      "spiral": "native",
+      "spiralStrength": "balanced",
+      "spiralVoid": "absent",
+      "spiralPull": "moderate",
+      "spiralDepth": "flat"
+    },
+    "palette": "gen-s76",
+    "resolution": [
+      4961,
+      7016
+    ],
+    "ppi": 300,
+    "profile": "sRGB",
+    "nativeCropCentres": {
+      "Inner turns": [
+        2260,
+        3416
+      ],
+      "Compressed structures": [
+        2431,
+        3929
+      ],
+      "Pigment boundary": [
+        2133,
+        4701
+      ],
+      "Outer surface": [
+        1439,
+        1894
+      ],
+      "Horizontal and vertical tile joins": [
+        2048,
+        3072
+      ]
+    }
+  }
+]

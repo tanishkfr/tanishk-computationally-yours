@@ -1,0 +1,114 @@
+{
+  "browserErrors": [],
+  "layout": {
+    "320": {
+      "horizontalOverflow": false,
+      "depthControlFocusable": true
+    },
+    "390": {
+      "horizontalOverflow": false,
+      "depthControlFocusable": true
+    }
+  },
+  "archiveChecks": [
+    {
+      "title": "Collection A",
+      "baseline": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8",
+      "hybrid": "c5cb73ebc12c5d95f167798595cb6a32a167a30f0b62ceebd940d39ee6702b1f",
+      "archivedBaseline": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8",
+      "archivedHybrid": "c5cb73ebc12c5d95f167798595cb6a32a167a30f0b62ceebd940d39ee6702b1f",
+      "file": "experiments/048/evidence/baseline/seed-4.png"
+    },
+    {
+      "title": "Diagonal 1",
+      "baseline": "631e0100f20565d91162aa84a1fa86afabf2e2092b5e23a687a14ed3d6fdf3f8",
+      "hybrid": "fabf80b0bb4b16835e4ef8733807de6747436ef4e131a89a479ceb879197c30a",
+      "archivedBaseline": "631e0100f20565d91162aa84a1fa86afabf2e2092b5e23a687a14ed3d6fdf3f8",
+      "archivedHybrid": "fabf80b0bb4b16835e4ef8733807de6747436ef4e131a89a479ceb879197c30a",
+      "file": "experiments/048/evidence/baseline/seed-1.png"
+    },
+    {
+      "title": "Teal Fault",
+      "baseline": "2e07430a32d2c5ccd33d99bca4c90bbec3e7ae378454215d4a02eeb926318e05",
+      "hybrid": "5118de623cb59617648b93280a3a7b0d303d1b3c4c0d2e66b0a6346ccb1ecb9e",
+      "archivedBaseline": "2e07430a32d2c5ccd33d99bca4c90bbec3e7ae378454215d4a02eeb926318e05",
+      "archivedHybrid": "5118de623cb59617648b93280a3a7b0d303d1b3c4c0d2e66b0a6346ccb1ecb9e",
+      "file": "experiments/048/evidence/baseline/seed-19.png"
+    },
+    {
+      "title": "Vermilion Plume",
+      "baseline": "5f6b72a61baf3e569c79c7e947675edd437f78991d7216f67d6a630d4093ac99",
+      "hybrid": "05d08792140f4689eec2b5085366964ef9b70a8c7d37fd6114bb6b3912c56bb4",
+      "archivedBaseline": "5f6b72a61baf3e569c79c7e947675edd437f78991d7216f67d6a630d4093ac99",
+      "archivedHybrid": "05d08792140f4689eec2b5085366964ef9b70a8c7d37fd6114bb6b3912c56bb4",
+      "file": "experiments/048/evidence/baseline/seed-305572.png"
+    },
+    {
+      "title": "Nested 6",
+      "baseline": "fbee7a690ae41692e0fb9bdf631466e091b085dcb96e2a0d9cf62c396d9c62ea",
+      "hybrid": "c106719b3f127aab2a7170298a0ec73006e080a0ddd9a93604b9c13363c238f1",
+      "archivedBaseline": "fbee7a690ae41692e0fb9bdf631466e091b085dcb96e2a0d9cf62c396d9c62ea",
+      "archivedHybrid": "c106719b3f127aab2a7170298a0ec73006e080a0ddd9a93604b9c13363c238f1",
+      "file": "experiments/048/evidence/baseline/seed-6.png"
+    },
+    {
+      "title": "Cold Deposit",
+      "baseline": "ca02e0f9a22b77400253fcad866f310fb48f571bc34ba2633c5e0f6a3918a5a8",
+      "hybrid": "59f79265a23e206eaea4704269081f50d7606509a14c98a6e0ae07f23e57c9a2",
+      "archivedBaseline": "ca02e0f9a22b77400253fcad866f310fb48f571bc34ba2633c5e0f6a3918a5a8",
+      "archivedHybrid": "59f79265a23e206eaea4704269081f50d7606509a14c98a6e0ae07f23e57c9a2",
+      "file": "experiments/048/evidence/baseline/seed-26.png"
+    },
+    {
+      "title": "Ochre Basin",
+      "baseline": "fbe0c344af4c0358a3d16c426969f8390d649e32325dc1bddfe3441536e86cd2",
+      "hybrid": "9791fd4a8fbfd76071461f17f357777a87c3fa9aa11917b2b4b491055375eb48",
+      "archivedBaseline": "fbe0c344af4c0358a3d16c426969f8390d649e32325dc1bddfe3441536e86cd2",
+      "archivedHybrid": "9791fd4a8fbfd76071461f17f357777a87c3fa9aa11917b2b4b491055375eb48",
+      "file": "experiments/048/evidence/baseline/seed-13.png"
+    },
+    {
+      "title": "Orange Descent",
+      "baseline": "233caf7444323836df5f1d10e6f3d7d736ff3baf52c56324a92e328fa11ca1ef",
+      "hybrid": "6f0efae31decbc2ad40210b76dece70d436a080b7c10cc4eeae5c923102e17bf",
+      "archivedBaseline": "233caf7444323836df5f1d10e6f3d7d736ff3baf52c56324a92e328fa11ca1ef",
+      "archivedHybrid": "6f0efae31decbc2ad40210b76dece70d436a080b7c10cc4eeae5c923102e17bf",
+      "file": "experiments/048/evidence/baseline/seed-968840.png"
+    }
+  ],
+  "browser": "159.0.8154.6",
+  "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+  "baselineSha256": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8",
+  "historicalFingerprintMatched": true,
+  "keyboardStudySelection": true,
+  "accessibility": [],
+  "reproduction": {
+    "seekSaveImportAndShareHash": "6c6c6218bc3587d0d1ee0f86788910c44679deca1a8ac97f6cbd27f2ef17d35e",
+    "originId": "1bffe76f801ace02e78c31c96a71c40a8ccc39e0827bde3e2825c5e43af47368",
+    "artworkId": "a4ecc0c1ddedda51256bceea663de87bee77178b5b9d91cb1bf3001f1a2e7e63",
+    "historicalVersions": [
+      "039",
+      "047-v1"
+    ],
+    "appearanceKeysAffectId": true
+  },
+  "tiles": {
+    "width": 420,
+    "height": 594,
+    "tileSize": 127,
+    "maxChannelDifference": 0
+  },
+  "export": {
+    "previewPng": "O_a4ecc0c1dded_seed-4_t-0.52_420x594.png",
+    "sixMomentZip": "O_seed-4_six-prints_review.zip",
+    "zipEntries": 8
+  },
+  "catalogue": {
+    "artworks": 12,
+    "openingCandidateRestoresItsRecord": true
+  },
+  "fallback": {
+    "artworks": 12,
+    "preparedDownloadsAvailable": true
+  }
+}
