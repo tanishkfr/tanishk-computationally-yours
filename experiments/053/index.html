@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>O · Experiment 053 static capture</title>
+<script type="module">
+  import { createRenderer as create052 } from '../052/render.js';
+  import { createRenderer as create053 } from './render.js';
+
+  const baseline = create052(document.createElement('canvas'));
+  const study = create053(document.createElement('canvas'));
+  window.render053 = (experiment, ...args) => (experiment === '052' ? baseline : study)(...args);
+</script>
+</html>

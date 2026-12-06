@@ -1,0 +1,3138 @@
+{
+  "size": [
+    756,
+    1069
+  ],
+  "time": 0.52,
+  "rows": [
+    {
+      "slug": "teal-fault",
+      "benchmarks": [
+        "D",
+        "E"
+      ],
+      "zones": [
+        [
+          0.75,
+          0.78
+        ],
+        [
+          0.59,
+          0.62
+        ],
+        [
+          0.5,
+          0.56
+        ]
+      ],
+      "scaleNotes": "Broad turquoise grain gathers around a thin copper approach.",
+      "title": "Teal Fault",
+      "cells": [
+        {
+          "experiment": "052",
+          "study": "D",
+          "label": "052 D",
+          "file": "experiments/053/work/round-3/shortlist/teal-fault-052-d.png",
+          "record": {
+            "artworkId": "a42d930f78797762b2f0412992683fe4fa620f9016c0c044b33361afec2d878a",
+            "rendererVersion": "052-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 19,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "D"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 19,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 19,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "f7049c89db1908b7e6a2fc008e6020bd10987e5b1c7a0ceff95fad1269241ca6"
+            }
+          },
+          "sha256": "956313b64b8398bb358bd6f579395a6d32099b91615cc7d3d15f7fdbbf35dc7e",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Emerald Triad",
+            "composition": "diagonal",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "052",
+          "study": "E",
+          "label": "052 E",
+          "file": "experiments/053/work/round-3/shortlist/teal-fault-052-e.png",
+          "record": {
+            "artworkId": "d5be3be6204c8771a6a268cb95bf25a79a50010fcda13ddafaeba15156f107a8",
+            "rendererVersion": "052-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 19,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "E"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 19,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 19,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "f7049c89db1908b7e6a2fc008e6020bd10987e5b1c7a0ceff95fad1269241ca6"
+            }
+          },
+          "sha256": "d27944f02784feef9830b8d98fb17156b106b80c5e450f6974a78a53183281e1",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Emerald Triad",
+            "composition": "diagonal",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "053",
+          "study": "B",
+          "label": "053 B · Infinite Field",
+          "file": "experiments/053/work/round-3/shortlist/teal-fault-053-b.png",
+          "record": {
+            "artworkId": "bb18204ee4b201a629d1eb139eb2a7173aa09b227fce234e49a3619224b7ea28",
+            "rendererVersion": "053-round3-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 19,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "B"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 19,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 19,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "f7049c89db1908b7e6a2fc008e6020bd10987e5b1c7a0ceff95fad1269241ca6"
+            }
+          },
+          "sha256": "ef3de3d149bae2f14e7a85899a475f65aaa644bdc5fd91b6ecd436251fffbe89",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Emerald Triad",
+            "composition": "diagonal",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "053",
+          "study": "C",
+          "label": "053 C · Infinite Descent",
+          "file": "experiments/053/work/round-3/shortlist/teal-fault-053-c.png",
+          "record": {
+            "artworkId": "8685a26e7f6f264775b55cab6691b9c2fe93804fc5a3fc85a07b5618cf221682",
+            "rendererVersion": "053-round3-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 19,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "C"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 19,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 19,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "f7049c89db1908b7e6a2fc008e6020bd10987e5b1c7a0ceff95fad1269241ca6"
+            }
+          },
+          "sha256": "d77836ec52edbc6f158aa10863a6acb4b53399ffab588e5ebba2da6a347850f2",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Emerald Triad",
+            "composition": "diagonal",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+            "intake": {
+              "angles": [
+                0.8290313946973065,
+                0.8290313946973065,
+                0.8290313946973065,
+                0.8290313946973065,
+                0.8290313946973065,
+                0.8290313946973065,
+                0.8290313946973065,
+                0.8290313946973065,
+                0.8290313946973065,
+                0.8290313946973065,
+                1.0428342280666116,
+                1.2413654304809667,
+                1.4137166941154071,
+                1.5577063574049395,
+                1.6820610666095352,
+                1.7955074679891665,
+                1.9024088846738192,
+                2.0027653166634933,
+                2.096576763958189,
+                2.188206549687891,
+                2.2754730122876072,
+                2.358376151757338,
+                2.4412792912270684,
+                2.5220007691318065,
+                2.598358923906558
+              ],
+              "innerRim": 19,
+              "entrySlope": 0.019,
+              "pair": [
+                6,
+                7
+              ],
+              "tracedRadii": [
+                19,
+                55
+              ],
+              "finalBoundary": [
+                {
+                  "rim": 1,
+                  "boundaryAngle": 0.7592182246175336
+                },
+                {
+                  "rim": 7,
+                  "boundaryAngle": 0.8901179185171078
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "seed-122",
+      "benchmarks": [
+        "E",
+        "E2"
+      ],
+      "zones": [
+        [
+          0.42,
+          0.8
+        ],
+        [
+          0.63,
+          0.58
+        ],
+        [
+          0.5,
+          0.56
+        ]
+      ],
+      "scaleNotes": "Broken warm pigment narrows around a cool seam.",
+      "title": "Seed 122",
+      "cells": [
+        {
+          "experiment": "052",
+          "study": "E",
+          "label": "052 E",
+          "file": "experiments/053/work/round-3/shortlist/seed-122-052-e.png",
+          "record": {
+            "artworkId": "62389288bd13f680d27724e8dffcd503d5b3859bc8d9181b0ee35cd2aef2b773",
+            "rendererVersion": "052-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 122,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "E"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 122,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 122,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "db28c954ff82a2302ad6dbbc62bac997cef2ba8cfc76b074f0309b8ad247da4d"
+            }
+          },
+          "sha256": "3fdf760212597b24be36e46154411bfaf664cd321a6502469e7c2f930dd07727",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Warm Spectral",
+            "composition": "strata",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "052",
+          "study": "E2",
+          "label": "052 E2",
+          "file": "experiments/053/work/round-3/shortlist/seed-122-052-e2.png",
+          "record": {
+            "artworkId": "4aa16e7837299cad3be9a2d97b35dab87cc75e36fb1adb0c7ac1a6ab28063980",
+            "rendererVersion": "052-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 122,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "E2"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 122,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 122,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "db28c954ff82a2302ad6dbbc62bac997cef2ba8cfc76b074f0309b8ad247da4d"
+            }
+          },
+          "sha256": "c7ebc85eccfdbf79240ff394a35ae7d6c9dc30c20f0f1d86da281a1391e0ec6e",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Warm Spectral",
+            "composition": "strata",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "053",
+          "study": "B",
+          "label": "053 B · Infinite Field",
+          "file": "experiments/053/work/round-3/shortlist/seed-122-053-b.png",
+          "record": {
+            "artworkId": "7617eb811d545923cce271117b8456940939ec1a321ae1c1a226db9c134bc32e",
+            "rendererVersion": "053-round3-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 122,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "B"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 122,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 122,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "db28c954ff82a2302ad6dbbc62bac997cef2ba8cfc76b074f0309b8ad247da4d"
+            }
+          },
+          "sha256": "39f063d0325e49379e0591b15c2602cdbf54f216ced95c60643201acbdebaa49",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Warm Spectral",
+            "composition": "strata",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "053",
+          "study": "C",
+          "label": "053 C · Infinite Descent",
+          "file": "experiments/053/work/round-3/shortlist/seed-122-053-c.png",
+          "record": {
+            "artworkId": "7492de621ace57b1218c606c13b3fa7c3c3226317ce361299e1c814ae9caf200",
+            "rendererVersion": "053-round3-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 122,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "C"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 122,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 122,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "db28c954ff82a2302ad6dbbc62bac997cef2ba8cfc76b074f0309b8ad247da4d"
+            }
+          },
+          "sha256": "4a5dd51c3224ddffe24a8c80c022726aac6bfe36521f009777bb221290822631",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Warm Spectral",
+            "composition": "strata",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+            "intake": {
+              "angles": [
+                4.040437218366874,
+                3.754639553352802,
+                3.5495633662434685,
+                3.3946653951289716,
+                3.257220716534418,
+                3.1437743151547863,
+                3.047781206295098,
+                2.9583330821303884,
+                2.871066619530672,
+                2.7859818184959484,
+                2.7074420021562036,
+                2.6419921552064167,
+                2.5896322776465865,
+                2.535090738521764,
+                2.458732583747012,
+                2.3191062435874654,
+                2.116211718043125,
+                1.9264071618887415,
+                1.7780541754692234,
+                1.6536994662646274,
+                1.5489797111449675,
+                1.459531586980258,
+                1.3809917706405135,
+                1.3111786005607402,
+                1.2500920767409385
+              ],
+              "innerRim": 1,
+              "entrySlope": -0.019,
+              "pair": [
+                5,
+                6
+              ],
+              "tracedRadii": [
+                1,
+                55
+              ],
+              "finalBoundary": [
+                {
+                  "rim": 1,
+                  "boundaryAngle": -2.993239667170275
+                },
+                {
+                  "rim": 7,
+                  "boundaryAngle": -3.0805061297699914
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "seed-159",
+      "benchmarks": [
+        "E",
+        "E2"
+      ],
+      "zones": [
+        [
+          0.72,
+          0.24
+        ],
+        [
+          0.65,
+          0.79
+        ],
+        [
+          0.5,
+          0.56
+        ]
+      ],
+      "scaleNotes": "Blue foreground, a gold middle turn, and a red-blue join.",
+      "title": "Seed 159",
+      "cells": [
+        {
+          "experiment": "052",
+          "study": "E",
+          "label": "052 E",
+          "file": "experiments/053/work/round-3/shortlist/seed-159-052-e.png",
+          "record": {
+            "artworkId": "5c699b5c33f5b94632a6ef0276471c65edf454cbe3f00809648171f594eb6d39",
+            "rendererVersion": "052-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 159,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "E"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 159,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 159,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "87edb6f93ccbb5de684647937d7dfa91201378a7024e0d82bb10a7e66f92f151"
+            }
+          },
+          "sha256": "0380ae7ca8e88093126c11f3bc1f37b57babe0bd7cb7f04a894cad0b6260f209",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Warm Split",
+            "composition": "strata",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "052",
+          "study": "E2",
+          "label": "052 E2",
+          "file": "experiments/053/work/round-3/shortlist/seed-159-052-e2.png",
+          "record": {
+            "artworkId": "40806b3082c2a9cc5ebb2c7c768861497f65493db4ef854b2ce3196a0eb212bd",
+            "rendererVersion": "052-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 159,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "E2"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 159,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 159,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "87edb6f93ccbb5de684647937d7dfa91201378a7024e0d82bb10a7e66f92f151"
+            }
+          },
+          "sha256": "552890ea3a2a9147d4027f732a64bdf49680f19217e9a1363adac7a6d9a8a183",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Warm Split",
+            "composition": "strata",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "053",
+          "study": "B",
+          "label": "053 B · Infinite Field",
+          "file": "experiments/053/work/round-3/shortlist/seed-159-053-b.png",
+          "record": {
+            "artworkId": "e1bf7560fc8649f9c620ae4a6be46a8369c18a0c3d190de0224032969c1c87b1",
+            "rendererVersion": "053-round3-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 159,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "B"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 159,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 159,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "87edb6f93ccbb5de684647937d7dfa91201378a7024e0d82bb10a7e66f92f151"
+            }
+          },
+          "sha256": "69bb84f5d491de65488a3d11a1a757ee5d0f46bae2449f22c7524a560ec235c8",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Warm Split",
+            "composition": "strata",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "053",
+          "study": "C",
+          "label": "053 C · Infinite Descent",
+          "file": "experiments/053/work/round-3/shortlist/seed-159-053-c.png",
+          "record": {
+            "artworkId": "c9bbcc9bc3051a4acb39ac89cea31ac0ae2958332888e78bd69500f668909ea0",
+            "rendererVersion": "053-round3-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 159,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "C"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 159,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 159,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "87edb6f93ccbb5de684647937d7dfa91201378a7024e0d82bb10a7e66f92f151"
+            }
+          },
+          "sha256": "f884902c68fa235e7e4d9661ae3aa98caf6497492e694032dec3784336fbb6d3",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Warm Split",
+            "composition": "strata",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+            "intake": {
+              "angles": [
+                -1.2653637076958888,
+                -1.2653637076958888,
+                -1.2653637076958888,
+                -1.2653637076958888,
+                -1.2653637076958888,
+                -1.2653637076958888,
+                -1.2653637076958888,
+                -1.5817046346198609,
+                -1.8260507298990674,
+                -2.0202186091834364,
+                -2.1947515343828696,
+                -2.3583761517573376,
+                -2.526364092261792,
+                -2.7118053252861896,
+                -2.919063173960516,
+                -3.1503192998497647,
+                -3.388120410433992,
+                -3.5997415822383045,
+                -3.7742745074377373,
+                -3.913900847597284,
+                -4.031710572106901,
+                -4.132067004096575,
+                -4.206243497306334,
+                -4.267330021126136,
+                -4.326234883380945
+              ],
+              "innerRim": 13,
+              "entrySlope": -0.019,
+              "pair": [
+                5,
+                3
+              ],
+              "tracedRadii": [
+                13,
+                53
+              ],
+              "finalBoundary": [
+                {
+                  "rim": 1,
+                  "boundaryAngle": -1.2740903539558606
+                },
+                {
+                  "rim": 7,
+                  "boundaryAngle": -1.3875367553354918
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "seed-172",
+      "benchmarks": [
+        "E",
+        "E2"
+      ],
+      "zones": [
+        [
+          0.27,
+          0.79
+        ],
+        [
+          0.44,
+          0.66
+        ],
+        [
+          0.5,
+          0.56
+        ]
+      ],
+      "scaleNotes": "Rough violet deposits border a fine gold stream in a broad green field.",
+      "title": "Seed 172",
+      "cells": [
+        {
+          "experiment": "052",
+          "study": "E",
+          "label": "052 E",
+          "file": "experiments/053/work/round-3/shortlist/seed-172-052-e.png",
+          "record": {
+            "artworkId": "068286552998d2ce374c9227f095509984731bd8a321198b45ccbf2752ac25a8",
+            "rendererVersion": "052-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 172,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "E"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 172,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 172,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "35c66fff3ea6b0bb0f8459cbeb9eb5e784da15e95894cf67e2a96791d4fff905"
+            }
+          },
+          "sha256": "f34bfd7178a3e8d2a775e5fafb3ebb1381ee977aac9d8110483c916960d5d9f3",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Cool Spectral",
+            "composition": "strata",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "052",
+          "study": "E2",
+          "label": "052 E2",
+          "file": "experiments/053/work/round-3/shortlist/seed-172-052-e2.png",
+          "record": {
+            "artworkId": "1e2274d41ceb01b4dc7ab76516372d15e3f555a711fd9aaabafaf587fb0c1dcb",
+            "rendererVersion": "052-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 172,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "E2"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 172,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 172,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "35c66fff3ea6b0bb0f8459cbeb9eb5e784da15e95894cf67e2a96791d4fff905"
+            }
+          },
+          "sha256": "48a9244d480791b40b8ad53688fe3fccef958cb2446737222ba5cbd2d30fec03",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Cool Spectral",
+            "composition": "strata",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "053",
+          "study": "B",
+          "label": "053 B · Infinite Field",
+          "file": "experiments/053/work/round-3/shortlist/seed-172-053-b.png",
+          "record": {
+            "artworkId": "0b2a6367bd4f83f83c53a32e449a56cf246ed0c6a296cd26975cb6cc3f57405e",
+            "rendererVersion": "053-round3-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 172,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "B"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 172,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 172,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "35c66fff3ea6b0bb0f8459cbeb9eb5e784da15e95894cf67e2a96791d4fff905"
+            }
+          },
+          "sha256": "4c3dc267215df4b0c77b68e64da516d6fbc58c43f3a4724aea2ecb0cc3ccd8de",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Cool Spectral",
+            "composition": "strata",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "053",
+          "study": "C",
+          "label": "053 C · Infinite Descent",
+          "file": "experiments/053/work/round-3/shortlist/seed-172-053-c.png",
+          "record": {
+            "artworkId": "eb16d63a8362377492f611f8b6986201d0f0977774e0bf3c42cea9a74a21b714",
+            "rendererVersion": "053-round3-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 172,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "C"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 172,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 172,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "35c66fff3ea6b0bb0f8459cbeb9eb5e784da15e95894cf67e2a96791d4fff905"
+            }
+          },
+          "sha256": "b29f1b0cd843783f3217eaaaf81840340a6de1295decb8fd1efade99d1674771",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Cool Spectral",
+            "composition": "strata",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+            "intake": {
+              "angles": [
+                2.8012534494508987,
+                2.8012534494508987,
+                2.8012534494508987,
+                2.8012534494508987,
+                2.8012534494508987,
+                2.8012534494508987,
+                2.8012534494508987,
+                2.7728918491059913,
+                2.71180532528619,
+                2.611448893296515,
+                2.493639168786898,
+                2.3801927674072667,
+                2.2776546738526005,
+                2.181661564992912,
+                2.0791234714382454,
+                1.980948701013564,
+                1.902408884673819,
+                1.8369590377240317,
+                1.7824174985992092,
+                1.7322392826043722,
+                1.679879405044542,
+                1.6318828506146978,
+                1.5860679577498469,
+                1.5380714033200031,
+                1.494438172020145
+              ],
+              "innerRim": 13,
+              "entrySlope": -0.019,
+              "pair": [
+                3,
+                4
+              ],
+              "tracedRadii": [
+                13,
+                55
+              ],
+              "finalBoundary": [
+                {
+                  "rim": 1,
+                  "boundaryAngle": 2.9496064358704173
+                },
+                {
+                  "rim": 7,
+                  "boundaryAngle": 2.844886680750757
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "seed-168",
+      "benchmarks": [
+        "E",
+        "E2"
+      ],
+      "zones": [
+        [
+          0.69,
+          0.3
+        ],
+        [
+          0.63,
+          0.67
+        ],
+        [
+          0.5,
+          0.56
+        ]
+      ],
+      "scaleNotes": "Broad violet and turquoise approach a short copper seam.",
+      "title": "Seed 168",
+      "cells": [
+        {
+          "experiment": "052",
+          "study": "E",
+          "label": "052 E",
+          "file": "experiments/053/work/round-3/shortlist/seed-168-052-e.png",
+          "record": {
+            "artworkId": "10dcc50e1d0c0ba434c6d16fc9c215c25ef33be78513fdeee30ef32f164fa152",
+            "rendererVersion": "052-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 168,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "E"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 168,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 168,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "8945ca9f9bd0438d7ee3b370346d5205e6dd3617f8a986c89861dceda6d364a6"
+            }
+          },
+          "sha256": "947a2f7069ee5f80dc0228efb7ba799605c0939eafcfd2be0ee24acf3990f837",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Emerald Triad",
+            "composition": "diagonal",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "052",
+          "study": "E2",
+          "label": "052 E2",
+          "file": "experiments/053/work/round-3/shortlist/seed-168-052-e2.png",
+          "record": {
+            "artworkId": "7f088377237f4d358a56f4dfac91f48af4cebeec58dc9868e764f88a8bc7a5b3",
+            "rendererVersion": "052-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 168,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "E2"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 168,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 168,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "8945ca9f9bd0438d7ee3b370346d5205e6dd3617f8a986c89861dceda6d364a6"
+            }
+          },
+          "sha256": "bd46254f2903492de63c0973265867571c4675ad65b3a4d806e376d10460f835",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Emerald Triad",
+            "composition": "diagonal",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "053",
+          "study": "B",
+          "label": "053 B · Infinite Field",
+          "file": "experiments/053/work/round-3/shortlist/seed-168-053-b.png",
+          "record": {
+            "artworkId": "fd9927bd9a6aff967f178a61365267dabac3cc91e22ac3ba1f101479df5a19cc",
+            "rendererVersion": "053-round3-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 168,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "B"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 168,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 168,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "8945ca9f9bd0438d7ee3b370346d5205e6dd3617f8a986c89861dceda6d364a6"
+            }
+          },
+          "sha256": "cde1bdf539daadc6325255a6a22c8d8980b68676f806f40c3a30d392e953e8aa",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Emerald Triad",
+            "composition": "diagonal",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "053",
+          "study": "C",
+          "label": "053 C · Infinite Descent",
+          "file": "experiments/053/work/round-3/shortlist/seed-168-053-c.png",
+          "record": {
+            "artworkId": "1130c3774094b2bed802bf2b5eddc2b6f8c3e0576ecf9b876c571b6850f768f6",
+            "rendererVersion": "053-round3-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 168,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "C"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 168,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 168,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "8945ca9f9bd0438d7ee3b370346d5205e6dd3617f8a986c89861dceda6d364a6"
+            }
+          },
+          "sha256": "a4f3eb4410c4f39d2bffd44ba88e5db8f52a663f85c1f30856f667ab7d384340",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Emerald Triad",
+            "composition": "diagonal",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+            "intake": {
+              "angles": [
+                1.0559241974565694,
+                1.442078294460315,
+                1.76060088294928,
+                2.0093103013584717,
+                2.2165681500327983,
+                2.3954643983622175,
+                2.5547256926067,
+                2.7008970174612252,
+                2.8252517266658215,
+                2.9212448355255094,
+                3.001966313430247,
+                3.0783244682049986,
+                3.1525009614147583,
+                3.2397674240144747,
+                3.3444871791341346,
+                3.436116964863837,
+                3.514656781203582,
+                3.584469951283355,
+                3.612831551628263,
+                3.612831551628263,
+                3.612831551628263,
+                3.612831551628263,
+                3.612831551628263,
+                3.612831551628263,
+                3.612831551628263
+              ],
+              "innerRim": 1,
+              "entrySlope": 0.019,
+              "pair": [
+                3,
+                4
+              ],
+              "tracedRadii": [
+                1,
+                35
+              ],
+              "finalBoundary": [
+                {
+                  "rim": 1,
+                  "boundaryAngle": 2.2602013813326565
+                },
+                {
+                  "rim": 7,
+                  "boundaryAngle": 2.3300145514124297
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "seed-166",
+      "benchmarks": [
+        "E",
+        "E2"
+      ],
+      "zones": [
+        [
+          0.77,
+          0.73
+        ],
+        [
+          0.4,
+          0.65
+        ],
+        [
+          0.5,
+          0.56
+        ]
+      ],
+      "scaleNotes": "Red deposits frame a finer yellow and blue current.",
+      "title": "Seed 166",
+      "cells": [
+        {
+          "experiment": "052",
+          "study": "E",
+          "label": "052 E",
+          "file": "experiments/053/work/round-3/shortlist/seed-166-052-e.png",
+          "record": {
+            "artworkId": "50e9a8dd68a8ffdacb59a240dbe16d76ffecb38f20a680998f35693fac360ee8",
+            "rendererVersion": "052-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 166,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "E"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 166,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 166,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "0077c16f0770b59553f392cf1748301c6cc26a066eb65f8d8e7cf7accd88d0e5"
+            }
+          },
+          "sha256": "111ee0e59201f870b7310e674d52f33bc35b6733649ce2392dc9f7db369ce2dc",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Full Spectrum",
+            "composition": "strata",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "052",
+          "study": "E2",
+          "label": "052 E2",
+          "file": "experiments/053/work/round-3/shortlist/seed-166-052-e2.png",
+          "record": {
+            "artworkId": "b769b4884a32b591512439c2e13fb6c7b5ad8e75c534f81758c4b7a0f75862ad",
+            "rendererVersion": "052-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 166,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "E2"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 166,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 166,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "0077c16f0770b59553f392cf1748301c6cc26a066eb65f8d8e7cf7accd88d0e5"
+            }
+          },
+          "sha256": "155f555fdb1226969d223222fa9a4a94e38527de4fcf52f30888bc593b42f0a3",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Full Spectrum",
+            "composition": "strata",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "053",
+          "study": "B",
+          "label": "053 B · Infinite Field",
+          "file": "experiments/053/work/round-3/shortlist/seed-166-053-b.png",
+          "record": {
+            "artworkId": "8653137f3fa9573adc16361168ab0c0e9f6bdf3ae0c51e2cdfb528370da21635",
+            "rendererVersion": "053-round3-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 166,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "B"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 166,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 166,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "0077c16f0770b59553f392cf1748301c6cc26a066eb65f8d8e7cf7accd88d0e5"
+            }
+          },
+          "sha256": "b05f1f239fd7c9ac55d2d35d281f17a15ca6a3ab29236f3d8f409f5b951c45bc",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Full Spectrum",
+            "composition": "strata",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "053",
+          "study": "C",
+          "label": "053 C · Infinite Descent",
+          "file": "experiments/053/work/round-3/shortlist/seed-166-053-c.png",
+          "record": {
+            "artworkId": "3d97d0c7b245bfb71d052a756b977aa3822d8c26ffc54d404eb017ebc3ac85db",
+            "rendererVersion": "053-round3-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 166,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "C"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 166,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 166,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "0077c16f0770b59553f392cf1748301c6cc26a066eb65f8d8e7cf7accd88d0e5"
+            }
+          },
+          "sha256": "6641ed008dc67ce9e65fe0fd53b32f65e28c1ee3583b7ef36943ba5564436f64",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Full Spectrum",
+            "composition": "strata",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+            "intake": {
+              "angles": [
+                -0.4276056667386108,
+                -0.4276056667386108,
+                -0.056723200689815595,
+                0.2814343418840858,
+                0.5563236990731927,
+                0.7788531787024697,
+                0.9599310885968815,
+                1.1061024134514064,
+                1.2413654304809667,
+                1.3679018012505557,
+                1.4813482026301872,
+                1.5860679577498469,
+                1.682061066609535,
+                1.7715091907742444,
+                1.856593991808968,
+                1.9373154697137058,
+                2.0158552860534504,
+                2.0922134408282025,
+                2.1663899340379618,
+                2.2405664272477206,
+                2.3125612588924866,
+                2.38237442897226,
+                2.45000593748704,
+                2.5154557844368277,
+                2.5809056313866146
+              ],
+              "innerRim": 3,
+              "entrySlope": 0.019,
+              "pair": [
+                4,
+                5
+              ],
+              "tracedRadii": [
+                3,
+                55
+              ],
+              "finalBoundary": [
+                {
+                  "rim": 1,
+                  "boundaryAngle": 0.6370451769779302
+                },
+                {
+                  "rim": 7,
+                  "boundaryAngle": 0.724311639577647
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "vermilion-plume",
+      "benchmarks": [
+        "E",
+        "E2"
+      ],
+      "title": "Vermilion Plume",
+      "cells": [
+        {
+          "experiment": "052",
+          "study": "E",
+          "label": "052 E",
+          "file": "experiments/053/work/round-3/shortlist/vermilion-plume-052-e.png",
+          "record": {
+            "artworkId": "871bb27cdc4191f785787e236d0f24d43a0d3944b76fd3be459007d6e9642e45",
+            "rendererVersion": "052-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 305572,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "E"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Moment",
+              "timestampUtc": "2026-12-01T17:18:59.500Z",
+              "lunarVersion": "mean-synodic-2024-v1",
+              "astronomy": {
+                "phase": 0.74424846,
+                "illumination": 0.51806505
+              },
+              "derivedSeed": 305572,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 305572,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd"
+            }
+          },
+          "sha256": "71c5f3751a49adb2460b6bf032f3413e69b7a8aad0a75cd4738c225301aabbbe",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Cool Split",
+            "composition": "cellular",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "052",
+          "study": "E2",
+          "label": "052 E2",
+          "file": "experiments/053/work/round-3/shortlist/vermilion-plume-052-e2.png",
+          "record": {
+            "artworkId": "c3848f27ccdda12e89559e8e872ef64c99bbe075ff23d746b9ec04e942895f84",
+            "rendererVersion": "052-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 305572,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "E2"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Moment",
+              "timestampUtc": "2026-12-01T17:18:59.500Z",
+              "lunarVersion": "mean-synodic-2024-v1",
+              "astronomy": {
+                "phase": 0.74424846,
+                "illumination": 0.51806505
+              },
+              "derivedSeed": 305572,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 305572,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd"
+            }
+          },
+          "sha256": "8770da3b30c74f488edbbde73846cae2fb0eb91f7d8ed6992a83298914bb7d86",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Cool Split",
+            "composition": "cellular",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "053",
+          "study": "B",
+          "label": "053 B · Infinite Field",
+          "file": "experiments/053/work/round-3/shortlist/vermilion-plume-053-b.png",
+          "record": {
+            "artworkId": "7ff08790e9945a5863145445f1332c1cc03334d75c2d91bc88132a424dc15fea",
+            "rendererVersion": "053-round3-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 305572,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "B"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Moment",
+              "timestampUtc": "2026-12-01T17:18:59.500Z",
+              "lunarVersion": "mean-synodic-2024-v1",
+              "astronomy": {
+                "phase": 0.74424846,
+                "illumination": 0.51806505
+              },
+              "derivedSeed": 305572,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 305572,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd"
+            }
+          },
+          "sha256": "488812ca0b7cb506a9522696054d6c31e695535c8f022443683fe5587e140dfe",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Cool Split",
+            "composition": "cellular",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "053",
+          "study": "C",
+          "label": "053 C · Infinite Descent",
+          "file": "experiments/053/work/round-3/shortlist/vermilion-plume-053-c.png",
+          "record": {
+            "artworkId": "091178eb22441c0889b3408e0b1b57c397f56ee9f5e7304582f7a75ec5c71ba7",
+            "rendererVersion": "053-round3-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 305572,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "C"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Moment",
+              "timestampUtc": "2026-12-01T17:18:59.500Z",
+              "lunarVersion": "mean-synodic-2024-v1",
+              "astronomy": {
+                "phase": 0.74424846,
+                "illumination": 0.51806505
+              },
+              "derivedSeed": 305572,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 305572,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd"
+            }
+          },
+          "sha256": "257dfafc720bc43ed0c077c4ec99187c81807c4b62683e800d01c64a34fadfd3",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Cool Split",
+            "composition": "cellular",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+            "intake": {
+              "angles": [
+                1.7016960206944711,
+                1.7016960206944711,
+                1.7016960206944711,
+                1.5969762655748114,
+                1.4202616788103857,
+                1.2042771838760873,
+                0.9970193352017607,
+                0.8006697943523987,
+                0.6021385919380438,
+                0.41887902047863923,
+                0.2617993877991496,
+                0.11999138607461024,
+                -0.0043633231299857675,
+                -0.11562806294462435,
+                -0.22471114119426994,
+                -0.32943089631392963,
+                -0.4254240051736178,
+                -0.51705379090332,
+                -0.6130468997630081,
+                -0.715584993317675,
+                -0.8203047484373348,
+                -0.9272061651219874,
+                -1.0406525665016189,
+                -1.162825614141222,
+                -1.2980886311707827
+              ],
+              "innerRim": 5,
+              "entrySlope": -0.019,
+              "pair": [
+                0,
+                10
+              ],
+              "tracedRadii": [
+                5,
+                55
+              ],
+              "finalBoundary": [
+                {
+                  "rim": 1,
+                  "boundaryAngle": 1.4049900478554358
+                },
+                {
+                  "rim": 7,
+                  "boundaryAngle": 1.2479104151759453
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "seed-152",
+      "benchmarks": [
+        "E",
+        "E2"
+      ],
+      "title": "Seed 152",
+      "cells": [
+        {
+          "experiment": "052",
+          "study": "E",
+          "label": "052 E",
+          "file": "experiments/053/work/round-3/shortlist/seed-152-052-e.png",
+          "record": {
+            "artworkId": "728049b4630efdedaf137aefa7368ce5a8110ad3045477b51a632f9bb4d4206e",
+            "rendererVersion": "052-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 152,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "E"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 152,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 152,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "c02ba35cf7d7cc7e596893548e88cc96527189983f1be813f4ea03be4ffc7cd7"
+            }
+          },
+          "sha256": "21007d9a448ad3a999bd77fee600651c9369610be3f241585f7b1f95c8508c0a",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Cool Spectral",
+            "composition": "asymmetric",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "052",
+          "study": "E2",
+          "label": "052 E2",
+          "file": "experiments/053/work/round-3/shortlist/seed-152-052-e2.png",
+          "record": {
+            "artworkId": "dbb4581a8ae3f631e32a09faccf07af0ba0f9e2af7613f424cab32b2ca6b3993",
+            "rendererVersion": "052-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 152,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "E2"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 152,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 152,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "c02ba35cf7d7cc7e596893548e88cc96527189983f1be813f4ea03be4ffc7cd7"
+            }
+          },
+          "sha256": "2cc87b20144438375e45c2dcef7662c7e26d0b671d2759ca3776aa64444d91b7",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Cool Spectral",
+            "composition": "asymmetric",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "053",
+          "study": "B",
+          "label": "053 B · Infinite Field",
+          "file": "experiments/053/work/round-3/shortlist/seed-152-053-b.png",
+          "record": {
+            "artworkId": "c6bb4f845937f5402b6cb1ef01871e31b812e5967062bd33497811daf5331a66",
+            "rendererVersion": "053-round3-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 152,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "B"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 152,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 152,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "c02ba35cf7d7cc7e596893548e88cc96527189983f1be813f4ea03be4ffc7cd7"
+            }
+          },
+          "sha256": "2e419fe9b9501693b05a9006a2744032c0048b5bbe89a4bded92579441f61bfb",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Cool Spectral",
+            "composition": "asymmetric",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "053",
+          "study": "C",
+          "label": "053 C · Infinite Descent",
+          "file": "experiments/053/work/round-3/shortlist/seed-152-053-c.png",
+          "record": {
+            "artworkId": "74437a28f566a646641440a7453aeed34e918fc73e634a4bda3e3fac72cd8ae3",
+            "rendererVersion": "053-round3-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 152,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "C"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 152,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 152,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "c02ba35cf7d7cc7e596893548e88cc96527189983f1be813f4ea03be4ffc7cd7"
+            }
+          },
+          "sha256": "5d39d0f7554a71ab8d2375682a05cc1104aadd17455a8782ddcc4b83a8473e32",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Cool Spectral",
+            "composition": "asymmetric",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+            "intake": {
+              "angles": [
+                -0.49741883681838406,
+                -0.49741883681838406,
+                -0.2268928027592627,
+                0.030543261909900976,
+                0.2836160034490788,
+                0.5345070834232636,
+                0.7788531787024696,
+                1.0013826583317467,
+                1.19118721448613,
+                1.359175154990584,
+                1.5140731261050806,
+                1.65588112782962,
+                1.7867808217291947,
+                1.911135530933791,
+                2.031126917008401,
+                2.146754979953025,
+                2.2580197197676637,
+                2.3627394748873236,
+                2.458732583747012,
+                2.5459990463467284,
+                2.626720524251466,
+                2.703078679026218,
+                2.7728918491059913,
+                2.836160034490786,
+                2.8950648967455948
+              ],
+              "innerRim": 3,
+              "entrySlope": 0.019,
+              "pair": [
+                11,
+                8
+              ],
+              "tracedRadii": [
+                3,
+                55
+              ],
+              "finalBoundary": [
+                {
+                  "rim": 1,
+                  "boundaryAngle": 0.37524578917878104
+                },
+                {
+                  "rim": 7,
+                  "boundaryAngle": 0.4799655442984405
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "seed-153",
+      "benchmarks": [
+        "E",
+        "E2"
+      ],
+      "title": "Seed 153",
+      "cells": [
+        {
+          "experiment": "052",
+          "study": "E",
+          "label": "052 E",
+          "file": "experiments/053/work/round-3/shortlist/seed-153-052-e.png",
+          "record": {
+            "artworkId": "b97f25fd42201cc2179f6e6f391d0296b563afa77a6630dafca8c3973a8896e2",
+            "rendererVersion": "052-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 153,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "E"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 153,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 153,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "9b38779a22eab44d8e398de526d610df4e9b735f53b3f67aeb03e52269d39581"
+            }
+          },
+          "sha256": "e7772a2131b20c5b4e3471895a001d44587bd8abae4e21bb6af5d5b37da755c8",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Triadic Mineral",
+            "composition": "asymmetric",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "052",
+          "study": "E2",
+          "label": "052 E2",
+          "file": "experiments/053/work/round-3/shortlist/seed-153-052-e2.png",
+          "record": {
+            "artworkId": "4dd5818b93eba3665855f0a38ce197650abe53c29a5f3dc7fc19e56c02de2dfe",
+            "rendererVersion": "052-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 153,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "E2"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 153,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 153,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "9b38779a22eab44d8e398de526d610df4e9b735f53b3f67aeb03e52269d39581"
+            }
+          },
+          "sha256": "49d2793ff0bb0d429376f13c11163544029ff875b37f435e38baa6624ec9c649",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Triadic Mineral",
+            "composition": "asymmetric",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "053",
+          "study": "B",
+          "label": "053 B · Infinite Field",
+          "file": "experiments/053/work/round-3/shortlist/seed-153-053-b.png",
+          "record": {
+            "artworkId": "7106af9da5ae10b9d49ae857428de730a55baa8f609edeb691669ec36890fd4d",
+            "rendererVersion": "053-round3-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 153,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "B"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 153,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 153,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "9b38779a22eab44d8e398de526d610df4e9b735f53b3f67aeb03e52269d39581"
+            }
+          },
+          "sha256": "04c50a848a330f4feb9b61f01ff68987f47a19a0690b70a1c55ccfa6c27262ce",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Triadic Mineral",
+            "composition": "asymmetric",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+          }
+        },
+        {
+          "experiment": "053",
+          "study": "C",
+          "label": "053 C · Infinite Descent",
+          "file": "experiments/053/work/round-3/shortlist/seed-153-053-c.png",
+          "record": {
+            "artworkId": "2d68b7b8e8d606fe22da8fca09b44e3c86376c12339fda046aab6b3704895557",
+            "rendererVersion": "053-round3-v1",
+            "config": {
+              "time": 0.52,
+              "regionScale": 1.08,
+              "dominance": 0.74,
+              "richness": 1,
+              "density": 0.52,
+              "diversity": 0.45,
+              "markScale": 1,
+              "depth": 1,
+              "attraction": 1,
+              "distortion": 1.05,
+              "turbulence": 1,
+              "destruction": 1,
+              "memory": 1,
+              "seed": 153,
+              "composition": "auto",
+              "harmony": "auto",
+              "study": "C"
+            },
+            "genesis": {
+              "schemaVersion": 1,
+              "derivationVersion": "genesis-sha256-v1",
+              "mode": "Manual",
+              "derivedSeed": 153,
+              "initialConfig": {
+                "time": 0.52,
+                "regionScale": 1.08,
+                "dominance": 0.74,
+                "richness": 1,
+                "density": 0.52,
+                "diversity": 0.45,
+                "markScale": 1,
+                "depth": 1,
+                "attraction": 1,
+                "distortion": 1.05,
+                "turbulence": 1,
+                "destruction": 1,
+                "memory": 1,
+                "seed": 153,
+                "composition": "auto",
+                "harmony": "auto"
+              },
+              "rendererVersion": "039",
+              "originId": "9b38779a22eab44d8e398de526d610df4e9b735f53b3f67aeb03e52269d39581"
+            }
+          },
+          "sha256": "c43ca59195e371c342f69fbb9fed2326b910542f3f6c3eb0742e1c1bb42a54fb",
+          "layout": {
+            "centre": [
+              210,
+              332.64000000000004
+            ],
+            "opening": [
+              15.6,
+              1.06
+            ],
+            "harmony": "Generated · Triadic Mineral",
+            "composition": "asymmetric",
+            "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+            "intake": {
+              "angles": [
+                -2.0856684561332237,
+                -1.7453292519943293,
+                -1.4617132485452509,
+                -1.2304571226560022,
+                -1.036289243371633,
+                -0.8573929950422143,
+                -0.6828600698427814,
+                -0.5192354524683129,
+                -0.3730641276137878,
+                -0.24652775684419892,
+                -0.13089969389957457,
+                -0.017453292519943098,
+                0.09599310885968837,
+                0.20725784867432684,
+                0.3141592653589794,
+                0.41669735891364623,
+                0.5126904677733344,
+                0.6043202535030368,
+                0.695950039232739,
+                0.7810348402674625,
+                0.8552113334772216,
+                0.9228428419920018,
+                0.9861110273767961,
+                1.0450158896316046,
+                1.0973757671914346
+              ],
+              "innerRim": 1,
+              "entrySlope": 0.019,
+              "pair": [
+                1,
+                5
+              ],
+              "tracedRadii": [
+                1,
+                55
+              ],
+              "finalBoundary": [
+                {
+                  "rim": 1,
+                  "boundaryAngle": -1.0035643198967392
+                },
+                {
+                  "rim": 7,
+                  "boundaryAngle": -0.9250245035569944
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

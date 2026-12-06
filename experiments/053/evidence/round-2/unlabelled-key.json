@@ -1,0 +1,158 @@
+[
+  {
+    "sheet": 1,
+    "work": "Vermilion Plume",
+    "leftToRight": [
+      "053 A · Deepened Funnel",
+      "052 B",
+      "053 B · Infinite Field",
+      "053 C · Infinite Descent",
+      "052 E2",
+      "052 E"
+    ]
+  },
+  {
+    "sheet": 1,
+    "work": "Orange Descent",
+    "leftToRight": [
+      "052 E",
+      "053 C · Infinite Descent",
+      "052 B",
+      "052 E2",
+      "053 A · Deepened Funnel",
+      "053 B · Infinite Field"
+    ]
+  },
+  {
+    "sheet": 1,
+    "work": "Teal Fault",
+    "leftToRight": [
+      "053 B · Infinite Field",
+      "052 E2",
+      "053 C · Infinite Descent",
+      "053 A · Deepened Funnel",
+      "052 B",
+      "052 E"
+    ]
+  },
+  {
+    "sheet": 2,
+    "work": "Seed 150",
+    "leftToRight": [
+      "053 B · Infinite Field",
+      "052 E",
+      "053 A · Deepened Funnel",
+      "052 E2",
+      "053 C · Infinite Descent",
+      "052 B"
+    ]
+  },
+  {
+    "sheet": 2,
+    "work": "Seed 152",
+    "leftToRight": [
+      "053 A · Deepened Funnel",
+      "053 B · Infinite Field",
+      "052 E",
+      "052 E2",
+      "052 B",
+      "053 C · Infinite Descent"
+    ]
+  },
+  {
+    "sheet": 2,
+    "work": "Seed 159",
+    "leftToRight": [
+      "052 E2",
+      "052 E",
+      "052 B",
+      "053 C · Infinite Descent",
+      "053 A · Deepened Funnel",
+      "053 B · Infinite Field"
+    ]
+  },
+  {
+    "sheet": 2,
+    "work": "Seed 166",
+    "leftToRight": [
+      "053 C · Infinite Descent",
+      "052 B",
+      "053 B · Infinite Field",
+      "052 E",
+      "052 E2",
+      "053 A · Deepened Funnel"
+    ]
+  },
+  {
+    "sheet": 2,
+    "work": "Seed 178",
+    "leftToRight": [
+      "053 C · Infinite Descent",
+      "052 E",
+      "053 A · Deepened Funnel",
+      "052 B",
+      "052 E2",
+      "053 B · Infinite Field"
+    ]
+  },
+  {
+    "sheet": 3,
+    "work": "Moment 39236",
+    "leftToRight": [
+      "053 C · Infinite Descent",
+      "052 E2",
+      "052 B",
+      "053 A · Deepened Funnel",
+      "053 B · Infinite Field",
+      "052 E"
+    ]
+  },
+  {
+    "sheet": 3,
+    "work": "Seed 136",
+    "leftToRight": [
+      "053 C · Infinite Descent",
+      "052 E",
+      "052 B",
+      "052 E2",
+      "053 B · Infinite Field",
+      "053 A · Deepened Funnel"
+    ]
+  },
+  {
+    "sheet": 3,
+    "work": "Seed 160",
+    "leftToRight": [
+      "053 C · Infinite Descent",
+      "052 B",
+      "053 A · Deepened Funnel",
+      "052 E2",
+      "052 E",
+      "053 B · Infinite Field"
+    ]
+  },
+  {
+    "sheet": 3,
+    "work": "Seed 162",
+    "leftToRight": [
+      "052 B",
+      "053 C · Infinite Descent",
+      "053 B · Infinite Field",
+      "052 E",
+      "052 E2",
+      "053 A · Deepened Funnel"
+    ]
+  },
+  {
+    "sheet": 3,
+    "work": "Seed 168",
+    "leftToRight": [
+      "052 E2",
+      "053 C · Infinite Descent",
+      "053 A · Deepened Funnel",
+      "052 B",
+      "052 E",
+      "053 B · Infinite Field"
+    ]
+  }
+]

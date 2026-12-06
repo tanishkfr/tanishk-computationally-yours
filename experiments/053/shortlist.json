@@ -1,0 +1,155 @@
+[
+  {
+    "slug": "teal-fault",
+    "benchmarks": [
+      "D",
+      "E"
+    ],
+    "zones": [
+      [
+        0.75,
+        0.78
+      ],
+      [
+        0.59,
+        0.62
+      ],
+      [
+        0.5,
+        0.56
+      ]
+    ],
+    "scaleNotes": "Broad turquoise grain gathers around a thin copper approach."
+  },
+  {
+    "slug": "seed-122",
+    "benchmarks": [
+      "E",
+      "E2"
+    ],
+    "zones": [
+      [
+        0.42,
+        0.8
+      ],
+      [
+        0.63,
+        0.58
+      ],
+      [
+        0.5,
+        0.56
+      ]
+    ],
+    "scaleNotes": "Broken warm pigment narrows around a cool seam."
+  },
+  {
+    "slug": "seed-159",
+    "benchmarks": [
+      "E",
+      "E2"
+    ],
+    "zones": [
+      [
+        0.72,
+        0.24
+      ],
+      [
+        0.65,
+        0.79
+      ],
+      [
+        0.5,
+        0.56
+      ]
+    ],
+    "scaleNotes": "Blue foreground, a gold middle turn, and a red-blue join."
+  },
+  {
+    "slug": "seed-172",
+    "benchmarks": [
+      "E",
+      "E2"
+    ],
+    "zones": [
+      [
+        0.27,
+        0.79
+      ],
+      [
+        0.44,
+        0.66
+      ],
+      [
+        0.5,
+        0.56
+      ]
+    ],
+    "scaleNotes": "Rough violet deposits border a fine gold stream in a broad green field."
+  },
+  {
+    "slug": "seed-168",
+    "benchmarks": [
+      "E",
+      "E2"
+    ],
+    "zones": [
+      [
+        0.69,
+        0.3
+      ],
+      [
+        0.63,
+        0.67
+      ],
+      [
+        0.5,
+        0.56
+      ]
+    ],
+    "scaleNotes": "Broad violet and turquoise approach a short copper seam."
+  },
+  {
+    "slug": "seed-166",
+    "benchmarks": [
+      "E",
+      "E2"
+    ],
+    "zones": [
+      [
+        0.77,
+        0.73
+      ],
+      [
+        0.4,
+        0.65
+      ],
+      [
+        0.5,
+        0.56
+      ]
+    ],
+    "scaleNotes": "Red deposits frame a finer yellow and blue current."
+  },
+  {
+    "slug": "vermilion-plume",
+    "benchmarks": [
+      "E",
+      "E2"
+    ]
+  },
+  {
+    "slug": "seed-152",
+    "benchmarks": [
+      "E",
+      "E2"
+    ]
+  },
+  {
+    "slug": "seed-153",
+    "benchmarks": [
+      "E",
+      "E2"
+    ]
+  }
+]
