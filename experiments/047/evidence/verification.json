@@ -1,0 +1,68 @@
+{
+  "browserErrors": [],
+  "accessibility": {
+    "study": []
+  },
+  "layout": {
+    "320": {
+      "horizontalOverflow": false,
+      "lastStudyControlFocusable": true
+    },
+    "390": {
+      "horizontalOverflow": false,
+      "lastStudyControlFocusable": true
+    }
+  },
+  "baselineSha256": "9223ff97a738170e65fc642ec9f559c92c528ec1095b43818db5c71272127dc8",
+  "keyboardStudySelection": true,
+  "reproduction": {
+    "version": "047-v1",
+    "originId": "1bffe76f801ace02e78c31c96a71c40a8ccc39e0827bde3e2825c5e43af47368",
+    "artworkId": "162baabc7e5e9f4a86aa5c00ea4490eb58704f7f9c361093caf9e56430845101",
+    "collectionId": "efb8984d215d6dd6bfb96c171e7708b6f9eddff039f7fd62021d5bc46c299903",
+    "printArtworkIds": [
+      "5b394a02f20579a62741c7490bc3785a4f8091fc0acd7ef52f402a9acf915ad8",
+      "729eb030b9413c008e283bb271a0db0991cd76625022adaea729d996e165c1f2",
+      "2f2f6275f5bce694f7a3b293ad174abac2d9d5b4db4d7a81350278c697f6d528",
+      "162baabc7e5e9f4a86aa5c00ea4490eb58704f7f9c361093caf9e56430845101",
+      "0f4b44e7950ec4ed931ae221eedfa16aeb3a1c055ca93bc0c10107d3d80ee70f",
+      "58e67e90d1dbe4a8eb9c8fe335f9d532de6c0e8e5bf4c6187d7c334007b1716e"
+    ],
+    "seekAndReloadHash": "c5cb73ebc12c5d95f167798595cb6a32a167a30f0b62ceebd940d39ee6702b1f",
+    "historicalArtworkId": "6427a3657cffe3f833f81dc5582c993b12f5a35f54da647a7d26434745b79640",
+    "legacySaveReadable": true,
+    "preservedLegacySave": true
+  },
+  "tiles": {
+    "width": 420,
+    "height": 594,
+    "tileSize": 127,
+    "maxChannelDifference": 1,
+    "meanMaximumChannelDifference": 0.0007255090588423922
+  },
+  "performance": {
+    "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+    "preview": [
+      420,
+      594
+    ],
+    "sampleCountPerMode": 20,
+    "baseline": {
+      "medianMs": 24.700000002980232,
+      "p95Ms": 27.599999994039536
+    },
+    "hybrid": {
+      "medianMs": 21.700000002980232,
+      "p95Ms": 23.400000005960464
+    }
+  },
+  "smallPrint": {
+    "name": "O_162baabc7e5e_seed-4_t-0.52_420x594.png",
+    "sixMomentZip": "O_seed-4_six-prints_review.zip",
+    "zipEntries": 8
+  },
+  "webglFallback": {
+    "catalogueWorks": 8,
+    "baselineDownloadsAvailable": true
+  }
+}

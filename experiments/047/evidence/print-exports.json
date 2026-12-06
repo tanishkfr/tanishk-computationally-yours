@@ -1,0 +1,138 @@
+[
+  {
+    "seed": 305572,
+    "name": "Vermilion Plume",
+    "slug": "vermilion-plume",
+    "crops": [
+      {
+        "title": "Centre",
+        "approved": [
+          2020,
+          4020
+        ],
+        "study": [
+          2290,
+          3520
+        ]
+      },
+      {
+        "title": "Warm/cool boundary",
+        "approved": [
+          2710,
+          3470
+        ],
+        "study": [
+          1900,
+          3130
+        ]
+      }
+    ],
+    "artworkId": "7c8fab65a0058e7feacbb15110f90d80ebdaba5c5a42a3fdbeb8eeea9e7c3784",
+    "print": {
+      "file": "experiments/047/evidence/a2/O_7c8fab65a005_seed-305572_t-0.52_4961x7016.png",
+      "bytes": 28961158,
+      "sha256": "61e7272576a255dfe69da06d9ad1174b0b0837893bcf0854ff5e637c66bfe9dd",
+      "browserSha256": "c13436a3c1c3b20e370b2e43075a1e153d19f67b7c34f019f8353aa085cf5be9"
+    },
+    "reproduction": {
+      "file": "experiments/047/evidence/a2/O_7c8fab65a005_reproduction.json",
+      "bytes": 2069,
+      "sha256": "e52f7dbdc6274c72594a781a1c1e984d26ee84652d0408ab0dc3f2623d8e3793"
+    },
+    "verification": {
+      "dimensions": [
+        4961,
+        7016
+      ],
+      "ppi": [
+        299.9994,
+        299.9994
+      ],
+      "srgbChunk": true,
+      "opaque": true,
+      "tileProbe": {
+        "box": [
+          1984,
+          3008,
+          2112,
+          3136
+        ],
+        "meanChannelDifference": [
+          0.0,
+          0.0001220703125,
+          6.103515625e-05
+        ],
+        "maximumDifference": 1
+      }
+    },
+    "details": "experiments/047/evidence/details/vermilion-plume.png"
+  },
+  {
+    "seed": 19,
+    "name": "Teal Fault",
+    "slug": "teal-fault",
+    "crops": [
+      {
+        "title": "Centre",
+        "approved": [
+          2250,
+          3840
+        ],
+        "study": [
+          2360,
+          3320
+        ]
+      },
+      {
+        "title": "Pigment edge and fine marks",
+        "approved": [
+          1480,
+          3090
+        ],
+        "study": [
+          1560,
+          3070
+        ]
+      }
+    ],
+    "artworkId": "b504069ee69033128b94b2067b60c102db56b1c50ec794c259e0375577c74de2",
+    "print": {
+      "file": "experiments/047/evidence/a2/O_b504069ee690_seed-19_t-0.52_4961x7016.png",
+      "bytes": 27309122,
+      "sha256": "413561abf02e2ae584d5d8b2432e75725fdacda4c41a1b13359c457e69fe018c",
+      "browserSha256": "1104579c858671f37a3b117e1536f1c0ae4c8e076d381f9e6bee57009d7e7f97"
+    },
+    "reproduction": {
+      "file": "experiments/047/evidence/a2/O_b504069ee690_reproduction.json",
+      "bytes": 1879,
+      "sha256": "19698ee1f1be825125d0f0c06c1d01d4b58bf4efafbacd628dfaee98bce18620"
+    },
+    "verification": {
+      "dimensions": [
+        4961,
+        7016
+      ],
+      "ppi": [
+        299.9994,
+        299.9994
+      ],
+      "srgbChunk": true,
+      "opaque": true,
+      "tileProbe": {
+        "box": [
+          1984,
+          3008,
+          2112,
+          3136
+        ],
+        "meanChannelDifference": [
+          0.0,
+          6.103515625e-05,
+          6.103515625e-05
+        ],
+        "maximumDifference": 1
+      }
+    },
+    "details": "experiments/047/evidence/details/teal-fault.png"
+  }
+]

@@ -1,0 +1,9 @@
+#spiral-options {
+  min-inline-size: 0;
+  margin-inline: 0;
+  padding: .55rem .75rem .75rem;
+  border: 1px solid var(--rule);
+}
+#spiral-options legend { padding-inline: .3rem; }
+#spiral-options .field { margin-block: .35rem .75rem; }
+#spiral-options .field:last-child { margin-bottom: 0; }
