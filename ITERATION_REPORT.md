@@ -941,7 +941,9 @@ The browser reproduced the 041 reference image after seeking. All 1,212 sampled 
 
 The selection, titles and paper margins are review decisions for this edition. The public Press remains on its existing publication until the Final Edition is explicitly approved. Physical prints, additional browser engines, real phones and assistive technology review remain open.
 
-## Round 29 — Experiment 047
+## Round 30 — Experiment 047
+
+Experiment 046 already occupies Round 29 in the public iteration report. This branch starts from the approved 045 checkpoint.
 
 From the approved 045 checkpoint `9947d64`, four composition studies tested whether O’s pigments could carry a turn through the still image. Organic flow preserved broad, irregular deposits. Structured rhythm made the movement clearer and produced recurring hooks across seeds. The Hybrid interrupted the rhythm so some fields remained free to gather. Spatial folds added a slight lift at seams, with little gain in the overall composition. [Method and four studies](experiments/047/README.md#study-results)
 

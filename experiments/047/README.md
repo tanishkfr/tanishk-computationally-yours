@@ -1,6 +1,6 @@
 # O · Experiment 047 — Spiral composition
 
-[Open the local Press](http://127.0.0.1:8047/experiments/047/) · [Finalist comparison](evidence/studies/finalists.jpg) · [Round 29](../../ITERATION_REPORT.md#round-29--experiment-047)
+[Open the local Press](http://127.0.0.1:8047/experiments/047/) · [Finalist comparison](evidence/studies/finalists.jpg) · [Round 30](../../ITERATION_REPORT.md#round-30--experiment-047)
 
 Keep Experiment 045 as the approved edition. 047 earns a place as an alternate print study. Its strongest image is **Vermilion Plume, seed 305572**, in Study C at Balanced strength, with the opening absent, Moderate inward pull and Shallow depth. A vermilion arc carries the eye across the blue field and back through a thin magenta deposit. The dark point in 045 gives the original a stronger sense of consequence. The 047 version trades that concentration for a longer path through the colour. **Teal Fault, seed 19** is the second A2 proof. Its small orange deposit makes the turn legible inside the larger teal and violet fields. [Finalists](evidence/studies/finalists.jpg) · [All eight matched stills](evidence/studies/matched.jpg)
 
