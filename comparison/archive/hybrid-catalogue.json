@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Vermilion Plume",
+    "description": "Vermilion Plume",
+    "number": "O–01",
+    "preview": "./archive/hybrid-vermilion-plume.jpg",
+    "record": "./archive/hybrid-vermilion-plume.json"
+  },
+  {
+    "title": "Orange Descent",
+    "description": "Orange Descent",
+    "number": "O–02",
+    "preview": "./archive/hybrid-orange-descent.jpg",
+    "record": "./archive/hybrid-orange-descent.json"
+  },
+  {
+    "title": "Teal Fault",
+    "description": "Teal Fault",
+    "number": "O–03",
+    "preview": "./archive/hybrid-teal-fault.jpg",
+    "record": "./archive/hybrid-teal-fault.json"
+  }
+]

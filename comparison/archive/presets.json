@@ -1,0 +1,760 @@
+[
+  {
+    "title": "Vermilion Plume",
+    "slug": "vermilion-plume",
+    "record": {
+      "artworkId": "091178eb22441c0889b3408e0b1b57c397f56ee9f5e7304582f7a75ec5c71ba7",
+      "rendererVersion": "053-round3-v1",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 305572,
+        "composition": "auto",
+        "harmony": "auto",
+        "study": "C"
+      },
+      "genesis": {
+        "schemaVersion": 1,
+        "derivationVersion": "genesis-sha256-v1",
+        "mode": "Moment",
+        "timestampUtc": "2026-12-01T17:18:59.500Z",
+        "lunarVersion": "mean-synodic-2024-v1",
+        "astronomy": {
+          "phase": 0.74424846,
+          "illumination": 0.51806505
+        },
+        "derivedSeed": 305572,
+        "initialConfig": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 305572,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "rendererVersion": "039",
+        "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd"
+      }
+    }
+  },
+  {
+    "title": "Orange Descent",
+    "slug": "orange-descent",
+    "record": {
+      "artworkId": "8e73c340d730616c594d36e133403aa68cc8a27f8179192f3fa172cc9fcb20df",
+      "rendererVersion": "053-round3-v1",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 968840,
+        "composition": "auto",
+        "harmony": "auto",
+        "study": "C"
+      },
+      "genesis": {
+        "schemaVersion": 1,
+        "derivationVersion": "genesis-sha256-v1",
+        "mode": "Daily",
+        "dateUtc": "2026-11-30",
+        "lunarVersion": "mean-synodic-2024-v1",
+        "astronomy": {
+          "phase": 0.70288383,
+          "illumination": 0.64586721
+        },
+        "derivedSeed": 968840,
+        "initialConfig": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 968840,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "rendererVersion": "039",
+        "originId": "10dc26804274303c98de3fc1899a9a37a5b1dc922605d7b6bd1c00b886501075"
+      }
+    }
+  },
+  {
+    "title": "Teal Fault",
+    "slug": "teal-fault",
+    "record": {
+      "artworkId": "8685a26e7f6f264775b55cab6691b9c2fe93804fc5a3fc85a07b5618cf221682",
+      "rendererVersion": "053-round3-v1",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 19,
+        "composition": "auto",
+        "harmony": "auto",
+        "study": "C"
+      },
+      "genesis": {
+        "schemaVersion": 1,
+        "derivationVersion": "genesis-sha256-v1",
+        "mode": "Manual",
+        "derivedSeed": 19,
+        "initialConfig": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 19,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "rendererVersion": "039",
+        "originId": "f7049c89db1908b7e6a2fc008e6020bd10987e5b1c7a0ceff95fad1269241ca6"
+      }
+    }
+  },
+  {
+    "title": "Moment 39236",
+    "slug": "moment-39236",
+    "record": {
+      "artworkId": "fee5fe58e341231e75cad02bca3dcbc915b05f50a5db276b5436ecefab1a3fbe",
+      "rendererVersion": "053-round3-v1",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 39236,
+        "composition": "auto",
+        "harmony": "auto",
+        "study": "C"
+      },
+      "genesis": {
+        "schemaVersion": 1,
+        "derivationVersion": "genesis-sha256-v1",
+        "mode": "Moment",
+        "timestampUtc": "2026-12-01T17:19:01.581Z",
+        "lunarVersion": "mean-synodic-2024-v1",
+        "astronomy": {
+          "phase": 0.74424928,
+          "illumination": 0.51806249
+        },
+        "derivedSeed": 39236,
+        "initialConfig": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 39236,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "rendererVersion": "039",
+        "originId": "5d95eae5b748b37dab2518fae30069d5c0e3c254b8478d5888ae7eeb4e3546c0"
+      }
+    }
+  },
+  {
+    "title": "Seed 122",
+    "slug": "seed-122",
+    "record": {
+      "artworkId": "7492de621ace57b1218c606c13b3fa7c3c3226317ce361299e1c814ae9caf200",
+      "rendererVersion": "053-round3-v1",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 122,
+        "composition": "auto",
+        "harmony": "auto",
+        "study": "C"
+      },
+      "genesis": {
+        "schemaVersion": 1,
+        "derivationVersion": "genesis-sha256-v1",
+        "mode": "Manual",
+        "derivedSeed": 122,
+        "initialConfig": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 122,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "rendererVersion": "039",
+        "originId": "db28c954ff82a2302ad6dbbc62bac997cef2ba8cfc76b074f0309b8ad247da4d"
+      }
+    }
+  },
+  {
+    "title": "Seed 150",
+    "slug": "seed-150",
+    "record": {
+      "artworkId": "44713e81cb955709ac6b6aa6a67f15eb66afe794692d9c3ecbf7f01ac5f961e5",
+      "rendererVersion": "053-round3-v1",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 150,
+        "composition": "auto",
+        "harmony": "auto",
+        "study": "C"
+      },
+      "genesis": {
+        "schemaVersion": 1,
+        "derivationVersion": "genesis-sha256-v1",
+        "mode": "Manual",
+        "derivedSeed": 150,
+        "initialConfig": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 150,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "rendererVersion": "039",
+        "originId": "50b5285334d8e12079bb37adc4fc5ab7fecce39626f40f6020476c1173f22c0d"
+      }
+    }
+  },
+  {
+    "title": "Seed 159",
+    "slug": "seed-159",
+    "record": {
+      "artworkId": "c9bbcc9bc3051a4acb39ac89cea31ac0ae2958332888e78bd69500f668909ea0",
+      "rendererVersion": "053-round3-v1",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 159,
+        "composition": "auto",
+        "harmony": "auto",
+        "study": "C"
+      },
+      "genesis": {
+        "schemaVersion": 1,
+        "derivationVersion": "genesis-sha256-v1",
+        "mode": "Manual",
+        "derivedSeed": 159,
+        "initialConfig": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 159,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "rendererVersion": "039",
+        "originId": "87edb6f93ccbb5de684647937d7dfa91201378a7024e0d82bb10a7e66f92f151"
+      }
+    }
+  },
+  {
+    "title": "Seed 166",
+    "slug": "seed-166",
+    "record": {
+      "artworkId": "3d97d0c7b245bfb71d052a756b977aa3822d8c26ffc54d404eb017ebc3ac85db",
+      "rendererVersion": "053-round3-v1",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 166,
+        "composition": "auto",
+        "harmony": "auto",
+        "study": "C"
+      },
+      "genesis": {
+        "schemaVersion": 1,
+        "derivationVersion": "genesis-sha256-v1",
+        "mode": "Manual",
+        "derivedSeed": 166,
+        "initialConfig": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 166,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "rendererVersion": "039",
+        "originId": "0077c16f0770b59553f392cf1748301c6cc26a066eb65f8d8e7cf7accd88d0e5"
+      }
+    }
+  },
+  {
+    "title": "Seed 172",
+    "slug": "seed-172",
+    "record": {
+      "artworkId": "eb16d63a8362377492f611f8b6986201d0f0977774e0bf3c42cea9a74a21b714",
+      "rendererVersion": "053-round3-v1",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 172,
+        "composition": "auto",
+        "harmony": "auto",
+        "study": "C"
+      },
+      "genesis": {
+        "schemaVersion": 1,
+        "derivationVersion": "genesis-sha256-v1",
+        "mode": "Manual",
+        "derivedSeed": 172,
+        "initialConfig": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 172,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "rendererVersion": "039",
+        "originId": "35c66fff3ea6b0bb0f8459cbeb9eb5e784da15e95894cf67e2a96791d4fff905"
+      }
+    }
+  },
+  {
+    "title": "Seed 178",
+    "slug": "seed-178",
+    "record": {
+      "artworkId": "e8b96a32f46442eac2e7639d719b0450a1850eaae31218f571eaa7018819dbe8",
+      "rendererVersion": "053-round3-v1",
+      "config": {
+        "time": 0.52,
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1,
+        "seed": 178,
+        "composition": "auto",
+        "harmony": "auto",
+        "study": "C"
+      },
+      "genesis": {
+        "schemaVersion": 1,
+        "derivationVersion": "genesis-sha256-v1",
+        "mode": "Manual",
+        "derivedSeed": 178,
+        "initialConfig": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 178,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "rendererVersion": "039",
+        "originId": "396b488830dab835fb09a44e1d24150541577db46834091d531aebd87926396b"
+      }
+    }
+  },
+  {
+    "slug": "hero-diagonal-1",
+    "title": "Diagonal 1",
+    "original": true,
+    "record": {
+      "rendererVersion": "046",
+      "config": {
+        "seed": 1,
+        "time": 0.52,
+        "composition": "auto",
+        "harmony": "auto",
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1
+      },
+      "moments": [
+        0,
+        0.14,
+        0.22,
+        0.52,
+        0.81,
+        1
+      ],
+      "genesis": {
+        "schemaVersion": 1,
+        "derivationVersion": "genesis-sha256-v1",
+        "mode": "Manual",
+        "derivedSeed": 1,
+        "initialConfig": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "composition": "auto",
+          "harmony": "auto",
+          "seed": 1
+        },
+        "rendererVersion": "039",
+        "originId": "af02e6375b7e57a11c1c448fb8988842a1ba7dca61de2807161b83faabb6ff07"
+      },
+      "artworkId": "4f2e1ccef18da38e892ceb5277afba38c85cc8b0daf97febb73e6a53cdaddd14",
+      "collectionId": "89507ae892c71bf66529e454b081649a071d62c5696f881b729260c54c881216",
+      "printArtworkIds": [
+        "33ae1308f6b2e805f9b50ad1aefa2691f78a1a8e8d8a7c3f17f66ba939ddca99",
+        "7724c39a068fc99010a42c80635d51297a5374e6bc75256be4b0eaa7a834053c",
+        "30cc0373f2bc4339962a627be5a8333237e8e86a8639b2f2c04c62fe03878527",
+        "4f2e1ccef18da38e892ceb5277afba38c85cc8b0daf97febb73e6a53cdaddd14",
+        "4bdf6d048f88c7c77b802b1790a094ab24beb163addf2347f4468fb3162d4d87",
+        "3ccdab1d64a1d4429070b2c0bcba6f50d5148f1d8d1dcbb14c6d6df62f241784"
+      ]
+    }
+  },
+  {
+    "slug": "auto-26",
+    "title": "Cold Deposit",
+    "original": true,
+    "record": {
+      "rendererVersion": "046",
+      "config": {
+        "seed": 26,
+        "time": 0.52,
+        "composition": "auto",
+        "harmony": "auto",
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1
+      },
+      "moments": [
+        0,
+        0.14,
+        0.22,
+        0.52,
+        0.81,
+        1
+      ],
+      "genesis": {
+        "schemaVersion": 1,
+        "derivationVersion": "genesis-sha256-v1",
+        "mode": "Manual",
+        "derivedSeed": 26,
+        "initialConfig": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 26,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "rendererVersion": "039",
+        "originId": "9ee4f6cf8acf7a8ce165d6de0b07b83daea67ed3aff72133433daa912d447343"
+      },
+      "artworkId": "bcfd5aee23930486be04273385c5bfbb0d0ee34699274b169a807d8627031628",
+      "collectionId": "27028005a1ce73035c19611dc7b531224b97974e5a1b5ab77ce19523cb3a0018",
+      "printArtworkIds": [
+        "475da3f8117476261d45eba912b089bc7182cf161c9b7fc94bdffc18cbbbd22e",
+        "40c8858c07b5edbd58bd3ac5d18b8794fdcfac321ed42924dbb8ef9268499288",
+        "f311f3bdcaa4e610ad58aab23c4568d17f4c57c52acacd9355c95f0aaaf9a20e",
+        "bcfd5aee23930486be04273385c5bfbb0d0ee34699274b169a807d8627031628",
+        "c5583159e6483822f07088db2da26fd3952fbdecf5c9bfd96e800965edf342c6",
+        "29319c2e764a098de0755e2eb589acfa69a812c6fb93f06e860dd84d8de341db"
+      ]
+    }
+  },
+  {
+    "slug": "auto-13",
+    "title": "Ochre Basin",
+    "original": true,
+    "record": {
+      "rendererVersion": "046",
+      "config": {
+        "seed": 13,
+        "time": 0.52,
+        "composition": "auto",
+        "harmony": "auto",
+        "regionScale": 1.08,
+        "dominance": 0.74,
+        "richness": 1,
+        "density": 0.52,
+        "diversity": 0.45,
+        "markScale": 1,
+        "depth": 1,
+        "attraction": 1,
+        "distortion": 1.05,
+        "turbulence": 1,
+        "destruction": 1,
+        "memory": 1
+      },
+      "moments": [
+        0,
+        0.14,
+        0.22,
+        0.52,
+        0.81,
+        1
+      ],
+      "genesis": {
+        "schemaVersion": 1,
+        "derivationVersion": "genesis-sha256-v1",
+        "mode": "Manual",
+        "derivedSeed": 13,
+        "initialConfig": {
+          "time": 0.52,
+          "regionScale": 1.08,
+          "dominance": 0.74,
+          "richness": 1,
+          "density": 0.52,
+          "diversity": 0.45,
+          "markScale": 1,
+          "depth": 1,
+          "attraction": 1,
+          "distortion": 1.05,
+          "turbulence": 1,
+          "destruction": 1,
+          "memory": 1,
+          "seed": 13,
+          "composition": "auto",
+          "harmony": "auto"
+        },
+        "rendererVersion": "039",
+        "originId": "211501bc7d826c5dc75a5e3d22aef2d98de8a841a209762bfe0270181e40750d"
+      },
+      "artworkId": "26052f90328d5c8d4dbf2bdc50ed7499c54bb5f33d2d74d6f6a8314ddb71e17e",
+      "collectionId": "c7414146c73db7fb96d9f99a47763c3eb4787fa8276949e0660d0a8a4905b76f",
+      "printArtworkIds": [
+        "f220b61b2b19f2889c75364f48458c786faa73241d8df18c10f15c1d8745cbf1",
+        "e5aa7aee218507c7fcb611bbe677af7cb1022c146af8ec8c458d0bceaab024f5",
+        "c6330dfecbc6642fb234fb46733351f4e755374d0bf5c5812088fc7a75051429",
+        "26052f90328d5c8d4dbf2bdc50ed7499c54bb5f33d2d74d6f6a8314ddb71e17e",
+        "cc5a9b634ffb116f7e69612e8a6686317ba6335f25bcde43cf387bd3d95eb87f",
+        "30ca23c7e245ad876eeee3d913a702c21c227125d63b37a1ed059f41082a0c4c"
+      ]
+    }
+  }
+]

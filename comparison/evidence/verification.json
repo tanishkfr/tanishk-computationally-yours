@@ -1,0 +1,131 @@
+{
+  "chromium": "159.0.8154.6",
+  "presses": [
+    {
+      "renderer": "046",
+      "archiveId": "70b1d112fb7b7bdf0028ff80af1daec8773f806fb2dde47db145f88e5cb52935",
+      "saves": true,
+      "collection": true,
+      "mobile": true
+    },
+    {
+      "renderer": "047-v1",
+      "archiveId": "b86a58946154b34760d37e79ccaf0e052f34ebc535af3a7312cb25c2fc9c4f08",
+      "saves": true,
+      "collection": true,
+      "mobile": true
+    },
+    {
+      "renderer": "053-round3-v1",
+      "archiveId": "8685a26e7f6f264775b55cab6691b9c2fe93804fc5a3fc85a07b5618cf221682",
+      "saves": true,
+      "collection": true,
+      "mobile": true
+    }
+  ],
+  "comparisons": [
+    {
+      "preset": "vermilion-plume",
+      "seed": 305572,
+      "originId": "c87a61680a09528a9336d753254208d03572e88aaa5e68cfa22643ade8e3fabd"
+    },
+    {
+      "preset": "orange-descent",
+      "seed": 968840,
+      "originId": "10dc26804274303c98de3fc1899a9a37a5b1dc922605d7b6bd1c00b886501075"
+    },
+    {
+      "preset": "teal-fault",
+      "seed": 19,
+      "originId": "f7049c89db1908b7e6a2fc008e6020bd10987e5b1c7a0ceff95fad1269241ca6"
+    },
+    {
+      "preset": "moment-39236",
+      "seed": 39236,
+      "originId": "5d95eae5b748b37dab2518fae30069d5c0e3c254b8478d5888ae7eeb4e3546c0"
+    },
+    {
+      "preset": "seed-122",
+      "seed": 122,
+      "originId": "db28c954ff82a2302ad6dbbc62bac997cef2ba8cfc76b074f0309b8ad247da4d"
+    },
+    {
+      "preset": "seed-150",
+      "seed": 150,
+      "originId": "50b5285334d8e12079bb37adc4fc5ab7fecce39626f40f6020476c1173f22c0d"
+    },
+    {
+      "preset": "seed-159",
+      "seed": 159,
+      "originId": "87edb6f93ccbb5de684647937d7dfa91201378a7024e0d82bb10a7e66f92f151"
+    },
+    {
+      "preset": "seed-166",
+      "seed": 166,
+      "originId": "0077c16f0770b59553f392cf1748301c6cc26a066eb65f8d8e7cf7accd88d0e5"
+    },
+    {
+      "preset": "seed-172",
+      "seed": 172,
+      "originId": "35c66fff3ea6b0bb0f8459cbeb9eb5e784da15e95894cf67e2a96791d4fff905"
+    },
+    {
+      "preset": "seed-178",
+      "seed": 178,
+      "originId": "396b488830dab835fb09a44e1d24150541577db46834091d531aebd87926396b"
+    },
+    {
+      "preset": "hero-diagonal-1",
+      "seed": 1,
+      "originId": "af02e6375b7e57a11c1c448fb8988842a1ba7dca61de2807161b83faabb6ff07"
+    },
+    {
+      "preset": "auto-26",
+      "seed": 26,
+      "originId": "9ee4f6cf8acf7a8ce165d6de0b07b83daea67ed3aff72133433daa912d447343"
+    },
+    {
+      "preset": "auto-13",
+      "seed": 13,
+      "originId": "211501bc7d826c5dc75a5e3d22aef2d98de8a841a209762bfe0270181e40750d"
+    }
+  ],
+  "masters": [
+    {
+      "seed": 19,
+      "artworkId": "69422672f3c6f78ade22b48138d970d00a4df69dae46b482c0eb38bd6380397e",
+      "sha256": "1620bb9c3b7155e35bcbe86a484961912aabdc5aaf35ce593532d831234adf98"
+    },
+    {
+      "seed": 122,
+      "artworkId": "4960aeb4800163c9e776d334a7778180eb493b4f01c7cb5d3c5590fef5431c52",
+      "sha256": "1c31cbe4d4c93e1e19e1e14537f259bf5597f5d7195859267c6c6a1275246b16"
+    },
+    {
+      "seed": 159,
+      "artworkId": "cdd3a174cd24126223ff9514a417ffbbbb133650c3a71026ada1b30840469d52",
+      "sha256": "83a8d55a4394168943599c856a62bd02c1473c4aa60047bd7413027a7ca8e3dd"
+    },
+    {
+      "seed": 172,
+      "artworkId": "709e7c658148c97dcde20d6b06e9896d8b63f1f546bdaf78b9a09dd9346696fe",
+      "sha256": "9a4257d9902d5a94cff362572e29dbd4feeb57a7ab36efb184086e43e4a0b343"
+    }
+  ],
+  "generatedA2": {
+    "seed": 150,
+    "size": [
+      4961,
+      7016
+    ],
+    "profile": "sRGB ICC",
+    "ppi": 300
+  },
+  "comparisonExport": [
+    840,
+    594
+  ],
+  "stackedMobile": true,
+  "synchronized": true,
+  "independent": true
+}

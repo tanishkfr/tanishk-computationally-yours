@@ -1,0 +1,430 @@
+// Experiment 047 renderer, based on 041's deterministic preview and tiled export.
+
+import {
+  W,
+  H,
+  MAX_COLONIES,
+  clamp,
+  makeWorldKey,
+  setupWorld,
+  stateAt,
+  stageAt,
+  rawPosition,
+} from '../experiments/041/universe.js';
+import { FUNNEL_VERT, FUNNEL_FRAG } from '../experiments/041/shaders.js';
+import { SPIRAL_FRAG, studyUniforms } from '../experiments/047/spiral.js';
+import { hybrid } from './versions.js';
+import { setupInterface } from './interface.js';
+import { injectPngPhys } from './png.js';
+
+const canvas = document.querySelector('#art');
+const gl = canvas.getContext('webgl2', {
+  alpha: false,
+  antialias: true,
+  depth: true,
+  preserveDrawingBuffer: true,
+});
+
+if (!gl) {
+  document.querySelector('#canvas-fallback').hidden = false;
+  document.querySelector('#live-status').textContent = 'WebGL2 is unavailable. The artwork cannot render in this browser.';
+  throw new Error('WebGL2 is required for the raster artwork.');
+}
+canvas.addEventListener('webglcontextlost', (event) => {
+  event.preventDefault();
+  document.querySelector('#canvas-fallback').hidden = false;
+  document.querySelector('#live-status').textContent = 'Graphics context lost. Reload the page to restore the artwork.';
+});
+
+const dbgInfo = gl.getExtension('WEBGL_debug_renderer_info');
+const gpuRenderer = dbgInfo ? gl.getParameter(dbgInfo.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER);
+const isSoftwareGpu = /SwiftShader|llvmpipe|Software/i.test(gpuRenderer);
+
+const params = new URLSearchParams(location.search);
+const materialStudyParam = params.has('material') ? clamp(Number(params.get('material')), 0, 5) : null;
+const monochromeParam = params.has('mono') ? 1 : 0;
+
+const seedInput = document.querySelector('#seed');
+const timeInput = document.querySelector('#time');
+const compositionInput = document.querySelector('#composition');
+const harmonyInput = document.querySelector('#harmony');
+
+const controlNames = [
+  'regionScale',
+  'dominance',
+  'richness',
+  'density',
+  'diversity',
+  'markScale',
+  'depth',
+  'attraction',
+  'distortion',
+  'turbulence',
+  'destruction',
+  'memory',
+];
+
+export const DEFAULTS = {
+  seed: '4',
+  time: '0.52',
+  composition: 'asymmetric',
+  harmony: 'vermilion-cobalt',
+  resolution: '1',
+  regionScale: '1.08',
+  dominance: '0.74',
+  richness: '1.00',
+  density: '0.52',
+  diversity: '0.45',
+  markScale: '1.00',
+  depth: '1.00',
+  attraction: '1.00',
+  distortion: '1.05',
+  turbulence: '1.00',
+  destruction: '1.00',
+  memory: '1.00',
+};
+
+function compileShader(type, src) {
+  const sh = gl.createShader(type);
+  gl.shaderSource(sh, src);
+  gl.compileShader(sh);
+  if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
+    const info = gl.getShaderInfoLog(sh);
+    gl.deleteShader(sh);
+    throw new Error(`Shader compile error:\n${info}`);
+  }
+  return sh;
+}
+
+function createProgram(vsSrc, fsSrc) {
+  const prog = gl.createProgram();
+  const vs = compileShader(gl.VERTEX_SHADER, vsSrc);
+  const fs = compileShader(gl.FRAGMENT_SHADER, fsSrc);
+  gl.attachShader(prog, vs);
+  gl.attachShader(prog, fs);
+  gl.linkProgram(prog);
+  if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+    const info = gl.getProgramInfoLog(prog);
+    gl.deleteProgram(prog);
+    throw new Error(`Program link error:\n${info}`);
+  }
+  gl.deleteShader(vs);
+  gl.deleteShader(fs);
+  return prog;
+}
+
+const baselineProgram = createProgram(FUNNEL_VERT, FUNNEL_FRAG);
+let spiralProgram;
+
+const MESH_NX = 300;
+const MESH_NY = 420;
+const meshVao = gl.createVertexArray();
+let meshIndexCount = 0;
+{
+  const verts = new Float32Array((MESH_NX + 1) * (MESH_NY + 1) * 2);
+  let vi = 0;
+  for (let iy = 0; iy <= MESH_NY; iy++) {
+    const y = -340 + (iy / MESH_NY) * (H + 680);
+    for (let ix = 0; ix <= MESH_NX; ix++) {
+      const x = -310 + (ix / MESH_NX) * (W + 620);
+      verts[vi++] = x;
+      verts[vi++] = y;
+    }
+  }
+  const indices = new Uint32Array(MESH_NX * MESH_NY * 6);
+  let ii = 0;
+  const stride = MESH_NX + 1;
+  for (let iy = 0; iy < MESH_NY; iy++) {
+    for (let ix = 0; ix < MESH_NX; ix++) {
+      const a = iy * stride + ix;
+      const b = a + 1;
+      const c = a + stride;
+      const d = c + 1;
+      indices[ii++] = a;
+      indices[ii++] = c;
+      indices[ii++] = b;
+      indices[ii++] = b;
+      indices[ii++] = c;
+      indices[ii++] = d;
+    }
+  }
+  meshIndexCount = indices.length;
+  gl.bindVertexArray(meshVao);
+  const vbo = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, vbo);
+  gl.bufferData(gl.ARRAY_BUFFER, verts, gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0);
+  gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+  const ibo = gl.createBuffer();
+  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, ibo);
+  gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, indices, gl.STATIC_DRAW);
+  gl.bindVertexArray(null);
+}
+
+const texMemory = gl.createTexture();
+gl.bindTexture(gl.TEXTURE_2D, texMemory);
+gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT);
+gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+
+let world = null;
+let currentWorldKey = '';
+
+export function readConfig() {
+  const cfg = {
+    seed: Math.max(1, Math.floor(Number(seedInput.value) || 4)),
+    time: clamp(Number(timeInput.value), 0, 1),
+    composition: compositionInput.value,
+    harmony: harmonyInput.value,
+    materialStudy: materialStudyParam,
+    monochrome: monochromeParam,
+  };
+  for (const name of controlNames) {
+    cfg[name] = Number(document.querySelector(`#${name}`).value);
+  }
+  return { ...cfg, ...hybrid };
+}
+
+function updateUniverseReadout(cfg) {
+  const bins = Array.from({ length: 12 }, () => ({ r: 0, g: 0, b: 0, weight: 0 }));
+  for (const sample of world.inventory) {
+    const [r, g, b] = [sample.r, sample.g, sample.b];
+    const max = Math.max(r, g, b), min = Math.min(r, g, b);
+    let hue = 0;
+    if (max !== min) {
+      if (max === r) hue = ((g - b) / (max - min) + 6) % 6;
+      else if (max === g) hue = (b - r) / (max - min) + 2;
+      else hue = (r - g) / (max - min) + 4;
+    }
+    const bin = bins[Math.floor(hue * 2) % 12];
+    bin.r += r * sample.weight;
+    bin.g += g * sample.weight;
+    bin.b += b * sample.weight;
+    bin.weight += sample.weight;
+  }
+  const swatches = document.querySelector('#palette-swatches');
+  swatches.replaceChildren();
+  for (const [index, bin] of bins.sort((a, b) => b.weight - a.weight).slice(0, 6).entries()) {
+    if (!bin.weight) continue;
+    const rgb = [bin.r, bin.g, bin.b].map(n => Math.round(n / bin.weight * 255));
+    const swatch = document.createElement('span');
+    swatch.style.backgroundColor = `rgb(${rgb.join(',')})`;
+    swatch.title = `Generated pigment ${rgb.join(', ')}`;
+    swatches.append(swatch);
+    if (index === 0) document.documentElement.style.setProperty('--pigment',`rgb(${rgb.join(',')})`);
+  }
+  document.querySelector('#harmony-caption').textContent = world.harmonyLabel;
+  document.querySelector('#composition-caption').textContent = world.kind.replace(/^./, c => c.toUpperCase());
+  document.querySelector('#seed-caption').textContent = `Seed ${String(cfg.seed).padStart(2, '0')}`;
+  const materials = ['Mineral', 'Engraved', 'Granular', 'Cellular', 'Pigment'];
+  const counts = Array.from({ length: materials.length }, () => 0);
+  world.colonies.forEach(c => { counts[c.matId]++; });
+  const top = counts.map((n, i) => [n, materials[i]]).sort((a, b) => b[0] - a[0]).slice(0, 2).map(x => x[1]);
+  document.querySelector('#renderer-details').textContent =
+    `Dominant materials: ${top.join(' + ')} · ${world.harmonyLabel} · ${world.kind} · ${gpuRenderer}`;
+}
+
+function drawPass(cfg, state, width, height, tileRect = [0, 0, W, H]) {
+  if (canvas.width !== width || canvas.height !== height) {
+    canvas.width = width;
+    canvas.height = height;
+  }
+  // Between the first and last states, studies can replace pigment trajectories.
+  const spiral = studyUniforms(cfg);
+  const funnelProg = spiral ? (spiralProgram ??= createProgram(FUNNEL_VERT, SPIRAL_FRAG)) : baselineProgram;
+  const horizon = state.horizon * (spiral?.opening ?? 1);
+  const depth = cfg.depth * (spiral?.depthScale ?? 1);
+  const pixelScale = width / tileRect[2];
+  gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+  gl.viewport(0, 0, width, height);
+  gl.clearColor(0.005, 0.005, 0.009, 1.0);
+  gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+  gl.enable(gl.DEPTH_TEST);
+  gl.depthFunc(gl.LEQUAL);
+  gl.useProgram(funnelProg);
+
+  const posArr = new Float32Array(MAX_COLONIES * 4);
+  const metaArr = new Float32Array(MAX_COLONIES * 4);
+  const toneArr = new Float32Array(MAX_COLONIES * 4);
+  const matArr = new Int32Array(MAX_COLONIES);
+  const cnt = Math.min(world.colonies.length, MAX_COLONIES);
+  for (let i = 0; i < cnt; i++) {
+    const c = world.colonies[i];
+    posArr[i * 4] = c.x;
+    posArr[i * 4 + 1] = c.y;
+    posArr[i * 4 + 2] = c.rx;
+    posArr[i * 4 + 3] = c.ry;
+    metaArr[i * 4] = c.co;
+    metaArr[i * 4 + 1] = c.si;
+    metaArr[i * 4 + 2] = c.tone;
+    metaArr[i * 4 + 3] = c.birth;
+    toneArr[i * 4] = c.sat;
+    toneArr[i * 4 + 1] = c.light;
+    toneArr[i * 4 + 2] = c.role;
+    toneArr[i * 4 + 3] = 0;
+    matArr[i] = c.matId;
+  }
+
+  gl.activeTexture(gl.TEXTURE0);
+  gl.bindTexture(gl.TEXTURE_2D, texMemory);
+  gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 24, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, state.memoryRing);
+  gl.uniform1i(gl.getUniformLocation(funnelProg, 'uTexMemory'), 0);
+
+  gl.uniform1i(gl.getUniformLocation(funnelProg, 'uSeed'), cfg.seed);
+  gl.uniform1f(gl.getUniformLocation(funnelProg, 'uSeedF'), cfg.seed);
+  gl.uniform2f(gl.getUniformLocation(funnelProg, 'uSink'), world.sink[0], world.sink[1]);
+  gl.uniform1f(gl.getUniformLocation(funnelProg, 'uHorizon'), horizon);
+  gl.uniform1f(gl.getUniformLocation(funnelProg, 'uTime'), cfg.time);
+  gl.uniform1i(gl.getUniformLocation(funnelProg, 'uColonyCount'), cnt);
+  gl.uniform4fv(gl.getUniformLocation(funnelProg, 'uColonyPos'), posArr);
+  gl.uniform4fv(gl.getUniformLocation(funnelProg, 'uColonyMeta'), metaArr);
+  gl.uniform4fv(gl.getUniformLocation(funnelProg, 'uColonyTone'), toneArr);
+  gl.uniform1iv(gl.getUniformLocation(funnelProg, 'uColonyMat'), matArr);
+
+  gl.uniform1f(gl.getUniformLocation(funnelProg, 'uAttraction'), cfg.attraction);
+  gl.uniform1f(gl.getUniformLocation(funnelProg, 'uDistortion'), cfg.distortion);
+  gl.uniform1f(gl.getUniformLocation(funnelProg, 'uTurbulence'), cfg.turbulence);
+  gl.uniform1f(gl.getUniformLocation(funnelProg, 'uDensity'), cfg.density);
+  gl.uniform1f(gl.getUniformLocation(funnelProg, 'uMarkScale'), cfg.markScale);
+  gl.uniform1f(gl.getUniformLocation(funnelProg, 'uRichness'), cfg.richness);
+  gl.uniform1f(gl.getUniformLocation(funnelProg, 'uDepth'), depth);
+  gl.uniform1f(gl.getUniformLocation(funnelProg, 'uDestruction'), cfg.destruction);
+  gl.uniform1f(gl.getUniformLocation(funnelProg, 'uMemory'), cfg.memory);
+  gl.uniform1f(gl.getUniformLocation(funnelProg, 'uMemoryWeight'), state.memoryWeight);
+  gl.uniform1i(gl.getUniformLocation(funnelProg, 'uMaterialStudy'), cfg.materialStudy === null ? -1 : cfg.materialStudy);
+  gl.uniform1i(gl.getUniformLocation(funnelProg, 'uMonochrome'), cfg.monochrome);
+  gl.uniform1f(gl.getUniformLocation(funnelProg, 'uPixelScale'), pixelScale);
+  gl.uniform4f(gl.getUniformLocation(funnelProg, 'uTileRect'), tileRect[0], tileRect[1], tileRect[2], tileRect[3]);
+
+  if (spiral) {
+    gl.uniform4f(gl.getUniformLocation(funnelProg, 'uSpiral'), spiral.turn, spiral.structure, spiral.pull, spiral.relief);
+    gl.uniform1f(gl.getUniformLocation(funnelProg, 'uStudyMix'), spiral.mix);
+  }
+
+  gl.bindVertexArray(meshVao);
+  gl.drawElements(gl.TRIANGLES, meshIndexCount, gl.UNSIGNED_INT, 0);
+  gl.bindVertexArray(null);
+  gl.finish();
+}
+
+export function render(overrideScale = null, overrides = null) {
+  const started = performance.now();
+  const cfg = readConfig();
+  if (overrides) Object.assign(cfg, overrides);
+
+  for (const name of controlNames) {
+    document.querySelector(`#${name}Value`).textContent = cfg[name].toFixed(2);
+  }
+  document.querySelector('#timeValue').textContent = cfg.time.toFixed(2);
+
+
+
+  const key = makeWorldKey(cfg);
+  let rebuiltWorld = false;
+  if (key !== currentWorldKey) {
+    world = setupWorld(cfg);
+    currentWorldKey = key;
+    rebuiltWorld = true;
+    updateUniverseReadout(cfg);
+  }
+
+  const state = stateAt(world, cfg.time, cfg.seed, cfg);
+  const scale = typeof overrideScale === 'number' ? overrideScale : (document.querySelector('#detail').getAttribute('aria-pressed') === 'true' ? 2 : 1);
+  const width = Math.round(W * scale);
+  const height = Math.round(H * scale);
+
+  const drawStart = performance.now();
+  drawPass(cfg, state, width, height);
+  const drawMs = performance.now() - drawStart;
+  const totalMs = performance.now() - started;
+
+  const stage = stageAt(cfg.time);
+  const stageIndex = ['Existence', 'Desire', 'Attraction', 'Everything', 'Consumption', 'Nothing'].indexOf(stage);
+  const title = `${['I', 'II', 'III', 'IV', 'V', 'VI'][stageIndex] || 'IV'} — ${stage}`;
+  document.querySelector('#stage-label').textContent = title;
+  document.querySelector('#art-stage').textContent = title;
+  document.querySelector('#ledger').textContent =
+    `${cfg.spiral === 'baseline' ? 'Material samples' : '045 simulation ledger'}: ${state.active.toLocaleString()} remaining · ${state.consumed.toLocaleString()} consumed · ${state.waiting.toLocaleString()} waiting`;
+  const consumedPercent = state.total ? state.consumed / state.total * 100 : 0;
+  document.querySelector('#consumption-progress').value = consumedPercent;
+  document.querySelector('#consumption-value').textContent = Math.round(consumedPercent) + '%';
+  document.querySelector('#renderer-details').dataset.drawMs = drawMs.toFixed(1);
+
+  window.studyState = {
+    ...cfg,
+    composition: world.kind,
+    harmony: world.harmony,
+    harmonyLabel: world.harmonyLabel,
+    colonyCount: world.colonies.length,
+    worldKey: currentWorldKey,
+    rebuiltWorld,
+    resolution: scale,
+    width,
+    height,
+    stage: stageAt(cfg.time),
+    horizon: state.horizon,
+    consumed: state.consumed,
+    waiting: state.waiting,
+    active: state.active,
+    total: state.total,
+    memoryWeight: state.memoryWeight,
+    drawMs,
+    renderMs: totalMs,
+    gpuRenderer,
+    isSoftwareGpu,
+  };
+  window.studyMath = {
+    stateAt: (t) => stateAt(world, t, cfg.seed, cfg),
+    rawPosition: (x, y, t) => rawPosition(x, y, world, t, cfg.seed, cfg),
+    world,
+    state,
+  };
+  return window.studyState;
+}
+
+export function renderTiled(fullWidth, fullHeight, tileSize = 1024, overrides = null) {
+  const cfg = readConfig();
+  if (overrides) Object.assign(cfg, overrides);
+  const key = makeWorldKey(cfg);
+  if (key !== currentWorldKey) {
+    world = setupWorld(cfg);
+    currentWorldKey = key;
+  }
+  const state = stateAt(world, cfg.time, cfg.seed, cfg);
+  const out = document.createElement('canvas');
+  out.width = fullWidth;
+  out.height = fullHeight;
+  const octx = out.getContext('2d');
+  for (let ty = 0; ty < fullHeight; ty += tileSize) {
+    for (let tx = 0; tx < fullWidth; tx += tileSize) {
+      const tw = Math.min(tileSize, fullWidth - tx);
+      const th = Math.min(tileSize, fullHeight - ty);
+      const rect = [(tx / fullWidth) * W, (ty / fullHeight) * H, (tw / fullWidth) * W, (th / fullHeight) * H];
+      drawPass(cfg, state, tw, th, rect);
+      octx.drawImage(canvas, tx, ty);
+    }
+  }
+  render();
+  return out;
+}
+
+export function renderCrop(fullWidth, fullHeight, cropX, cropY, cropW, cropH, overrides = null) {
+  const cfg = readConfig();
+  if (overrides) Object.assign(cfg, overrides);
+  const key = makeWorldKey(cfg);
+  if (key !== currentWorldKey) {
+    world = setupWorld(cfg);
+    currentWorldKey = key;
+  }
+  const state = stateAt(world, cfg.time, cfg.seed, cfg);
+  const rect = [(cropX / fullWidth) * W, (cropY / fullHeight) * H, (cropW / fullWidth) * W, (cropH / fullHeight) * H];
+  drawPass(cfg, state, cropW, cropH, rect);
+  return canvas;
+}
+
+window.studyRender = render;
+window.studyRenderTiled = renderTiled;
+window.studyRenderCrop = renderCrop;
+
+await setupInterface({ canvas, render, renderTiled, readConfig, injectPngPhys, defaults: DEFAULTS });

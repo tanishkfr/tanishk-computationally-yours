@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O / Compare both</title>
+  <link rel="stylesheet" href="../experiments/045/press.css">
+  <link rel="stylesheet" href="./comparison.css">
+  <script type="module" src="./compare.js"></script>
+</head>
+<body>
+  <main class="comparison">
+    <a href="./">All Press experiences</a>
+    <h1>Compare both</h1>
+    <fieldset id="comparison-controls" disabled>
+      <legend>Comparison settings</legend>
+      <div class="comparison-nav">
+        <label><input type="checkbox" id="sync" checked> Synchronize inputs</label>
+        <label for="preset-select">Archived work</label><select id="preset-select"><option value="">Choose a work</option></select>
+        <label for="original-renderer">Original renderer</label>
+        <select id="original-renderer"><option value="original">046</option><option value="hybrid">047 Hybrid</option></select>
+        <button id="everything" type="button">Hold at Everything</button>
+        <button id="export-pair" type="button">Export comparison PNG</button>
+      </div>
+      <div id="comparison-inputs"></div>
+    </fieldset>
+    <p id="comparison-status" role="status">Opening both Presses…</p>
+    <div class="comparison-pair">
+      <section>
+        <h2>O / Original</h2>
+        <iframe id="original-frame" title="Original artwork" src="./press.html?embed=1"></iframe>
+        <a id="open-original" href="./press.html">Open artwork in Original Press</a>
+      </section>
+      <section>
+        <h2>O / Infinite Descent</h2>
+        <iframe id="descent-frame" title="Infinite Descent artwork" src="./press.html?renderer=descent&amp;embed=1"></iframe>
+        <a id="open-descent" href="./press.html?renderer=descent">Open artwork in Infinite Descent Press</a>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
