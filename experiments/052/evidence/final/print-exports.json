@@ -1,0 +1,335 @@
+[
+  {
+    "title": "Vermilion Plume",
+    "study": "E2",
+    "seed": 305572,
+    "slug": "vermilion-plume",
+    "record": "records/vermilion-plume.json",
+    "artworkId": "c3848f27ccdda12e89559e8e872ef64c99bbe075ff23d746b9ec04e942895f84",
+    "note": "The blue seam takes a short route into the opening while the red surface recedes around it.",
+    "previewSha256": "46e774681612b78defaf995d501e4b29e9f9a7285523ec68687748c2644a5e2c",
+    "master": {
+      "file": "a2/O_c3848f27ccdd_seed-305572_t-0.52_4961x7016.png",
+      "size": [
+        4961,
+        7016
+      ],
+      "ppi": 300,
+      "profile": "sRGB ICC",
+      "iccSha256": "20cef0dce67c27e8f9d9d22f0fe4a8af0d1eb7d9360bcf3b5e51950005dc1a80",
+      "opaque": true,
+      "bytes": 17114210,
+      "sha256": "b22ee77cae8853389052f22fc31201261391d3e3de34b24a0167cde06fb51223",
+      "pixelSha256": "6a3b83bf8f8e160a1754d52f01eff8e98fbdadd1434558c62f16863050739e46",
+      "seamMaxChannelDifference": 0,
+      "centre": [
+        2480,
+        3929
+      ],
+      "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+    },
+    "crops": [
+      {
+        "title": "Opening and adjacent pigment",
+        "file": "details/vermilion-plume-1.png",
+        "box": [
+          2325,
+          3844,
+          2765,
+          4284
+        ],
+        "size": [
+          440,
+          440
+        ]
+      },
+      {
+        "title": "Middle fold",
+        "file": "details/vermilion-plume-2.png",
+        "box": [
+          2707,
+          4761,
+          3147,
+          5201
+        ],
+        "size": [
+          440,
+          440
+        ]
+      },
+      {
+        "title": "Outer surface",
+        "file": "details/vermilion-plume-3.png",
+        "box": [
+          1318,
+          1955,
+          1758,
+          2395
+        ],
+        "size": [
+          440,
+          440
+        ]
+      }
+    ],
+    "preview": "finalists/vermilion-plume.jpg"
+  },
+  {
+    "title": "Orange Descent",
+    "study": "E",
+    "seed": 968840,
+    "slug": "orange-descent",
+    "record": "records/orange-descent.json",
+    "artworkId": "9bfecb4df049f914b59c8331b185390b665f3e5ed16e6523449af432517f395e",
+    "note": "A long blue counterflow gives the copper bank room to narrow. The curl is still recognizable close to the edge.",
+    "previewSha256": "60efb0b68c2d874bdb1582bd225a3f1836afe9d1292601f8d4bd417198d7e435",
+    "master": {
+      "file": "a2/O_9bfecb4df049_seed-968840_t-0.52_4961x7016.png",
+      "size": [
+        4961,
+        7016
+      ],
+      "ppi": 300,
+      "profile": "sRGB ICC",
+      "iccSha256": "20cef0dce67c27e8f9d9d22f0fe4a8af0d1eb7d9360bcf3b5e51950005dc1a80",
+      "opaque": true,
+      "bytes": 18695541,
+      "sha256": "7666294e4800e549b64d48437195e410d89148b386b38b36b5e47fafab0d68b0",
+      "pixelSha256": "74a2aca5d5d4000efe72ca8e14dfbd33815c367ea50085b1a4090cf464bc4a3d",
+      "seamMaxChannelDifference": 0,
+      "centre": [
+        2480,
+        3929
+      ],
+      "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+    },
+    "crops": [
+      {
+        "title": "Opening and adjacent pigment",
+        "file": "details/orange-descent-1.png",
+        "box": [
+          2425,
+          3840,
+          2865,
+          4280
+        ],
+        "size": [
+          440,
+          440
+        ]
+      },
+      {
+        "title": "Middle fold",
+        "file": "details/orange-descent-2.png",
+        "box": [
+          3104,
+          4902,
+          3544,
+          5342
+        ],
+        "size": [
+          440,
+          440
+        ]
+      },
+      {
+        "title": "Outer surface",
+        "file": "details/orange-descent-3.png",
+        "box": [
+          1665,
+          1464,
+          2105,
+          1904
+        ],
+        "size": [
+          440,
+          440
+        ]
+      }
+    ],
+    "preview": "finalists/orange-descent.jpg"
+  },
+  {
+    "title": "Teal Fault",
+    "study": "D",
+    "seed": 19,
+    "slug": "teal-fault",
+    "record": "records/teal-fault.json",
+    "artworkId": "a42d930f78797762b2f0412992683fe4fa620f9016c0c044b33361afec2d878a",
+    "note": "A compressed copper join sits between broad magenta and green fields with distinctly different surfaces.",
+    "previewSha256": "05df31101bc9e30b9d2161039d8b13d931440bf9fdf390bb94d33604d3998660",
+    "master": {
+      "file": "a2/O_a42d930f7879_seed-19_t-0.52_4961x7016.png",
+      "size": [
+        4961,
+        7016
+      ],
+      "ppi": 300,
+      "profile": "sRGB ICC",
+      "iccSha256": "20cef0dce67c27e8f9d9d22f0fe4a8af0d1eb7d9360bcf3b5e51950005dc1a80",
+      "opaque": true,
+      "bytes": 17627506,
+      "sha256": "54fe7cd1dfc73b565e73b242834451481f968c8f85edadeb82911a744b137fe2",
+      "pixelSha256": "2ba8c966819fd64cc326588edcd42c9c98745a65481a2c4b66250aa54d4e5e06",
+      "seamMaxChannelDifference": 0,
+      "centre": [
+        2480,
+        3929
+      ],
+      "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+    },
+    "crops": [
+      {
+        "title": "Opening and adjacent pigment",
+        "file": "details/teal-fault-1.png",
+        "box": [
+          2110,
+          3601,
+          2550,
+          4041
+        ],
+        "size": [
+          440,
+          440
+        ]
+      },
+      {
+        "title": "Middle fold",
+        "file": "details/teal-fault-2.png",
+        "box": [
+          2459,
+          4832,
+          2899,
+          5272
+        ],
+        "size": [
+          440,
+          440
+        ]
+      },
+      {
+        "title": "Outer surface",
+        "file": "details/teal-fault-3.png",
+        "box": [
+          1219,
+          1464,
+          1659,
+          1904
+        ],
+        "size": [
+          440,
+          440
+        ]
+      }
+    ],
+    "preview": "finalists/teal-fault.jpg"
+  },
+  {
+    "title": "Seed 150",
+    "study": "E2",
+    "seed": 150,
+    "slug": "seed-150",
+    "record": "records/seed-150.json",
+    "artworkId": "c4e904706ea93759debd5e17c7877602f6b0046a9f7a68fffb186dae004ef6dd",
+    "note": "A fine amber seam provides a long point of entry through a quieter blue and green field.",
+    "previewSha256": "f25f9dbee241967ed932df66af52d727b32215216deceed1254e5b62576380dc",
+    "master": {
+      "file": "a2/O_c4e904706ea9_seed-150_t-0.52_4961x7016.png",
+      "size": [
+        4961,
+        7016
+      ],
+      "ppi": 300,
+      "profile": "sRGB ICC",
+      "iccSha256": "20cef0dce67c27e8f9d9d22f0fe4a8af0d1eb7d9360bcf3b5e51950005dc1a80",
+      "opaque": true,
+      "bytes": 15529274,
+      "sha256": "1b28b21ce83805d82c405bbb8292b48080b17dacd708f6e1a374e11d45423bf6",
+      "pixelSha256": "8b88aeca3cfff749cd66a1925ea5e4e60e2f549e4bbc23152361da44e36e9ee8",
+      "seamMaxChannelDifference": 0,
+      "centre": [
+        2480,
+        3929
+      ],
+      "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)"
+    },
+    "crops": [
+      {
+        "title": "Opening and adjacent pigment",
+        "file": "details/seed-150-1.png",
+        "box": [
+          2385,
+          3854,
+          2825,
+          4294
+        ],
+        "size": [
+          440,
+          440
+        ]
+      },
+      {
+        "title": "Middle fold",
+        "file": "details/seed-150-2.png",
+        "box": [
+          3441,
+          4986,
+          3881,
+          5426
+        ],
+        "size": [
+          440,
+          440
+        ]
+      },
+      {
+        "title": "Outer surface",
+        "file": "details/seed-150-3.png",
+        "box": [
+          1070,
+          2306,
+          1510,
+          2746
+        ],
+        "size": [
+          440,
+          440
+        ]
+      }
+    ],
+    "preview": "finalists/seed-150.jpg"
+  },
+  {
+    "title": "Moment 39236",
+    "study": "E2",
+    "seed": 39236,
+    "slug": "moment-39236",
+    "record": "records/moment-39236.json",
+    "artworkId": "9303e486ea9083868d030f187304ff33dd33c10307cbaa34bfcd0af459463f61",
+    "note": "A small ochre lip crosses a largely open page where four pigment banks approach at unequal angles.",
+    "previewSha256": "0c67a9699533646ea9b79b45332e956c66e2795ea2c651a315e8ad3050193461",
+    "preview": "finalists/moment-39236.jpg"
+  },
+  {
+    "title": "Seed 169",
+    "study": "D",
+    "seed": 169,
+    "slug": "seed-169",
+    "record": "records/seed-169.json",
+    "artworkId": "654ef492d3c8b8425483c97a48b2eb95beeac5833b28232d86a3a8fdf0c73871",
+    "note": "Ochre and turquoise stay broad while a single violet deposit steers the eye toward the opening.",
+    "previewSha256": "c6ad02621b2951fdee0c42663cb32ffeeba7ebc4229ef8504fae233a4b304c2e",
+    "preview": "finalists/seed-169.jpg"
+  },
+  {
+    "title": "Seed 178",
+    "study": "E2",
+    "seed": 178,
+    "slug": "seed-178",
+    "record": "records/seed-178.json",
+    "artworkId": "8390899459749d10bf3f078147274c3b42c45c3af8a4e2f24b9d28cf87fda56b",
+    "note": "A steep amber route enters below the horizon. The prominent outer color changes make this a louder companion.",
+    "previewSha256": "f596610c09ba1a0242f7f8a607d7682c807673a04419c0e689917bb0f532ccaa",
+    "preview": "finalists/seed-178.jpg"
+  }
+]

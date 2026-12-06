@@ -1,0 +1,155 @@
+[
+  {
+    "sheet": 1,
+    "title": "Vermilion Plume",
+    "leftToRight": [
+      "A · Infinite Recession",
+      "051 E",
+      "B · Gravitational Funnel",
+      "048 Native",
+      "048 Reprojected",
+      "047 Hybrid",
+      "E · Integrated Gravitational Field",
+      "C · Material Convergence",
+      "E2 · Integrated Intake",
+      "D · Expansive Collapse",
+      "050"
+    ]
+  },
+  {
+    "sheet": 1,
+    "title": "Orange Descent",
+    "leftToRight": [
+      "C · Material Convergence",
+      "048 Reprojected",
+      "048 Native",
+      "051 E",
+      "E · Integrated Gravitational Field",
+      "B · Gravitational Funnel",
+      "050",
+      "047 Hybrid",
+      "D · Expansive Collapse",
+      "A · Infinite Recession",
+      "E2 · Integrated Intake"
+    ]
+  },
+  {
+    "sheet": 1,
+    "title": "Teal Fault",
+    "leftToRight": [
+      "C · Material Convergence",
+      "048 Reprojected",
+      "D · Expansive Collapse",
+      "A · Infinite Recession",
+      "048 Native",
+      "E · Integrated Gravitational Field",
+      "051 E",
+      "B · Gravitational Funnel",
+      "E2 · Integrated Intake",
+      "050",
+      "047 Hybrid"
+    ]
+  },
+  {
+    "sheet": 2,
+    "title": "Moment 39236",
+    "leftToRight": [
+      "051 E",
+      "047 Hybrid",
+      "D · Expansive Collapse",
+      "048 Reprojected",
+      "C · Material Convergence",
+      "E · Integrated Gravitational Field",
+      "B · Gravitational Funnel",
+      "A · Infinite Recession",
+      "050",
+      "E2 · Integrated Intake",
+      "048 Native"
+    ]
+  },
+  {
+    "sheet": 2,
+    "title": "Seed 136",
+    "leftToRight": [
+      "048 Reprojected",
+      "047 Hybrid",
+      "A · Infinite Recession",
+      "D · Expansive Collapse",
+      "048 Native",
+      "E · Integrated Gravitational Field",
+      "E2 · Integrated Intake",
+      "050",
+      "051 E",
+      "B · Gravitational Funnel",
+      "C · Material Convergence"
+    ]
+  },
+  {
+    "sheet": 2,
+    "title": "Seed 152",
+    "leftToRight": [
+      "A · Infinite Recession",
+      "050",
+      "048 Native",
+      "051 E",
+      "047 Hybrid",
+      "E · Integrated Gravitational Field",
+      "B · Gravitational Funnel",
+      "D · Expansive Collapse",
+      "C · Material Convergence",
+      "048 Reprojected",
+      "E2 · Integrated Intake"
+    ]
+  },
+  {
+    "sheet": 3,
+    "title": "Seed 160",
+    "leftToRight": [
+      "E · Integrated Gravitational Field",
+      "051 E",
+      "E2 · Integrated Intake",
+      "050",
+      "D · Expansive Collapse",
+      "C · Material Convergence",
+      "048 Native",
+      "A · Infinite Recession",
+      "B · Gravitational Funnel",
+      "048 Reprojected",
+      "047 Hybrid"
+    ]
+  },
+  {
+    "sheet": 3,
+    "title": "Seed 162",
+    "leftToRight": [
+      "D · Expansive Collapse",
+      "E · Integrated Gravitational Field",
+      "050",
+      "C · Material Convergence",
+      "048 Reprojected",
+      "047 Hybrid",
+      "A · Infinite Recession",
+      "B · Gravitational Funnel",
+      "051 E",
+      "E2 · Integrated Intake",
+      "048 Native"
+    ]
+  },
+  {
+    "sheet": 3,
+    "title": "Seed 168",
+    "leftToRight": [
+      "050",
+      "048 Native",
+      "B · Gravitational Funnel",
+      "D · Expansive Collapse",
+      "051 E",
+      "E · Integrated Gravitational Field",
+      "048 Reprojected",
+      "047 Hybrid",
+      "E2 · Integrated Intake",
+      "A · Infinite Recession",
+      "C · Material Convergence"
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "renderCases": 294,
+  "blackOpening": 294,
+  "historicalStills": 45,
+  "historicalPNGsMatchingArchive": 15,
+  "sweepSeeds": [
+    121,
+    180
+  ],
+  "sweepTreatments": [
+    "B",
+    "D",
+    "E",
+    "E2"
+  ],
+  "replays": [
+    {
+      "study": "A",
+      "repeatSha256": "951a0a44b69e69d42457601c1f7d1ec65c4c38d5e75fc87a923e9e86e9cbac80"
+    },
+    {
+      "study": "B",
+      "repeatSha256": "dcd1a5dc0b7ca28c13ba4ec6c675cd66525f7638741a2fb4ac0e8994c32ee56e"
+    },
+    {
+      "study": "C",
+      "repeatSha256": "af6fc7f9d7182a60200d41cb6a76158c2948c48b7b928c1c768e667dd44835ef"
+    },
+    {
+      "study": "D",
+      "repeatSha256": "6d65e605c882308869f1b12914158839ccbf1c3397dc0a37322ab5107450b4fb"
+    },
+    {
+      "study": "E",
+      "repeatSha256": "f6301f55c0649cbaf0d8c333574ab0d2a4db5bea13db6f58927bb2f37e17f0e2"
+    },
+    {
+      "study": "E2",
+      "repeatSha256": "46e774681612b78defaf995d501e4b29e9f9a7285523ec68687748c2644a5e2c"
+    }
+  ]
+}

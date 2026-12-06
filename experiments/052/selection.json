@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "vermilion-plume",
+    "subject": "vermilion-plume",
+    "title": "Vermilion Plume",
+    "study": "E2",
+    "master": true,
+    "edge": [65, 135],
+    "details": [[0.59, 0.71], [0.31, 0.31]],
+    "note": "The blue seam takes a short route into the opening while the red surface recedes around it."
+  },
+  {
+    "slug": "orange-descent",
+    "subject": "orange-descent",
+    "title": "Orange Descent",
+    "study": "E",
+    "master": true,
+    "edge": [165, 131],
+    "details": [[0.67, 0.73], [0.38, 0.24]],
+    "note": "A long blue counterflow gives the copper bank room to narrow. The curl is still recognizable close to the edge."
+  },
+  {
+    "slug": "teal-fault",
+    "subject": "teal-fault",
+    "title": "Teal Fault",
+    "study": "D",
+    "master": true,
+    "edge": [-150, -108],
+    "details": [[0.54, 0.72], [0.29, 0.24]],
+    "note": "A compressed copper join sits between broad magenta and green fields with distinctly different surfaces."
+  },
+  {
+    "slug": "seed-150",
+    "subject": "seed-150",
+    "title": "Seed 150",
+    "study": "E2",
+    "master": true,
+    "edge": [125, 145],
+    "details": [[0.738, 0.742], [0.26, 0.36]],
+    "note": "A fine amber seam provides a long point of entry through a quieter blue and green field."
+  },
+  {
+    "slug": "moment-39236",
+    "subject": "moment-39236",
+    "title": "Moment 39236",
+    "study": "E2",
+    "master": false,
+    "note": "A small ochre lip crosses a largely open page where four pigment banks approach at unequal angles."
+  },
+  {
+    "slug": "seed-169",
+    "subject": "seed-169",
+    "title": "Seed 169",
+    "study": "D",
+    "master": false,
+    "note": "Ochre and turquoise stay broad while a single violet deposit steers the eye toward the opening."
+  },
+  {
+    "slug": "seed-178",
+    "subject": "seed-178",
+    "title": "Seed 178",
+    "study": "E2",
+    "master": false,
+    "note": "A steep amber route enters below the horizon. The prominent outer color changes make this a louder companion."
+  }
+]
