@@ -1,0 +1,36 @@
+[
+  {
+    "file": "motion.mp4",
+    "left": "Vermilion Plume",
+    "right": "Seed 162",
+    "bytes": 6131325,
+    "sha256": "bcd997b1af1aee8a3cd22fb9a38529a88f1d69d7c0ad92108e23cdcabc49079b",
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 840,
+    "height": 594,
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "r_frame_rate": "24/1",
+    "duration": "8.000000",
+    "nb_frames": "192",
+    "fullDecode": true
+  },
+  {
+    "file": "motion-matched.mp4",
+    "left": "Vermilion Plume · Experiment 050",
+    "right": "Vermilion Plume",
+    "bytes": 5945219,
+    "sha256": "f6909db999e5504d020885ebab3287a0acc39fb85f0e4858c53ff364aac7dde4",
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 840,
+    "height": 594,
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "r_frame_rate": "24/1",
+    "duration": "8.000000",
+    "nb_frames": "192",
+    "fullDecode": true
+  }
+]

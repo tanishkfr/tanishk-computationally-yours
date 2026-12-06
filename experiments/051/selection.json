@@ -1,0 +1,64 @@
+[
+  {
+    "slug": "vermilion-plume",
+    "title": "Vermilion Plume",
+    "row": "treatments",
+    "subject": "Vermilion Plume",
+    "master": true,
+    "motion": true,
+    "details": [[0.64, 0.49], [0.81, 0.79]],
+    "note": "Red folds narrow beside an unbroken cobalt bank. A thin magenta seam carries the eye around the last bend."
+  },
+  {
+    "slug": "orange-descent",
+    "title": "Orange Descent",
+    "row": "treatments",
+    "subject": "Orange Descent",
+    "master": true,
+    "details": [[0.59, 0.55], [0.32, 0.80]],
+    "note": "Copper and cobalt meet the opening directly. The large warm surface stays legible through the turn into gold."
+  },
+  {
+    "slug": "seed-162",
+    "title": "Seed 162",
+    "row": "sweep",
+    "subject": "Seed 162",
+    "master": true,
+    "motion": true,
+    "details": [[0.65, 0.66], [0.24, 0.24]],
+    "note": "The long blue-green descent depends on close values, with a quieter opening than the bright historical anchors."
+  },
+  {
+    "slug": "moment-39236",
+    "title": "Moment 39236",
+    "row": "origins",
+    "subject": "Moment · 39236",
+    "master": true,
+    "details": [[0.61, 0.69], [0.50, 0.12]],
+    "note": "One angular gold bank arrives beneath a wide blue field. Its spare upper half gives the material room to move."
+  },
+  {
+    "slug": "teal-fault",
+    "title": "Teal Fault",
+    "row": "treatments",
+    "subject": "Teal Fault",
+    "master": false,
+    "note": "A clear meeting of teal and violet. The violet folds still repeat close to the opening."
+  },
+  {
+    "slug": "seed-136",
+    "title": "Seed 136",
+    "row": "sweep",
+    "subject": "Seed 136",
+    "master": false,
+    "note": "A turquoise passage cuts between two copper surfaces and pulls down along a nearly upright path."
+  },
+  {
+    "slug": "seed-168",
+    "title": "Seed 168",
+    "row": "sweep",
+    "subject": "Seed 168",
+    "master": false,
+    "note": "Pink and green make a broad, soft turn with little ornament at the centre."
+  }
+]

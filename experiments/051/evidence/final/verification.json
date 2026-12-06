@@ -1,0 +1,218 @@
+{
+  "archives": [
+    {
+      "anchor": "Vermilion Plume",
+      "renderer": "046",
+      "liveHash": "ceed77f03f6eac5703b1b9b5e91d6259ae4ae695f3b5307a97008f8e92d84788",
+      "archivedHash": "ceed77f03f6eac5703b1b9b5e91d6259ae4ae695f3b5307a97008f8e92d84788",
+      "matched": true
+    },
+    {
+      "anchor": "Vermilion Plume",
+      "renderer": "047 Hybrid",
+      "liveHash": "b8c1b45998517a8f8a0b6f43afd02c5db820c325e2af30f4f47377f1258cee32",
+      "archivedHash": "b8c1b45998517a8f8a0b6f43afd02c5db820c325e2af30f4f47377f1258cee32",
+      "matched": true
+    },
+    {
+      "anchor": "Vermilion Plume",
+      "renderer": "048 Native",
+      "liveHash": "20467d192ac0549dfa1b6ab522f596e2ee848d3e9c77568df1fd9ca22b0849b3",
+      "archivedHash": "20467d192ac0549dfa1b6ab522f596e2ee848d3e9c77568df1fd9ca22b0849b3",
+      "matched": true
+    },
+    {
+      "anchor": "Vermilion Plume",
+      "renderer": "048 Reprojected",
+      "liveHash": "adaede556d72b10540cef41893d5073455b6b991ef8f51786ed240e4d4828764",
+      "archivedHash": "adaede556d72b10540cef41893d5073455b6b991ef8f51786ed240e4d4828764",
+      "matched": true
+    },
+    {
+      "anchor": "Vermilion Plume",
+      "renderer": "049 Integrated",
+      "liveHash": "993a1715927a464f7a9dfecc6f1e734eedb67015ed165f8462a5d67991d4c8f3",
+      "archivedHash": "993a1715927a464f7a9dfecc6f1e734eedb67015ed165f8462a5d67991d4c8f3",
+      "matched": true
+    },
+    {
+      "anchor": "Vermilion Plume",
+      "renderer": "050 default",
+      "liveHash": "398459204ef3ed842c2044b625a991aa70a7977c66bb28b24ca13cebce5425a0",
+      "archivedHash": "398459204ef3ed842c2044b625a991aa70a7977c66bb28b24ca13cebce5425a0",
+      "matched": true
+    },
+    {
+      "anchor": "Teal Fault",
+      "renderer": "046",
+      "liveHash": "0b8723ac920a18ec78ef817858a09eb5944ca10f95c2fab1924233fc2961edb6",
+      "archivedHash": "0b8723ac920a18ec78ef817858a09eb5944ca10f95c2fab1924233fc2961edb6",
+      "matched": true
+    },
+    {
+      "anchor": "Teal Fault",
+      "renderer": "047 Hybrid",
+      "liveHash": "0ffe231bfb7e289bcca02ca4083364c7ec5ffb90fce127b8dfc97b17c241b938",
+      "archivedHash": "0ffe231bfb7e289bcca02ca4083364c7ec5ffb90fce127b8dfc97b17c241b938",
+      "matched": true
+    },
+    {
+      "anchor": "Teal Fault",
+      "renderer": "048 Native",
+      "liveHash": "1840b9b2606fc7646f4b674eee413ff1a04cd28e4d8826cca960cdd6ac5db422",
+      "archivedHash": "1840b9b2606fc7646f4b674eee413ff1a04cd28e4d8826cca960cdd6ac5db422",
+      "matched": true
+    },
+    {
+      "anchor": "Teal Fault",
+      "renderer": "048 Reprojected",
+      "liveHash": "fb4f71b7a3c1423144550984bd495d29bd4e5043badd86d8bd8ddea043a3b54b",
+      "archivedHash": "fb4f71b7a3c1423144550984bd495d29bd4e5043badd86d8bd8ddea043a3b54b",
+      "matched": true
+    },
+    {
+      "anchor": "Teal Fault",
+      "renderer": "049 Integrated",
+      "liveHash": "6d814f716905e9e39d95fe93787dc5630f5394ce0c7cb4d7f8f6df22e7cdc79f",
+      "archivedHash": "6d814f716905e9e39d95fe93787dc5630f5394ce0c7cb4d7f8f6df22e7cdc79f",
+      "matched": true
+    },
+    {
+      "anchor": "Teal Fault",
+      "renderer": "050 default",
+      "liveHash": "e360dbb6bb800ff943fc06c7ee3fdf904895951550d16cd69c2259138575c06c",
+      "archivedHash": "e360dbb6bb800ff943fc06c7ee3fdf904895951550d16cd69c2259138575c06c",
+      "matched": true
+    },
+    {
+      "anchor": "Orange Descent",
+      "renderer": "046",
+      "liveHash": "ccb6b63dab3f130f39d7b65e7845c8b3b08115290bbc698ca1a7e76fce02c485",
+      "archivedHash": "ccb6b63dab3f130f39d7b65e7845c8b3b08115290bbc698ca1a7e76fce02c485",
+      "matched": true
+    },
+    {
+      "anchor": "Orange Descent",
+      "renderer": "047 Hybrid",
+      "liveHash": "51157258f73b4003148bce5b559550fbda33095efe03a5bb9fa6ead1afedaff5",
+      "archivedHash": "51157258f73b4003148bce5b559550fbda33095efe03a5bb9fa6ead1afedaff5",
+      "matched": true
+    },
+    {
+      "anchor": "Orange Descent",
+      "renderer": "048 Native",
+      "liveHash": "580fcc8fa081744f81a23684973cd55508c52986ec7e19c5be8289e226d98e6d",
+      "archivedHash": "580fcc8fa081744f81a23684973cd55508c52986ec7e19c5be8289e226d98e6d",
+      "matched": true
+    },
+    {
+      "anchor": "Orange Descent",
+      "renderer": "048 Reprojected",
+      "liveHash": "d546c35536c44c178807993297af14ab3ae44085fdcd70934e113b679a1d3ad3",
+      "archivedHash": "d546c35536c44c178807993297af14ab3ae44085fdcd70934e113b679a1d3ad3",
+      "matched": true
+    },
+    {
+      "anchor": "Orange Descent",
+      "renderer": "049 Integrated",
+      "liveHash": "64e0c4cea5244933990744c85d54f74059211470d6a7d247bc89af8706a6c61e",
+      "archivedHash": "64e0c4cea5244933990744c85d54f74059211470d6a7d247bc89af8706a6c61e",
+      "matched": true
+    },
+    {
+      "anchor": "Orange Descent",
+      "renderer": "050 default",
+      "liveHash": "889ec3b5cc29e4574a7c2f2666054611bd216dffeecdfad09d0701b3b15ab90b",
+      "archivedHash": "889ec3b5cc29e4574a7c2f2666054611bd216dffeecdfad09d0701b3b15ab90b",
+      "matched": true
+    }
+  ],
+  "repeats": [
+    {
+      "study": "A · Fixed Void Spiral",
+      "sha256": "808f10b328b7cf2df56399aeb3272a673fbca20766dc30605e956a034196067e",
+      "openingRgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "tileMaxDifference": 0
+    },
+    {
+      "study": "B · Absorption Field",
+      "sha256": "08d6a16186cb682667db71e5afc7d458700b2a2027073f15d56eb0e5871e8afe",
+      "openingRgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "tileMaxDifference": 0
+    },
+    {
+      "study": "C · Harmonic Spiral",
+      "sha256": "e27784898f4903d0d664fc2c71d98106c6e5369e461b5ec16e4c719a4b1319c0",
+      "openingRgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "tileMaxDifference": 0
+    },
+    {
+      "study": "D · Perspective Collapse",
+      "sha256": "2673f0d42b7a9b7d9147e61748499c821da2debc9917c4b7710a53bd8c69f1d9",
+      "openingRgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "tileMaxDifference": 0
+    },
+    {
+      "study": "E · Integrated Spiral",
+      "sha256": "d08b849d94af644bc8e20bcfe83a02b50abfa83f25291071d0dc4cc353eab771",
+      "openingRgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "tileMaxDifference": 0
+    }
+  ],
+  "layouts": [
+    {
+      "width": 1440,
+      "height": 900,
+      "keyboard": true,
+      "violations": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "keyboard": true,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "keyboard": true,
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "browser": "159.0.8154.6",
+  "nothing": "All 5 studies end at an opaque black frame",
+  "previousReview": {
+    "matchingRecordsAndPngs": 338
+  },
+  "sweep": {
+    "seeds": 60,
+    "opaqueBlackCentres": 300,
+    "sameGeometryAcrossStudies": true
+  }
+}

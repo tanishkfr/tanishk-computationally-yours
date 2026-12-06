@@ -1,0 +1,50 @@
+[
+  {
+    "painting": "Vermilion Plume",
+    "columns": [
+      "048 Reprojected",
+      "C · Harmonic Spiral",
+      "E · Integrated Spiral",
+      "046",
+      "A · Fixed Void Spiral",
+      "050 default",
+      "048 Native",
+      "D · Perspective Collapse",
+      "049 Integrated",
+      "047 Hybrid",
+      "B · Absorption Field"
+    ]
+  },
+  {
+    "painting": "Teal Fault",
+    "columns": [
+      "A · Fixed Void Spiral",
+      "048 Native",
+      "B · Absorption Field",
+      "050 default",
+      "047 Hybrid",
+      "D · Perspective Collapse",
+      "049 Integrated",
+      "E · Integrated Spiral",
+      "C · Harmonic Spiral",
+      "046",
+      "048 Reprojected"
+    ]
+  },
+  {
+    "painting": "Orange Descent",
+    "columns": [
+      "050 default",
+      "E · Integrated Spiral",
+      "D · Perspective Collapse",
+      "048 Native",
+      "049 Integrated",
+      "C · Harmonic Spiral",
+      "046",
+      "B · Absorption Field",
+      "048 Reprojected",
+      "A · Fixed Void Spiral",
+      "047 Hybrid"
+    ]
+  }
+]

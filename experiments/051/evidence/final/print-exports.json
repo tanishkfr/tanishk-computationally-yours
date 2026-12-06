@@ -1,0 +1,309 @@
+[
+  {
+    "slug": "vermilion-plume",
+    "title": "Vermilion Plume",
+    "seed": 305572,
+    "artworkId": "e6e2cddbefa57cc79e465d12c3fea8fe206fa1dcd67343c594e65086fa5178ef",
+    "note": "Red folds narrow beside an unbroken cobalt bank. A thin magenta seam carries the eye around the last bend.",
+    "record": "records/vermilion-plume.json",
+    "preview": "finalists/vermilion-plume.jpg",
+    "master": {
+      "bytes": 20848734,
+      "sha256": "4a46309b4378c0be089944a1552f39efb76747d884f0c2b9894ef541f6662d0f",
+      "size": [
+        4961,
+        7016
+      ],
+      "ppi": 300,
+      "profile": "sRGB",
+      "opaque": true,
+      "seamMaxChannelDifference": 0,
+      "centre": [
+        2436,
+        3880
+      ],
+      "file": "a2/O_e6e2cddbefa5_seed-305572_t-0.52_4961x7016.png"
+    },
+    "crops": [
+      {
+        "title": "Opening and adjacent pigment",
+        "file": "details/vermilion-plume-1.png",
+        "box": [
+          2321,
+          3708,
+          2761,
+          4148
+        ],
+        "size": [
+          440,
+          440
+        ]
+      },
+      {
+        "title": "Middle fold",
+        "file": "details/vermilion-plume-2.png",
+        "box": [
+          2955,
+          3218,
+          3395,
+          3658
+        ],
+        "size": [
+          440,
+          440
+        ]
+      },
+      {
+        "title": "Outer surface",
+        "file": "details/vermilion-plume-3.png",
+        "box": [
+          3798,
+          5323,
+          4238,
+          5763
+        ],
+        "size": [
+          440,
+          440
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "orange-descent",
+    "title": "Orange Descent",
+    "seed": 968840,
+    "artworkId": "9ba5ef203a38276b06a559ab700c9bc76c59caf0c22b4c96e6ea2d449f70c9a9",
+    "note": "Copper and cobalt meet the opening directly. The large warm surface stays legible through the turn into gold.",
+    "record": "records/orange-descent.json",
+    "preview": "finalists/orange-descent.jpg",
+    "master": {
+      "bytes": 22867352,
+      "sha256": "0dcaea7c83bdb6d7d2f0426cd13cd4ef258e8d926992896d6ade19e697fb96be",
+      "size": [
+        4961,
+        7016
+      ],
+      "ppi": 300,
+      "profile": "sRGB",
+      "opaque": true,
+      "seamMaxChannelDifference": 0,
+      "centre": [
+        2487,
+        3864
+      ],
+      "file": "a2/O_9ba5ef203a38_seed-968840_t-0.52_4961x7016.png"
+    },
+    "crops": [
+      {
+        "title": "Opening and adjacent pigment",
+        "file": "details/orange-descent-1.png",
+        "box": [
+          2372,
+          3692,
+          2812,
+          4132
+        ],
+        "size": [
+          440,
+          440
+        ]
+      },
+      {
+        "title": "Middle fold",
+        "file": "details/orange-descent-2.png",
+        "box": [
+          2707,
+          3639,
+          3147,
+          4079
+        ],
+        "size": [
+          440,
+          440
+        ]
+      },
+      {
+        "title": "Outer surface",
+        "file": "details/orange-descent-3.png",
+        "box": [
+          1368,
+          5393,
+          1808,
+          5833
+        ],
+        "size": [
+          440,
+          440
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "seed-162",
+    "title": "Seed 162",
+    "seed": 162,
+    "artworkId": "15311e1cdada835c0b15cad3b9638163a43bd261abf5817943087f152dc3e25e",
+    "note": "The long blue-green descent depends on close values, with a quieter opening than the bright historical anchors.",
+    "record": "records/seed-162.json",
+    "preview": "finalists/seed-162.jpg",
+    "master": {
+      "bytes": 19340865,
+      "sha256": "8183fa046bde26885b0c41e1bf4573e302aa110f5af3e5b5bcc1c79fc3cb6dc9",
+      "size": [
+        4961,
+        7016
+      ],
+      "ppi": 300,
+      "profile": "sRGB",
+      "opaque": true,
+      "seamMaxChannelDifference": 0,
+      "centre": [
+        2481,
+        3874
+      ],
+      "file": "a2/O_15311e1cdada_seed-162_t-0.52_4961x7016.png"
+    },
+    "crops": [
+      {
+        "title": "Opening and adjacent pigment",
+        "file": "details/seed-162-1.png",
+        "box": [
+          2366,
+          3702,
+          2806,
+          4142
+        ],
+        "size": [
+          440,
+          440
+        ]
+      },
+      {
+        "title": "Middle fold",
+        "file": "details/seed-162-2.png",
+        "box": [
+          3005,
+          4411,
+          3445,
+          4851
+        ],
+        "size": [
+          440,
+          440
+        ]
+      },
+      {
+        "title": "Outer surface",
+        "file": "details/seed-162-3.png",
+        "box": [
+          971,
+          1464,
+          1411,
+          1904
+        ],
+        "size": [
+          440,
+          440
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "moment-39236",
+    "title": "Moment 39236",
+    "seed": 39236,
+    "artworkId": "ce1f1a28fb2c25fc399e85ace57a6c83c66c1708e147429775f5de82a3cf428c",
+    "note": "One angular gold bank arrives beneath a wide blue field. Its spare upper half gives the material room to move.",
+    "record": "records/moment-39236.json",
+    "preview": "finalists/moment-39236.jpg",
+    "master": {
+      "bytes": 21188058,
+      "sha256": "0f161869127f1406448b7284f90ac7007472edb05ececdab74e0f170025021da",
+      "size": [
+        4961,
+        7016
+      ],
+      "ppi": 300,
+      "profile": "sRGB",
+      "opaque": true,
+      "seamMaxChannelDifference": 0,
+      "centre": [
+        2526,
+        3903
+      ],
+      "file": "a2/O_ce1f1a28fb2c_seed-39236_t-0.52_4961x7016.png"
+    },
+    "crops": [
+      {
+        "title": "Opening and adjacent pigment",
+        "file": "details/moment-39236-1.png",
+        "box": [
+          2411,
+          3731,
+          2851,
+          4171
+        ],
+        "size": [
+          440,
+          440
+        ]
+      },
+      {
+        "title": "Middle fold",
+        "file": "details/moment-39236-2.png",
+        "box": [
+          2806,
+          4621,
+          3246,
+          5061
+        ],
+        "size": [
+          440,
+          440
+        ]
+      },
+      {
+        "title": "Outer surface",
+        "file": "details/moment-39236-3.png",
+        "box": [
+          2260,
+          622,
+          2700,
+          1062
+        ],
+        "size": [
+          440,
+          440
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "teal-fault",
+    "title": "Teal Fault",
+    "seed": 19,
+    "artworkId": "da0e203a01cd9b7a007db6b758ffc3834926869573a2bdc62d33cc9927a23416",
+    "note": "A clear meeting of teal and violet. The violet folds still repeat close to the opening.",
+    "record": "records/teal-fault.json",
+    "preview": "finalists/teal-fault.jpg"
+  },
+  {
+    "slug": "seed-136",
+    "title": "Seed 136",
+    "seed": 136,
+    "artworkId": "19bc6bbfd77eab559bfa201c52721819c47ab7bbc323e625bcb1aaee99ee096c",
+    "note": "A turquoise passage cuts between two copper surfaces and pulls down along a nearly upright path.",
+    "record": "records/seed-136.json",
+    "preview": "finalists/seed-136.jpg"
+  },
+  {
+    "slug": "seed-168",
+    "title": "Seed 168",
+    "seed": 168,
+    "artworkId": "0882f8ebafab453594159bb12528bc10f1d23d4fee92ea844c795850e24c4597",
+    "note": "Pink and green make a broad, soft turn with little ornament at the centre.",
+    "record": "records/seed-168.json",
+    "preview": "finalists/seed-168.jpg"
+  }
+]
