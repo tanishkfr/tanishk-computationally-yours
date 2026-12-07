@@ -1,0 +1,85 @@
+{
+  "chromium": "159.0.8154.6",
+  "checks": [
+    {
+      "slug": "seed-156",
+      "title": "Seed 156",
+      "rendererVersion": "059-pull-v1",
+      "artworkId": "a72aa3e9618b6279f21be39f34b673e00708899dbecf8fa3c9900d7ea8ca5722",
+      "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+      "opening": [
+        22.4,
+        1.06
+      ],
+      "patches": {
+        "whole": "41f38c02f0eae7f57545bff21cd028a319f11526d08ed00eb144b4e0734ccd8c",
+        "horizon": "8310f70b919c6c0591c872822379e534f79f093c5c6686395d33481a0a475c97",
+        "lip": "ad280b612332375417ed0068ea3c408181189e83ffdbc5b91aed87eba303c835",
+        "middle": "97455378da1e6ab62eaaf76219552b35e7e6b92d219cc392ebd3cd54a3af6e8b"
+      },
+      "matchedArchivedProofTile0": true,
+      "matchedArchivedProofHorizon": true,
+      "matchedArchivedCombined": true
+    },
+    {
+      "slug": "seed-216",
+      "title": "Seed 216",
+      "rendererVersion": "059-pull-v1",
+      "artworkId": "a22392297014312e0e8f57167294d0fea6db4c34c72be2f7379a9df93bb18635",
+      "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+      "opening": [
+        22.4,
+        1.06
+      ],
+      "patches": {
+        "whole": "263cf245d24ec332d8fa1d1b00cda36e1c4e967274eff2ff6fc3fb22efe49469",
+        "horizon": "8dba892fa5539d45e630a0e741d42bdb5a9b6c4eb8bc392f4eadf5670d7e6ac9",
+        "lip": "115b7b17a000aeacb92de50505826946156ab1988256416f33e523f96aaadb30",
+        "middle": "654c7ad4f125b2dfefca005f64166da3faebead8b5fc49e8df805affc7626e74"
+      },
+      "matchedArchivedProofTile0": true,
+      "matchedArchivedProofHorizon": true,
+      "matchedArchivedCombined": true
+    },
+    {
+      "slug": "seed-150",
+      "title": "Seed 150",
+      "rendererVersion": "059-pull-v1",
+      "artworkId": "1a74c97c0afa6d1f3e4368b41c7412c6a0e4f1a2e88659fe50264fe1562139b1",
+      "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+      "opening": [
+        22.4,
+        1.06
+      ],
+      "patches": {
+        "whole": "4fe6f5e118c11ffb3022b61d359b4fd673400a88929d88824261f78636d1268d",
+        "horizon": "e11780dd70dd7f76b65cad51c16c123bc53b0a4a630344be4ffc13cf6f32008d",
+        "lip": "8a08c235807c3780a642555d9edbe97d63ac4258b2c807b40f2d72020602de14",
+        "middle": "75ef57029d1e64e17f3241ebda3bf2d84fe55ec91a57a78601fb1a64e4b0684d"
+      },
+      "matchedArchivedProofTile0": true,
+      "matchedArchivedProofHorizon": true,
+      "matchedArchivedCombined": true
+    },
+    {
+      "slug": "seed-194",
+      "title": "Seed 194",
+      "rendererVersion": "059-pull-v1",
+      "artworkId": "f3f1fed2515e3bff609eea1f9301d3fa9901c6d3c8af3af54d0ec2c0ac509022",
+      "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+      "opening": [
+        22.4,
+        1.06
+      ],
+      "patches": {
+        "whole": "95dc7020d82c7c821aeb673575f22a67593b39a6678e22dd121d89d5a29ba164",
+        "horizon": "96380dd1655cf35324ae104d95e5f194549889e821b9c34bd3d69f34ecaa6f9a",
+        "lip": "ac3b10f4c52e3497d2dc19beceef3264dd6e42d9108966529122eb1055ea023a",
+        "middle": "574925956df40e4c8f6c884c527db6eb805a1dccd6b789b1bbbd685ed1c268c9"
+      },
+      "matchedArchivedProofTile0": true,
+      "matchedArchivedProofHorizon": true,
+      "matchedArchivedCombined": true
+    }
+  ]
+}

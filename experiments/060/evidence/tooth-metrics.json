@@ -1,0 +1,523 @@
+{
+  "chromium": "159.0.8154.6",
+  "metrics": [
+    {
+      "slug": "seed-156",
+      "title": "Seed 156",
+      "versions": {
+        "059-pull-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.0839,
+            "meanSat": 0.4541,
+            "gradPerMm": 0.03,
+            "freqCyclesPerMm": 0.1683
+          },
+          "1.5-3r": {
+            "meanLuma": 0.1666,
+            "meanSat": 0.6214,
+            "gradPerMm": 0.023,
+            "freqCyclesPerMm": 0.0504
+          },
+          "3-8r": {
+            "meanLuma": 0.3214,
+            "meanSat": 0.7744,
+            "gradPerMm": 0.0179,
+            "freqCyclesPerMm": 0.02
+          },
+          ">8r": {
+            "meanLuma": 0.3577,
+            "meanSat": 0.7595,
+            "gradPerMm": 0.0133,
+            "freqCyclesPerMm": 0.0168
+          },
+          "lumaRatio": 0.235,
+          "freqRatio": 10.018,
+          "warm1_3r": {
+            "count": 19836,
+            "meanHueDeg": 34.04,
+            "meanChroma": 0.1325,
+            "meanLuma": 0.203
+          },
+          "inner1_2r": {
+            "minLuma255": 3.21,
+            "p5Luma255": 8.99,
+            "meanLuma255": 29.73
+          },
+          "outerToothPortraitStd9": 0.01372,
+          "outerToothA2Std9": 0.00206
+        },
+        "060-tooth-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.0839,
+            "meanSat": 0.454,
+            "gradPerMm": 0.03,
+            "freqCyclesPerMm": 0.1683
+          },
+          "1.5-3r": {
+            "meanLuma": 0.1666,
+            "meanSat": 0.6213,
+            "gradPerMm": 0.023,
+            "freqCyclesPerMm": 0.0505
+          },
+          "3-8r": {
+            "meanLuma": 0.3213,
+            "meanSat": 0.7742,
+            "gradPerMm": 0.0181,
+            "freqCyclesPerMm": 0.0202
+          },
+          ">8r": {
+            "meanLuma": 0.3579,
+            "meanSat": 0.7591,
+            "gradPerMm": 0.0138,
+            "freqCyclesPerMm": 0.0174
+          },
+          "lumaRatio": 0.234,
+          "freqRatio": 9.672,
+          "warm1_3r": {
+            "count": 19836,
+            "meanHueDeg": 34.04,
+            "meanChroma": 0.1325,
+            "meanLuma": 0.203
+          },
+          "inner1_2r": {
+            "minLuma255": 3.21,
+            "p5Luma255": 8.99,
+            "meanLuma255": 29.72
+          },
+          "outerToothPortraitStd9": 0.01417,
+          "outerToothA2Std9": 0.00442
+        }
+      }
+    },
+    {
+      "slug": "seed-216",
+      "title": "Seed 216",
+      "versions": {
+        "059-pull-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.1306,
+            "meanSat": 0.3787,
+            "gradPerMm": 0.0414,
+            "freqCyclesPerMm": 0.1516
+          },
+          "1.5-3r": {
+            "meanLuma": 0.2849,
+            "meanSat": 0.5034,
+            "gradPerMm": 0.0459,
+            "freqCyclesPerMm": 0.1004
+          },
+          "3-8r": {
+            "meanLuma": 0.5777,
+            "meanSat": 0.6511,
+            "gradPerMm": 0.0367,
+            "freqCyclesPerMm": 0.0438
+          },
+          ">8r": {
+            "meanLuma": 0.788,
+            "meanSat": 0.6329,
+            "gradPerMm": 0.0264,
+            "freqCyclesPerMm": 0.0474
+          },
+          "lumaRatio": 0.166,
+          "freqRatio": 3.198,
+          "warm1_3r": {
+            "count": 35857,
+            "meanHueDeg": 46.61,
+            "meanChroma": 0.165,
+            "meanLuma": 0.2795
+          },
+          "inner1_2r": {
+            "minLuma255": 8.07,
+            "p5Luma255": 17.06,
+            "meanLuma255": 46.74
+          },
+          "outerToothPortraitStd9": 0.02334,
+          "outerToothA2Std9": 0.00807
+        },
+        "060-tooth-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.1306,
+            "meanSat": 0.3787,
+            "gradPerMm": 0.0414,
+            "freqCyclesPerMm": 0.1516
+          },
+          "1.5-3r": {
+            "meanLuma": 0.2849,
+            "meanSat": 0.5034,
+            "gradPerMm": 0.0459,
+            "freqCyclesPerMm": 0.1005
+          },
+          "3-8r": {
+            "meanLuma": 0.5775,
+            "meanSat": 0.651,
+            "gradPerMm": 0.0372,
+            "freqCyclesPerMm": 0.0442
+          },
+          ">8r": {
+            "meanLuma": 0.7864,
+            "meanSat": 0.6334,
+            "gradPerMm": 0.0272,
+            "freqCyclesPerMm": 0.0488
+          },
+          "lumaRatio": 0.166,
+          "freqRatio": 3.107,
+          "warm1_3r": {
+            "count": 35860,
+            "meanHueDeg": 46.61,
+            "meanChroma": 0.1649,
+            "meanLuma": 0.2795
+          },
+          "inner1_2r": {
+            "minLuma255": 8.07,
+            "p5Luma255": 17.06,
+            "meanLuma255": 46.74
+          },
+          "outerToothPortraitStd9": 0.02417,
+          "outerToothA2Std9": 0.01873
+        }
+      }
+    },
+    {
+      "slug": "seed-150",
+      "title": "Seed 150",
+      "versions": {
+        "059-pull-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.119,
+            "meanSat": 0.4298,
+            "gradPerMm": 0.038,
+            "freqCyclesPerMm": 0.1686
+          },
+          "1.5-3r": {
+            "meanLuma": 0.2184,
+            "meanSat": 0.5712,
+            "gradPerMm": 0.0383,
+            "freqCyclesPerMm": 0.0787
+          },
+          "3-8r": {
+            "meanLuma": 0.3614,
+            "meanSat": 0.7461,
+            "gradPerMm": 0.0243,
+            "freqCyclesPerMm": 0.0377
+          },
+          ">8r": {
+            "meanLuma": 0.3333,
+            "meanSat": 0.7928,
+            "gradPerMm": 0.0131,
+            "freqCyclesPerMm": 0.021
+          },
+          "lumaRatio": 0.357,
+          "freqRatio": 8.029,
+          "warm1_3r": {
+            "count": 2672,
+            "meanHueDeg": 54.59,
+            "meanChroma": 0.1189,
+            "meanLuma": 0.4001
+          },
+          "inner1_2r": {
+            "minLuma255": 4.86,
+            "p5Luma255": 14.58,
+            "meanLuma255": 40.69
+          },
+          "outerToothPortraitStd9": 0.01206,
+          "outerToothA2Std9": 0.0065
+        },
+        "060-tooth-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.119,
+            "meanSat": 0.4297,
+            "gradPerMm": 0.038,
+            "freqCyclesPerMm": 0.1685
+          },
+          "1.5-3r": {
+            "meanLuma": 0.2184,
+            "meanSat": 0.5712,
+            "gradPerMm": 0.0383,
+            "freqCyclesPerMm": 0.0788
+          },
+          "3-8r": {
+            "meanLuma": 0.3615,
+            "meanSat": 0.7462,
+            "gradPerMm": 0.0247,
+            "freqCyclesPerMm": 0.0381
+          },
+          ">8r": {
+            "meanLuma": 0.3335,
+            "meanSat": 0.7919,
+            "gradPerMm": 0.0136,
+            "freqCyclesPerMm": 0.0221
+          },
+          "lumaRatio": 0.357,
+          "freqRatio": 7.624,
+          "warm1_3r": {
+            "count": 2674,
+            "meanHueDeg": 54.39,
+            "meanChroma": 0.1197,
+            "meanLuma": 0.4006
+          },
+          "inner1_2r": {
+            "minLuma255": 4.86,
+            "p5Luma255": 14.58,
+            "meanLuma255": 40.7
+          },
+          "outerToothPortraitStd9": 0.01264,
+          "outerToothA2Std9": 0.01142
+        }
+      }
+    },
+    {
+      "slug": "seed-194",
+      "title": "Seed 194",
+      "versions": {
+        "059-pull-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.0877,
+            "meanSat": 0.5987,
+            "gradPerMm": 0.031,
+            "freqCyclesPerMm": 0.1636
+          },
+          "1.5-3r": {
+            "meanLuma": 0.1628,
+            "meanSat": 0.6803,
+            "gradPerMm": 0.026,
+            "freqCyclesPerMm": 0.0647
+          },
+          "3-8r": {
+            "meanLuma": 0.301,
+            "meanSat": 0.7608,
+            "gradPerMm": 0.02,
+            "freqCyclesPerMm": 0.0328
+          },
+          ">8r": {
+            "meanLuma": 0.3523,
+            "meanSat": 0.7964,
+            "gradPerMm": 0.0135,
+            "freqCyclesPerMm": 0.0203
+          },
+          "lumaRatio": 0.249,
+          "freqRatio": 8.059,
+          "warm1_3r": null,
+          "inner1_2r": {
+            "minLuma255": 3.93,
+            "p5Luma255": 8.94,
+            "meanLuma255": 29.98
+          },
+          "outerToothPortraitStd9": 0.0128,
+          "outerToothA2Std9": 0.00758
+        },
+        "060-tooth-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.0877,
+            "meanSat": 0.5987,
+            "gradPerMm": 0.031,
+            "freqCyclesPerMm": 0.1636
+          },
+          "1.5-3r": {
+            "meanLuma": 0.1627,
+            "meanSat": 0.6803,
+            "gradPerMm": 0.0261,
+            "freqCyclesPerMm": 0.0649
+          },
+          "3-8r": {
+            "meanLuma": 0.3007,
+            "meanSat": 0.7607,
+            "gradPerMm": 0.0204,
+            "freqCyclesPerMm": 0.0334
+          },
+          ">8r": {
+            "meanLuma": 0.3518,
+            "meanSat": 0.7963,
+            "gradPerMm": 0.0142,
+            "freqCyclesPerMm": 0.0214
+          },
+          "lumaRatio": 0.249,
+          "freqRatio": 7.645,
+          "warm1_3r": null,
+          "inner1_2r": {
+            "minLuma255": 3.93,
+            "p5Luma255": 8.94,
+            "meanLuma255": 29.97
+          },
+          "outerToothPortraitStd9": 0.01354,
+          "outerToothA2Std9": 0.01542
+        }
+      }
+    },
+    {
+      "slug": "seed-159",
+      "title": "Seed 159",
+      "versions": {
+        "059-pull-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.076,
+            "meanSat": 0.5743,
+            "gradPerMm": 0.0294,
+            "freqCyclesPerMm": 0.1797
+          },
+          "1.5-3r": {
+            "meanLuma": 0.1951,
+            "meanSat": 0.6293,
+            "gradPerMm": 0.0324,
+            "freqCyclesPerMm": 0.0982
+          },
+          "3-8r": {
+            "meanLuma": 0.3587,
+            "meanSat": 0.7305,
+            "gradPerMm": 0.0265,
+            "freqCyclesPerMm": 0.0427
+          },
+          ">8r": {
+            "meanLuma": 0.4417,
+            "meanSat": 0.7226,
+            "gradPerMm": 0.0199,
+            "freqCyclesPerMm": 0.0357
+          },
+          "lumaRatio": 0.172,
+          "freqRatio": 5.034,
+          "warm1_3r": {
+            "count": 22946,
+            "meanHueDeg": 14.06,
+            "meanChroma": 0.1672,
+            "meanLuma": 0.1829
+          },
+          "inner1_2r": {
+            "minLuma255": 3.71,
+            "p5Luma255": 8.77,
+            "meanLuma255": 29.95
+          },
+          "outerToothPortraitStd9": 0.01777,
+          "outerToothA2Std9": 0.00871
+        },
+        "060-tooth-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.076,
+            "meanSat": 0.5743,
+            "gradPerMm": 0.0294,
+            "freqCyclesPerMm": 0.1797
+          },
+          "1.5-3r": {
+            "meanLuma": 0.1951,
+            "meanSat": 0.6292,
+            "gradPerMm": 0.0324,
+            "freqCyclesPerMm": 0.0983
+          },
+          "3-8r": {
+            "meanLuma": 0.3589,
+            "meanSat": 0.7301,
+            "gradPerMm": 0.0269,
+            "freqCyclesPerMm": 0.043
+          },
+          ">8r": {
+            "meanLuma": 0.4416,
+            "meanSat": 0.722,
+            "gradPerMm": 0.0208,
+            "freqCyclesPerMm": 0.0373
+          },
+          "lumaRatio": 0.172,
+          "freqRatio": 4.818,
+          "warm1_3r": {
+            "count": 22929,
+            "meanHueDeg": 14.07,
+            "meanChroma": 0.1671,
+            "meanLuma": 0.1829
+          },
+          "inner1_2r": {
+            "minLuma255": 3.71,
+            "p5Luma255": 8.73,
+            "meanLuma255": 29.94
+          },
+          "outerToothPortraitStd9": 0.01856,
+          "outerToothA2Std9": 0.01407
+        }
+      }
+    },
+    {
+      "slug": "seed-172",
+      "title": "Seed 172",
+      "versions": {
+        "059-pull-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.1113,
+            "meanSat": 0.442,
+            "gradPerMm": 0.0346,
+            "freqCyclesPerMm": 0.1503
+          },
+          "1.5-3r": {
+            "meanLuma": 0.201,
+            "meanSat": 0.5563,
+            "gradPerMm": 0.0297,
+            "freqCyclesPerMm": 0.0828
+          },
+          "3-8r": {
+            "meanLuma": 0.3534,
+            "meanSat": 0.7104,
+            "gradPerMm": 0.023,
+            "freqCyclesPerMm": 0.0395
+          },
+          ">8r": {
+            "meanLuma": 0.4627,
+            "meanSat": 0.7445,
+            "gradPerMm": 0.0183,
+            "freqCyclesPerMm": 0.0471
+          },
+          "lumaRatio": 0.241,
+          "freqRatio": 3.191,
+          "warm1_3r": {
+            "count": 1684,
+            "meanHueDeg": 49.43,
+            "meanChroma": 0.1136,
+            "meanLuma": 0.3487
+          },
+          "inner1_2r": {
+            "minLuma255": 6.57,
+            "p5Luma255": 13.66,
+            "meanLuma255": 38.1
+          },
+          "outerToothPortraitStd9": 0.01697,
+          "outerToothA2Std9": 0.00548
+        },
+        "060-tooth-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.1113,
+            "meanSat": 0.442,
+            "gradPerMm": 0.0346,
+            "freqCyclesPerMm": 0.1502
+          },
+          "1.5-3r": {
+            "meanLuma": 0.201,
+            "meanSat": 0.5562,
+            "gradPerMm": 0.0297,
+            "freqCyclesPerMm": 0.0829
+          },
+          "3-8r": {
+            "meanLuma": 0.3533,
+            "meanSat": 0.7103,
+            "gradPerMm": 0.0233,
+            "freqCyclesPerMm": 0.04
+          },
+          ">8r": {
+            "meanLuma": 0.4619,
+            "meanSat": 0.7443,
+            "gradPerMm": 0.0195,
+            "freqCyclesPerMm": 0.0505
+          },
+          "lumaRatio": 0.241,
+          "freqRatio": 2.974,
+          "warm1_3r": {
+            "count": 1682,
+            "meanHueDeg": 49.38,
+            "meanChroma": 0.1136,
+            "meanLuma": 0.3486
+          },
+          "inner1_2r": {
+            "minLuma255": 6.57,
+            "p5Luma255": 13.66,
+            "meanLuma255": 38.1
+          },
+          "outerToothPortraitStd9": 0.01813,
+          "outerToothA2Std9": 0.01223
+        }
+      }
+    }
+  ]
+}
