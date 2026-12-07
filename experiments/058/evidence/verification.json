@@ -1,0 +1,17 @@
+{
+  "chromium": "159.0.8154.6",
+  "independentReplay": [
+    {
+      "slug": "seed-156",
+      "rendererVersion": "058-consumption-v1",
+      "samplesMatched": 15
+    },
+    {
+      "slug": "seed-159",
+      "rendererVersion": "058-consumption-large-v1",
+      "samplesMatched": 15
+    }
+  ],
+  "inventoryCheckedWorks": 60,
+  "a2ProofsVerified": 8
+}

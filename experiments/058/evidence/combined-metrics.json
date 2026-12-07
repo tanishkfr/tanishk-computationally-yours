@@ -1,0 +1,509 @@
+{
+  "chromium": "159.0.8154.6",
+  "metrics": [
+    {
+      "slug": "seed-156",
+      "title": "Seed 156",
+      "versions": {
+        "057-exhibition-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.2176,
+            "meanSat": 0.7435,
+            "gradPerMm": 0.0192,
+            "freqCyclesPerMm": 0.0782
+          },
+          "1.5-3r": {
+            "meanLuma": 0.2822,
+            "meanSat": 0.786,
+            "gradPerMm": 0.0207,
+            "freqCyclesPerMm": 0.0311
+          },
+          "3-8r": {
+            "meanLuma": 0.3391,
+            "meanSat": 0.8142,
+            "gradPerMm": 0.0172,
+            "freqCyclesPerMm": 0.0196
+          },
+          ">8r": {
+            "meanLuma": 0.324,
+            "meanSat": 0.7926,
+            "gradPerMm": 0.0153,
+            "freqCyclesPerMm": 0.0225
+          }
+        },
+        "058-consumption-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.1781,
+            "meanSat": 0.5969,
+            "gradPerMm": 0.0125,
+            "freqCyclesPerMm": 0.0968
+          },
+          "1.5-3r": {
+            "meanLuma": 0.2239,
+            "meanSat": 0.6728,
+            "gradPerMm": 0.0146,
+            "freqCyclesPerMm": 0.032
+          },
+          "3-8r": {
+            "meanLuma": 0.2891,
+            "meanSat": 0.7804,
+            "gradPerMm": 0.0146,
+            "freqCyclesPerMm": 0.019
+          },
+          ">8r": {
+            "meanLuma": 0.2806,
+            "meanSat": 0.7764,
+            "gradPerMm": 0.0149,
+            "freqCyclesPerMm": 0.0197
+          }
+        },
+        "058-consumption-large-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.1896,
+            "meanSat": 0.5907,
+            "gradPerMm": 0.0121,
+            "freqCyclesPerMm": 0.0656
+          },
+          "1.5-3r": {
+            "meanLuma": 0.2341,
+            "meanSat": 0.7024,
+            "gradPerMm": 0.0147,
+            "freqCyclesPerMm": 0.0268
+          },
+          "3-8r": {
+            "meanLuma": 0.2925,
+            "meanSat": 0.7875,
+            "gradPerMm": 0.0145,
+            "freqCyclesPerMm": 0.0184
+          },
+          ">8r": {
+            "meanLuma": 0.2768,
+            "meanSat": 0.7719,
+            "gradPerMm": 0.0151,
+            "freqCyclesPerMm": 0.0202
+          }
+        }
+      }
+    },
+    {
+      "slug": "seed-172",
+      "title": "Seed 172",
+      "versions": {
+        "057-exhibition-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.3706,
+            "meanSat": 0.7323,
+            "gradPerMm": 0.029,
+            "freqCyclesPerMm": 0.0656
+          },
+          "1.5-3r": {
+            "meanLuma": 0.3795,
+            "meanSat": 0.7257,
+            "gradPerMm": 0.0293,
+            "freqCyclesPerMm": 0.0523
+          },
+          "3-8r": {
+            "meanLuma": 0.4115,
+            "meanSat": 0.7463,
+            "gradPerMm": 0.0242,
+            "freqCyclesPerMm": 0.0511
+          },
+          ">8r": {
+            "meanLuma": 0.407,
+            "meanSat": 0.7786,
+            "gradPerMm": 0.0212,
+            "freqCyclesPerMm": 0.0547
+          }
+        },
+        "058-consumption-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.2549,
+            "meanSat": 0.5291,
+            "gradPerMm": 0.0187,
+            "freqCyclesPerMm": 0.06
+          },
+          "1.5-3r": {
+            "meanLuma": 0.2681,
+            "meanSat": 0.5606,
+            "gradPerMm": 0.018,
+            "freqCyclesPerMm": 0.05
+          },
+          "3-8r": {
+            "meanLuma": 0.33,
+            "meanSat": 0.6641,
+            "gradPerMm": 0.0215,
+            "freqCyclesPerMm": 0.0573
+          },
+          ">8r": {
+            "meanLuma": 0.3717,
+            "meanSat": 0.7611,
+            "gradPerMm": 0.0212,
+            "freqCyclesPerMm": 0.0451
+          }
+        },
+        "058-consumption-large-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.2537,
+            "meanSat": 0.5102,
+            "gradPerMm": 0.0169,
+            "freqCyclesPerMm": 0.0571
+          },
+          "1.5-3r": {
+            "meanLuma": 0.268,
+            "meanSat": 0.5701,
+            "gradPerMm": 0.0181,
+            "freqCyclesPerMm": 0.055
+          },
+          "3-8r": {
+            "meanLuma": 0.3263,
+            "meanSat": 0.6966,
+            "gradPerMm": 0.0205,
+            "freqCyclesPerMm": 0.0469
+          },
+          ">8r": {
+            "meanLuma": 0.3848,
+            "meanSat": 0.7657,
+            "gradPerMm": 0.0216,
+            "freqCyclesPerMm": 0.0493
+          }
+        }
+      }
+    },
+    {
+      "slug": "seed-159",
+      "title": "Seed 159",
+      "versions": {
+        "057-exhibition-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.177,
+            "meanSat": 0.8319,
+            "gradPerMm": 0.0151,
+            "freqCyclesPerMm": 0.1112
+          },
+          "1.5-3r": {
+            "meanLuma": 0.2996,
+            "meanSat": 0.81,
+            "gradPerMm": 0.0272,
+            "freqCyclesPerMm": 0.052
+          },
+          "3-8r": {
+            "meanLuma": 0.3888,
+            "meanSat": 0.7646,
+            "gradPerMm": 0.0255,
+            "freqCyclesPerMm": 0.0422
+          },
+          ">8r": {
+            "meanLuma": 0.395,
+            "meanSat": 0.7548,
+            "gradPerMm": 0.0223,
+            "freqCyclesPerMm": 0.0404
+          }
+        },
+        "058-consumption-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.1521,
+            "meanSat": 0.7124,
+            "gradPerMm": 0.0104,
+            "freqCyclesPerMm": 0.1347
+          },
+          "1.5-3r": {
+            "meanLuma": 0.2454,
+            "meanSat": 0.7075,
+            "gradPerMm": 0.0185,
+            "freqCyclesPerMm": 0.0464
+          },
+          "3-8r": {
+            "meanLuma": 0.325,
+            "meanSat": 0.7276,
+            "gradPerMm": 0.021,
+            "freqCyclesPerMm": 0.0447
+          },
+          ">8r": {
+            "meanLuma": 0.3564,
+            "meanSat": 0.7529,
+            "gradPerMm": 0.0223,
+            "freqCyclesPerMm": 0.0516
+          }
+        },
+        "058-consumption-large-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.1688,
+            "meanSat": 0.6998,
+            "gradPerMm": 0.0133,
+            "freqCyclesPerMm": 0.1076
+          },
+          "1.5-3r": {
+            "meanLuma": 0.2611,
+            "meanSat": 0.7073,
+            "gradPerMm": 0.0193,
+            "freqCyclesPerMm": 0.0568
+          },
+          "3-8r": {
+            "meanLuma": 0.3265,
+            "meanSat": 0.7405,
+            "gradPerMm": 0.0208,
+            "freqCyclesPerMm": 0.0437
+          },
+          ">8r": {
+            "meanLuma": 0.3638,
+            "meanSat": 0.7506,
+            "gradPerMm": 0.0226,
+            "freqCyclesPerMm": 0.0534
+          }
+        }
+      }
+    },
+    {
+      "slug": "seed-122",
+      "title": "Seed 122",
+      "versions": {
+        "057-exhibition-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.3873,
+            "meanSat": 0.7293,
+            "gradPerMm": 0.0461,
+            "freqCyclesPerMm": 0.0644
+          },
+          "1.5-3r": {
+            "meanLuma": 0.4725,
+            "meanSat": 0.7474,
+            "gradPerMm": 0.048,
+            "freqCyclesPerMm": 0.0665
+          },
+          "3-8r": {
+            "meanLuma": 0.5088,
+            "meanSat": 0.8138,
+            "gradPerMm": 0.0391,
+            "freqCyclesPerMm": 0.0767
+          },
+          ">8r": {
+            "meanLuma": 0.5413,
+            "meanSat": 0.7624,
+            "gradPerMm": 0.0329,
+            "freqCyclesPerMm": 0.0612
+          }
+        },
+        "058-consumption-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.2811,
+            "meanSat": 0.5889,
+            "gradPerMm": 0.029,
+            "freqCyclesPerMm": 0.0773
+          },
+          "1.5-3r": {
+            "meanLuma": 0.3581,
+            "meanSat": 0.6242,
+            "gradPerMm": 0.0331,
+            "freqCyclesPerMm": 0.0757
+          },
+          "3-8r": {
+            "meanLuma": 0.43,
+            "meanSat": 0.775,
+            "gradPerMm": 0.0331,
+            "freqCyclesPerMm": 0.0756
+          },
+          ">8r": {
+            "meanLuma": 0.4856,
+            "meanSat": 0.7696,
+            "gradPerMm": 0.0318,
+            "freqCyclesPerMm": 0.0551
+          }
+        },
+        "058-consumption-large-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.29,
+            "meanSat": 0.5792,
+            "gradPerMm": 0.0338,
+            "freqCyclesPerMm": 0.0875
+          },
+          "1.5-3r": {
+            "meanLuma": 0.3788,
+            "meanSat": 0.6507,
+            "gradPerMm": 0.0345,
+            "freqCyclesPerMm": 0.0813
+          },
+          "3-8r": {
+            "meanLuma": 0.4375,
+            "meanSat": 0.7853,
+            "gradPerMm": 0.0315,
+            "freqCyclesPerMm": 0.0653
+          },
+          ">8r": {
+            "meanLuma": 0.4928,
+            "meanSat": 0.764,
+            "gradPerMm": 0.0322,
+            "freqCyclesPerMm": 0.0551
+          }
+        }
+      }
+    },
+    {
+      "slug": "seed-155",
+      "title": "Seed 155",
+      "versions": {
+        "057-exhibition-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.2248,
+            "meanSat": 0.769,
+            "gradPerMm": 0.0287,
+            "freqCyclesPerMm": 0.0545
+          },
+          "1.5-3r": {
+            "meanLuma": 0.2961,
+            "meanSat": 0.7807,
+            "gradPerMm": 0.03,
+            "freqCyclesPerMm": 0.0393
+          },
+          "3-8r": {
+            "meanLuma": 0.3433,
+            "meanSat": 0.8248,
+            "gradPerMm": 0.022,
+            "freqCyclesPerMm": 0.0453
+          },
+          ">8r": {
+            "meanLuma": 0.3838,
+            "meanSat": 0.8443,
+            "gradPerMm": 0.0172,
+            "freqCyclesPerMm": 0.0375
+          }
+        },
+        "058-consumption-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.1805,
+            "meanSat": 0.6602,
+            "gradPerMm": 0.018,
+            "freqCyclesPerMm": 0.0659
+          },
+          "1.5-3r": {
+            "meanLuma": 0.2288,
+            "meanSat": 0.6894,
+            "gradPerMm": 0.0189,
+            "freqCyclesPerMm": 0.0424
+          },
+          "3-8r": {
+            "meanLuma": 0.2917,
+            "meanSat": 0.7647,
+            "gradPerMm": 0.0169,
+            "freqCyclesPerMm": 0.0427
+          },
+          ">8r": {
+            "meanLuma": 0.3374,
+            "meanSat": 0.8206,
+            "gradPerMm": 0.0162,
+            "freqCyclesPerMm": 0.0318
+          }
+        },
+        "058-consumption-large-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.1906,
+            "meanSat": 0.6587,
+            "gradPerMm": 0.0166,
+            "freqCyclesPerMm": 0.0529
+          },
+          "1.5-3r": {
+            "meanLuma": 0.2444,
+            "meanSat": 0.7003,
+            "gradPerMm": 0.0197,
+            "freqCyclesPerMm": 0.0446
+          },
+          "3-8r": {
+            "meanLuma": 0.3002,
+            "meanSat": 0.7876,
+            "gradPerMm": 0.0155,
+            "freqCyclesPerMm": 0.039
+          },
+          ">8r": {
+            "meanLuma": 0.3431,
+            "meanSat": 0.8201,
+            "gradPerMm": 0.0166,
+            "freqCyclesPerMm": 0.0316
+          }
+        }
+      }
+    },
+    {
+      "slug": "seed-141",
+      "title": "Seed 141",
+      "versions": {
+        "057-exhibition-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.3374,
+            "meanSat": 0.8185,
+            "gradPerMm": 0.0248,
+            "freqCyclesPerMm": 0.0456
+          },
+          "1.5-3r": {
+            "meanLuma": 0.4658,
+            "meanSat": 0.7789,
+            "gradPerMm": 0.0336,
+            "freqCyclesPerMm": 0.0412
+          },
+          "3-8r": {
+            "meanLuma": 0.5052,
+            "meanSat": 0.7612,
+            "gradPerMm": 0.0297,
+            "freqCyclesPerMm": 0.0468
+          },
+          ">8r": {
+            "meanLuma": 0.5641,
+            "meanSat": 0.7264,
+            "gradPerMm": 0.03,
+            "freqCyclesPerMm": 0.0558
+          }
+        },
+        "058-consumption-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.2354,
+            "meanSat": 0.631,
+            "gradPerMm": 0.0156,
+            "freqCyclesPerMm": 0.0498
+          },
+          "1.5-3r": {
+            "meanLuma": 0.3222,
+            "meanSat": 0.6228,
+            "gradPerMm": 0.021,
+            "freqCyclesPerMm": 0.0482
+          },
+          "3-8r": {
+            "meanLuma": 0.4058,
+            "meanSat": 0.6997,
+            "gradPerMm": 0.0247,
+            "freqCyclesPerMm": 0.0563
+          },
+          ">8r": {
+            "meanLuma": 0.5066,
+            "meanSat": 0.7278,
+            "gradPerMm": 0.0335,
+            "freqCyclesPerMm": 0.0692
+          }
+        },
+        "058-consumption-large-v1": {
+          "1.0-1.5r": {
+            "meanLuma": 0.2526,
+            "meanSat": 0.6223,
+            "gradPerMm": 0.0158,
+            "freqCyclesPerMm": 0.0418
+          },
+          "1.5-3r": {
+            "meanLuma": 0.3539,
+            "meanSat": 0.6054,
+            "gradPerMm": 0.0219,
+            "freqCyclesPerMm": 0.0448
+          },
+          "3-8r": {
+            "meanLuma": 0.4227,
+            "meanSat": 0.6885,
+            "gradPerMm": 0.028,
+            "freqCyclesPerMm": 0.0654
+          },
+          ">8r": {
+            "meanLuma": 0.5191,
+            "meanSat": 0.7421,
+            "gradPerMm": 0.0335,
+            "freqCyclesPerMm": 0.0704
+          }
+        }
+      }
+    }
+  ]
+}
