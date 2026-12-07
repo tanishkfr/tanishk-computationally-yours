@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Teal Fault",
+    "leftToRight": [
+      "056-material-v1",
+      "056-radius30-v1",
+      "056-radius15-v1",
+      "055-a2-v1",
+      "056-composition-v1"
+    ]
+  },
+  {
+    "title": "Seed 122",
+    "leftToRight": [
+      "056-radius15-v1",
+      "055-a2-v1",
+      "056-radius30-v1",
+      "056-material-v1",
+      "056-composition-v1"
+    ]
+  },
+  {
+    "title": "Seed 159",
+    "leftToRight": [
+      "056-radius15-v1",
+      "056-composition-v1",
+      "056-material-v1",
+      "056-radius30-v1",
+      "055-a2-v1"
+    ]
+  },
+  {
+    "title": "Seed 172",
+    "leftToRight": [
+      "056-radius15-v1",
+      "055-a2-v1",
+      "056-material-v1",
+      "056-composition-v1",
+      "056-radius30-v1"
+    ]
+  },
+  {
+    "title": "Seed 150",
+    "leftToRight": [
+      "056-material-v1",
+      "056-radius30-v1",
+      "056-composition-v1",
+      "056-radius15-v1",
+      "055-a2-v1"
+    ]
+  },
+  {
+    "title": "Seed 178",
+    "leftToRight": [
+      "056-radius30-v1",
+      "056-radius15-v1",
+      "056-composition-v1",
+      "055-a2-v1",
+      "056-material-v1"
+    ]
+  },
+  {
+    "title": "Vermilion Plume",
+    "leftToRight": [
+      "056-material-v1",
+      "056-radius30-v1",
+      "055-a2-v1",
+      "056-composition-v1",
+      "056-radius15-v1"
+    ]
+  },
+  {
+    "title": "Orange Descent",
+    "leftToRight": [
+      "056-radius30-v1",
+      "055-a2-v1",
+      "056-material-v1",
+      "056-radius15-v1",
+      "056-composition-v1"
+    ]
+  }
+]

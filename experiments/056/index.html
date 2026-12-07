@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O · Experiment 056</title>
+<style>
+  :root { color-scheme: dark; background: #191815; color: #f4f0e7; font: 100%/1.5 system-ui, sans-serif; }
+  body { max-width: 74rem; margin: auto; padding: 1.5rem clamp(0.75rem, 4vw, 3rem) 3rem; }
+  h1 { font: 400 clamp(1.8rem, 5vw, 3.2rem)/1.08 Georgia, serif; margin: 0 0 0.5rem; }
+  header p { margin: 0 0 1.2rem; color: #d7cbb7; }
+  a { color: #f2cc8f; text-underline-offset: 0.17em; }
+  :focus-visible { outline: 2px solid #f2cc8f; outline-offset: 3px; }
+  .controls, nav { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; margin: 1rem 0; }
+  label { display: grid; gap: 0.2rem; }
+  select { min-height: 2.75rem; font: inherit; padding: 0 0.5rem; border: 1px solid #a29581; background: #28241d; }
+  .plates { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(0.5rem, 2vw, 1.25rem); }
+  figure { margin: 0; }
+  figure a { display: block; }
+  img { display: block; width: 100%; height: auto; }
+  figcaption { padding: 0.45rem 0; }
+  @media (max-width: 460px) {
+    .controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .controls select { min-width: 0; width: 100%; }
+    .controls label:nth-child(2) { grid-row: 2; grid-column: 1 / -1; }
+    figcaption { font-size: 0.875rem; }
+  }
+</style>
+<link rel="icon" href="data:,">
+</head>
+<body>
+<main>
+  <header><h1>O · Void Composition</h1><p>Experiment 056 · Everything · 0.52</p></header>
+  <div class="controls">
+    <label>Work
+      <select id="work">
+        <option value="teal-fault">Teal Fault</option>
+        <option value="seed-122">Seed 122</option>
+        <option value="seed-159">Seed 159</option>
+        <option value="seed-172">Seed 172</option>
+        <option value="seed-150">Seed 150</option>
+        <option value="seed-178">Seed 178</option>
+        <option value="vermilion-plume">Vermilion Plume</option>
+        <option value="orange-descent">Orange Descent</option>
+      </select>
+    </label>
+    <label>Treatment
+      <select id="version">
+        <option value="studies/056-radius15-v1">+15% opening</option>
+        <option value="studies/056-radius30-v1">+30% opening</option>
+        <option value="studies/056-material-v1">Pigment study</option>
+        <option value="studies/056-composition-v1">Composition study</option>
+        <option value="followup/056-radius-pigment-v1" selected>+15% and lighter pigment</option>
+        <option value="darker/056-radius-pigment-darker-v1" disabled>+15% darker vs. lighter pigment</option>
+      </select>
+    </label>
+    <label>View
+      <select id="region">
+        <option value="whole">Whole work</option>
+        <option value="horizon">Event horizon</option>
+        <option value="middle">Pigment detail</option>
+      </select>
+    </label>
+  </div>
+  <div class="plates">
+    <figure><a id="before" href="work/studies/teal-fault/055-a2-v1/whole/resolved.png"><img src="work/studies/teal-fault/055-a2-v1/whole/resolved.png" alt="Teal Fault, whole work, 055 baseline" width="756" height="1069"></a><figcaption id="reference">055 baseline</figcaption></figure>
+    <figure><a id="after" href="work/followup/teal-fault/056-radius-pigment-v1/whole/resolved.png"><img src="work/followup/teal-fault/056-radius-pigment-v1/whole/resolved.png" alt="Teal Fault, whole work, +15% and lighter pigment" width="756" height="1069"></a><figcaption id="candidate" aria-live="polite">+15% and lighter pigment</figcaption></figure>
+  </div>
+  <nav aria-label="Comparison evidence">
+    <a href="evidence/unlabelled.jpg">Unlabelled sheet</a>
+    <a href="evidence/unlabelled-key.json">Sheet key</a>
+    <a href="evidence/composition-121-140.jpg">Sweep 121–140</a>
+    <a href="evidence/composition-141-160.jpg">Sweep 141–160</a>
+    <a href="evidence/composition-161-180.jpg">Sweep 161–180</a>
+  </nav>
+</main>
+<script type="module">
+  import { createRenderer as createArchived } from '../053/render.js';
+  import { createRenderer as createStudy } from './render.js';
+
+  let baseline;
+  let study;
+  window.renderStudy056 = (config, size, raster, version) => {
+    if (version === '055-a2-v1') {
+      baseline ??= createArchived(document.createElement('canvas'));
+      return baseline(config, ...size, raster, '053-round3-v1');
+    }
+    study ??= createStudy(document.createElement('canvas'));
+    return study(config, ...size, raster, version);
+  };
+
+  const work = document.querySelector('#work');
+  const version = document.querySelector('#version');
+  const region = document.querySelector('#region');
+  const lighter = '056-radius-pigment-v1';
+  const darker = 'darker/056-radius-pigment-darker-v1';
+  const darkerOption = version.querySelector(`option[value="${darker}"]`);
+  const darkerWorks = new Set(['seed-122', 'seed-159', 'seed-172']);
+  const sizes = { whole: [756, 1069], horizon: [640, 640], middle: [384, 384] };
+
+  function loadPlate(id, stage, renderer, name) {
+    const link = document.querySelector(id);
+    const path = `work/${stage}/${work.value}/${renderer}/${region.value}/resolved.png`;
+    const img = link.querySelector('img');
+    [img.width, img.height] = sizes[region.value];
+    img.alt = `${work.selectedOptions[0].text}, ${region.selectedOptions[0].text}, ${name}`;
+    img.src = path;
+    link.href = path;
+  }
+
+  function compare() {
+    darkerOption.disabled = !darkerWorks.has(work.value);
+    if (darkerOption.disabled && version.value === darker) version.value = `followup/${lighter}`;
+    const [stage, renderer] = version.value.split('/');
+    const matched = version.value === darker;
+    const reference = matched ? '+15% and lighter pigment' : '055 baseline';
+    const name = matched ? '+15% and darker pigment' : version.selectedOptions[0].text;
+    loadPlate('#before', matched ? 'darker' : 'studies', matched ? lighter : '055-a2-v1', reference);
+    loadPlate('#after', stage, renderer, name);
+    document.querySelector('#reference').textContent = reference;
+    document.querySelector('#candidate').textContent = name;
+  }
+
+  const params = new URLSearchParams(location.search);
+  const requestedWork = `seed-${params.get('seed')}`;
+  if (params.get('pigment') === 'darker' && darkerWorks.has(requestedWork)) {
+    work.value = requestedWork;
+    darkerOption.disabled = false;
+    version.value = darker;
+    if (Object.hasOwn(sizes, params.get('view'))) region.value = params.get('view');
+  }
+  compare();
+  for (const select of [work, version, region]) select.addEventListener('change', compare);
+</script>
+</body>
+</html>
