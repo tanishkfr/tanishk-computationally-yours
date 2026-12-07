@@ -1,0 +1,74 @@
+[
+  {
+    "slot": "A1",
+    "slug": "seed-194",
+    "title": "Seed 194",
+    "harmony": "Generated \u00b7 Cool Spectral",
+    "composition": "streams",
+    "lumaRatio": 0.253,
+    "freqRatio": 7.19
+  },
+  {
+    "slot": "A2",
+    "slug": "seed-200",
+    "title": "Seed 200",
+    "harmony": "Generated \u00b7 Cool Spectral",
+    "composition": "streams",
+    "lumaRatio": 0.221,
+    "freqRatio": 4.252
+  },
+  {
+    "slot": "A3",
+    "slug": "seed-216",
+    "title": "Seed 216",
+    "harmony": "Generated \u00b7 Warm Spectral",
+    "composition": "strata",
+    "lumaRatio": 0.168,
+    "freqRatio": 3.67
+  },
+  {
+    "slot": "A4",
+    "slug": "seed-220",
+    "title": "Seed 220",
+    "harmony": "Generated \u00b7 Full Spectrum",
+    "composition": "streams",
+    "lumaRatio": 0.223,
+    "freqRatio": 7.462
+  },
+  {
+    "slot": "B1",
+    "slug": "seed-223",
+    "title": "Seed 223",
+    "harmony": "Generated \u00b7 Solar Emerald",
+    "composition": "diagonal",
+    "lumaRatio": 0.132,
+    "freqRatio": 6.316
+  },
+  {
+    "slot": "B2",
+    "slug": "seed-227",
+    "title": "Seed 227",
+    "harmony": "Generated \u00b7 Cool Spectral",
+    "composition": "strata",
+    "lumaRatio": 0.143,
+    "freqRatio": 5.299
+  },
+  {
+    "slot": "B3",
+    "slug": "seed-237",
+    "title": "Seed 237",
+    "harmony": "Generated \u00b7 Triadic Mineral",
+    "composition": "streams",
+    "lumaRatio": 0.214,
+    "freqRatio": 4.746
+  },
+  {
+    "slot": "B4",
+    "slug": "seed-238",
+    "title": "Seed 238",
+    "harmony": "Generated \u00b7 Warm Spectral",
+    "composition": "diagonal",
+    "lumaRatio": 0.145,
+    "freqRatio": 5.015
+  }
+]
