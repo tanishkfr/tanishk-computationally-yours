@@ -1,0 +1,72 @@
+{
+  "rendererVersion": "060-surface-finish-v1",
+  "consumptionVersion": "062-consumption-v1",
+  "nothingEnding": "062-nothing-ground-v1",
+  "opening": [
+    22.4,
+    1.06
+  ],
+  "config": {
+    "seed": 216,
+    "time": 0.52,
+    "composition": "auto",
+    "harmony": "auto",
+    "regionScale": 1.08,
+    "dominance": 0.74,
+    "richness": 1,
+    "density": 0.52,
+    "diversity": 0.45,
+    "markScale": 1,
+    "depth": 1,
+    "attraction": 1,
+    "distortion": 1.05,
+    "turbulence": 1,
+    "destruction": 1,
+    "memory": 1,
+    "study": "C"
+  },
+  "moments": [
+    0,
+    0.14,
+    0.22,
+    0.52,
+    0.81,
+    1
+  ],
+  "genesis": {
+    "schemaVersion": 1,
+    "derivationVersion": "genesis-sha256-v1",
+    "mode": "Manual",
+    "derivedSeed": 216,
+    "initialConfig": {
+      "seed": 216,
+      "time": 0.52,
+      "composition": "auto",
+      "harmony": "auto",
+      "regionScale": 1.08,
+      "dominance": 0.74,
+      "richness": 1,
+      "density": 0.52,
+      "diversity": 0.45,
+      "markScale": 1,
+      "depth": 1,
+      "attraction": 1,
+      "distortion": 1.05,
+      "turbulence": 1,
+      "destruction": 1,
+      "memory": 1
+    },
+    "rendererVersion": "062-consumption-v1",
+    "originId": "cc98ddc1610e67962aa88be5ac8a3ffcae2cb64ec1e2a9670950aeb543f9b4fc"
+  },
+  "artworkId": "4d9741a5d96b27d764b200c310b5df0421ea3a7baf366a744e145cefe3ec1012",
+  "collectionId": "9c12ff6717a98fbaa7af5f5b319afd47688ed1681aacaf3577e9e4ed5e91c0f2",
+  "printArtworkIds": [
+    "50e9575862f8fab04f35982f0cf7a542785687494672576afb1a1a3681d458fe",
+    "43466b5cc2ca59ec6fa0c78a3af8e9b437a8312f2ef587868ef7437066c99933",
+    "0aee71f89081217d52d22f090d87c7d8471766ff242aa5425ab7e55895a286bd",
+    "4d9741a5d96b27d764b200c310b5df0421ea3a7baf366a744e145cefe3ec1012",
+    "ccebfc39cd520c337e0a2e29d7044301176ecbdb6f94e4b21721ea54e0195a80",
+    "e7ac97cfc94ccfc3502022e5e66e6e97a08bdb8559f6949e90e6e522af8bbb7f"
+  ]
+}
