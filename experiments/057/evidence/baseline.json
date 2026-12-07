@@ -1,0 +1,81 @@
+{
+  "chromium": "159.0.8154.6",
+  "checks": [
+    {
+      "slug": "teal-fault",
+      "title": "Teal Fault",
+      "artworkId": "9709b86f5399b7435d388a1e5935b8f9439a98f8673ff863a8c4b29f8984237d",
+      "rendererVersion": "056-radius-pigment-darker-v1",
+      "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+      "opening": [
+        17.94,
+        1.06
+      ],
+      "patches": {
+        "whole": "abdbcfe99820325bac005cc458b44338dc100be968ec11fc2adef8f1d215304d",
+        "horizon": "784f5f731ed72dd1bcad59b6049495b4d386046e0675e18f1c87a4291daefd34",
+        "middle": "dd34a0addd7db9f0452b9cf8ad76d3fd2e9b652f085cf360f3ad66240dc7a601"
+      },
+      "matchedArchived056DarkerRecord": null,
+      "matchedArchived056DarkerProofTile0": null,
+      "matchedArchived056DarkerProofHorizon": null
+    },
+    {
+      "slug": "seed-122",
+      "title": "Seed 122",
+      "artworkId": "a72ce7524ac90e9e3820ee4e3aa5eb8b40271d63830a71aba03893977050106d",
+      "rendererVersion": "056-radius-pigment-darker-v1",
+      "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+      "opening": [
+        17.94,
+        1.06
+      ],
+      "patches": {
+        "whole": "9db47e5c1143674ab4015ed5378534d56b413e02c28f89e1c8a1d396984c9ec5",
+        "horizon": "37678e8dfdf75d1cb1e1f04b22f0deacb8e57736a1d74e2b25858de946b16b39",
+        "middle": "cf679190209b9a403be39e66cc8fdc7e8786ef0b1d2f92765b83cd6ddeaafd30"
+      },
+      "matchedArchived056DarkerRecord": true,
+      "matchedArchived056DarkerProofTile0": true,
+      "matchedArchived056DarkerProofHorizon": true
+    },
+    {
+      "slug": "seed-159",
+      "title": "Seed 159",
+      "artworkId": "1a4d5d444901642b07a105a5a0409321bd95f2571bd9b220d26761880446d010",
+      "rendererVersion": "056-radius-pigment-darker-v1",
+      "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+      "opening": [
+        17.94,
+        1.06
+      ],
+      "patches": {
+        "whole": "ab4764d57092f9c47574f5747652d85c5ebb9d028b62e4136a6ee8c2a9aef843",
+        "horizon": "b733bb24711b5b9d1aea6b67711fd2160f3eb1fd90fce6ba3727038009416d8c",
+        "middle": "f708c256ff4b8d8c8c87483d994f4d8ecaed8c685417b5ff69dab691c39a6b88"
+      },
+      "matchedArchived056DarkerRecord": true,
+      "matchedArchived056DarkerProofTile0": null,
+      "matchedArchived056DarkerProofHorizon": null
+    },
+    {
+      "slug": "seed-172",
+      "title": "Seed 172",
+      "artworkId": "aecd7913593cbdd91259246de2ebf2bd6c2bdfd5b6ab34755840c4b34aad01c5",
+      "rendererVersion": "056-radius-pigment-darker-v1",
+      "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+      "opening": [
+        17.94,
+        1.06
+      ],
+      "patches": {
+        "whole": "e6042412dd10647ad81cefa981bd3dbca411f84a3c1b01f97b38caaba2a9f94f",
+        "horizon": "eb8d78341efa705141ac1b0790fece00d638d566302318318be4c202bbda43f7",
+        "middle": "a39e499bcaeb297dc5d7c6d59e865442963f1ac40aa148080310ba060344dd36"
+      },
+      "matchedArchived056DarkerRecord": true,
+      "matchedArchived056DarkerProofTile0": true,
+      "matchedArchived056DarkerProofHorizon": true
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O · Experiment 057 · Exhibition Set</title>
+<style>
+  :root { color-scheme: dark; background: #191815; color: #f4f0e7; font: 100%/1.5 system-ui, sans-serif; }
+  body { max-width: 74rem; margin: auto; padding: 1.5rem clamp(0.75rem, 4vw, 3rem) 3rem; }
+  h1 { font: 400 clamp(1.8rem, 5vw, 3.2rem)/1.08 Georgia, serif; margin: 0 0 0.5rem; }
+  header p { margin: 0 0 1.2rem; color: #d7cbb7; }
+  a { color: #f2cc8f; text-underline-offset: 0.17em; }
+</style>
+<link rel="icon" href="data:,">
+</head>
+<body>
+<main>
+  <header><h1>O · Exhibition Set</h1><p>Experiment 057 · Everything · t = 0.52</p></header>
+  <p>Local render harness for Experiment 057.</p>
+</main>
+<script type="module">
+  import { createRenderer as create053 } from '../053/render.js';
+  import { createRenderer as create056 } from '../056/render.js';
+  import { createRenderer as create057 } from './render.js';
+
+  let r053;
+  let r056;
+  let r057;
+  window.render057 = (config, size, raster, version) => {
+    if (version === '055-a2-v1') {
+      r053 ??= create053(document.createElement('canvas'));
+      return r053(config, ...size, raster, '053-round3-v1');
+    }
+    if (version.startsWith('056-')) {
+      r056 ??= create056(document.createElement('canvas'));
+      return r056(config, ...size, raster, version);
+    }
+    r057 ??= create057(document.createElement('canvas'));
+    return r057(config, ...size, raster, version);
+  };
+</script>
+</body>
+</html>

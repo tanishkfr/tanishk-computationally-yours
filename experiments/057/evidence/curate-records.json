@@ -1,0 +1,161 @@
+{
+  "chromium": "159.0.8154.6",
+  "records": [
+    {
+      "slug": "seed-122",
+      "title": "Seed 122",
+      "artworkId": "a72ce7524ac90e9e3820ee4e3aa5eb8b40271d63830a71aba03893977050106d",
+      "rendererVersion": "056-radius-pigment-darker-v1",
+      "harmony": "Generated \u00b7 Warm Spectral",
+      "composition": "strata",
+      "patches": {
+        "whole": "9db47e5c1143674ab4015ed5378534d56b413e02c28f89e1c8a1d396984c9ec5",
+        "horizon": "37678e8dfdf75d1cb1e1f04b22f0deacb8e57736a1d74e2b25858de946b16b39",
+        "middle": "cf679190209b9a403be39e66cc8fdc7e8786ef0b1d2f92765b83cd6ddeaafd30"
+      }
+    },
+    {
+      "slug": "seed-141",
+      "title": "Seed 141",
+      "artworkId": "2adbf8dd5857ff135745dc31e8beb5c261175e6a0bf821acd2783d84b3372f84",
+      "rendererVersion": "056-radius-pigment-darker-v1",
+      "harmony": "Generated \u00b7 Solar Emerald",
+      "composition": "streams",
+      "patches": {
+        "whole": "20231c24bb3e2a52e8cc4c6a97a668f38a898608ec2a8049b47ba4fdb234789c",
+        "horizon": "b149880f23f025fdd35d571c97eda86a0089a65c675dabdaf16bb53417987012",
+        "middle": "67b4ae7df194257a7a464d3fc1b103244a8d51c41cb48bfdaa770201fc96eb76"
+      }
+    },
+    {
+      "slug": "seed-143",
+      "title": "Seed 143",
+      "artworkId": "a1fe743e1b65b1b9e11b0fb63f846791fb5184fec1f4175a318956226be90f0c",
+      "rendererVersion": "056-radius-pigment-darker-v1",
+      "harmony": "Generated \u00b7 Solar Emerald",
+      "composition": "asymmetric",
+      "patches": {
+        "whole": "f982ee38f593e1059a3a7416f8eb48b14cbe025cec43643725bcb85f5d0284f8",
+        "horizon": "c57aeb9bf515b6102a2670e99f18a94faa163510f2419d1cf8119a290420bc28",
+        "middle": "ddb23e944dd4c8135147000a6c135c48f5ebcfe8805519f35b6d9c5b57ea08db"
+      }
+    },
+    {
+      "slug": "seed-156",
+      "title": "Seed 156",
+      "artworkId": "fa2125f3e18b1cfba5c09daa3c702019adf56a49793e78b38a5225ddea04e616",
+      "rendererVersion": "056-radius-pigment-darker-v1",
+      "harmony": "Generated \u00b7 Cool Split",
+      "composition": "streams",
+      "patches": {
+        "whole": "0da12c9dd7914af2d8577bd64a4c83aeb3bd8e7dc35c66956e62367c1fb90d3f",
+        "horizon": "315c21f2320ab16c17b086e9728dfadc4e31d092b55aedd7e4a2b8cefcbb4d62",
+        "middle": "98dcbf4caa0c85204d8c7d0ca0fb456ba27b138974a438080fab08d80aa3f9dc"
+      }
+    },
+    {
+      "slug": "seed-172",
+      "title": "Seed 172",
+      "artworkId": "aecd7913593cbdd91259246de2ebf2bd6c2bdfd5b6ab34755840c4b34aad01c5",
+      "rendererVersion": "056-radius-pigment-darker-v1",
+      "harmony": "Generated \u00b7 Cool Spectral",
+      "composition": "strata",
+      "patches": {
+        "whole": "e6042412dd10647ad81cefa981bd3dbca411f84a3c1b01f97b38caaba2a9f94f",
+        "horizon": "eb8d78341efa705141ac1b0790fece00d638d566302318318be4c202bbda43f7",
+        "middle": "a39e499bcaeb297dc5d7c6d59e865442963f1ac40aa148080310ba060344dd36"
+      }
+    },
+    {
+      "slug": "seed-150",
+      "title": "Seed 150",
+      "artworkId": "01e2abedd0ae47dd66d2b0171a971e7385e40294321e327c987e0daf17801269",
+      "rendererVersion": "056-radius-pigment-darker-v1",
+      "harmony": "Generated \u00b7 Cool Spectral",
+      "composition": "strata",
+      "patches": {
+        "whole": "3e980bb7f299c6bf9f49e09f5dd81c773d5cf05158f573e323302eea11d35ef6",
+        "horizon": "3c0b999e3f992fe366eb85a4e1f6c9d8322fc436514f5f524a23bf7557520e6c",
+        "middle": "4b941e9ac4e79ce78568e7f55dd18f5010a7603b09b8ad75c8b46cac0f16463d"
+      }
+    },
+    {
+      "slug": "seed-155",
+      "title": "Seed 155",
+      "artworkId": "5e878d11248f516e6d3354dc7b5df644172c5d0db865a17e05afe035249e73b9",
+      "rendererVersion": "056-radius-pigment-darker-v1",
+      "harmony": "Generated \u00b7 Full Spectrum",
+      "composition": "diagonal",
+      "patches": {
+        "whole": "073c897d44594ce56ab08e2a85670b4aeee179edb03a08af25b0f2cb3683f77c",
+        "horizon": "af7147d497869547d88ba0d522f0f1105fab151b40708ec2facd57188bd76c25",
+        "middle": "baae334ba3cba5e6f872aba0aafea2ba4a90b28a99e463f2b6253a67ceab030e"
+      }
+    },
+    {
+      "slug": "seed-147",
+      "title": "Seed 147",
+      "artworkId": "4b7a9ff0d526a9d904afde7bf9a2949ccf3dc55466613f0e6a0b0a04df12ca2e",
+      "rendererVersion": "056-radius-pigment-darker-v1",
+      "harmony": "Generated \u00b7 Warm Spectral",
+      "composition": "strata",
+      "patches": {
+        "whole": "4715b10d57e96b214455c4f4eaba2d9a7a8831bbf43718965bfc2ae8af7bbb7a",
+        "horizon": "976b5d2b7ea3ede60e94bf83f843a1dd260dd17f374a7fa7dd24e803e5101f7b",
+        "middle": "4e930c14161a70bf61afe12c836c152f6a820591b9c44435599983f99a3e3850"
+      }
+    },
+    {
+      "slug": "seed-144",
+      "title": "Seed 144",
+      "artworkId": "7b0bddfe53db420f49b77195a43e77860e926b6556c718587b6229572ce30e95",
+      "rendererVersion": "056-radius-pigment-darker-v1",
+      "harmony": "Generated \u00b7 Warm Split",
+      "composition": "asymmetric",
+      "patches": {
+        "whole": "3fcda40e77d6aba4adb0e253e7a737c9d30c18316cce6864f0a477637f55eafd",
+        "horizon": "e0c0ce8757285e5bf47fa7b4c0bfaee3e40f020de925af5362d1d29dde48f19c",
+        "middle": "af031b90b5fd43e6278d3d8e96c3fb42626ed3c7cd8f9966094e21f1a6cfec2e"
+      }
+    },
+    {
+      "slug": "seed-159",
+      "title": "Seed 159",
+      "artworkId": "1a4d5d444901642b07a105a5a0409321bd95f2571bd9b220d26761880446d010",
+      "rendererVersion": "056-radius-pigment-darker-v1",
+      "harmony": "Generated \u00b7 Warm Split",
+      "composition": "strata",
+      "patches": {
+        "whole": "ab4764d57092f9c47574f5747652d85c5ebb9d028b62e4136a6ee8c2a9aef843",
+        "horizon": "b733bb24711b5b9d1aea6b67711fd2160f3eb1fd90fce6ba3727038009416d8c",
+        "middle": "f708c256ff4b8d8c8c87483d994f4d8ecaed8c685417b5ff69dab691c39a6b88"
+      }
+    },
+    {
+      "slug": "teal-fault",
+      "title": "Teal Fault",
+      "artworkId": "9709b86f5399b7435d388a1e5935b8f9439a98f8673ff863a8c4b29f8984237d",
+      "rendererVersion": "056-radius-pigment-darker-v1",
+      "harmony": "Generated \u00b7 Emerald Triad",
+      "composition": "diagonal",
+      "patches": {
+        "whole": "abdbcfe99820325bac005cc458b44338dc100be968ec11fc2adef8f1d215304d",
+        "horizon": "784f5f731ed72dd1bcad59b6049495b4d386046e0675e18f1c87a4291daefd34",
+        "middle": "dd34a0addd7db9f0452b9cf8ad76d3fd2e9b652f085cf360f3ad66240dc7a601"
+      }
+    },
+    {
+      "slug": "vermilion-plume",
+      "title": "Vermilion Plume",
+      "artworkId": "2321eb2c15f77a1956dcccb888dfcbbf60184126d86efcd0b133bbf530a7610a",
+      "rendererVersion": "056-radius-pigment-darker-v1",
+      "harmony": "Generated \u00b7 Cool Split",
+      "composition": "cellular",
+      "patches": {
+        "whole": "3eb1e42050abe5fbaec94db39b7b55fbc047056998123ffbce6743936c3d6af4",
+        "horizon": "5deec660be4ebb2f1013e607a40accf6dc1970fa0ba41bf1ce10b4793e124718",
+        "middle": "12c61bd3b704a80a03105b7cfad82b4188bb9b613b61e27d6650b6d1c1b2c84e"
+      }
+    }
+  ]
+}
