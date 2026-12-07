@@ -1,0 +1,236 @@
+{
+  "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+  "proofChecks": [
+    {
+      "seed": 150,
+      "version": "060-surface-finish-v1",
+      "variant": "default",
+      "size": [
+        4961,
+        7016
+      ],
+      "tileCount": 15,
+      "pixelSha256": "0daa722bb2146379bddbb36970672c4dc651b8c3293d63aaaac4a22dc49e1d8b",
+      "expectedPixelSha256": "0daa722bb2146379bddbb36970672c4dc651b8c3293d63aaaac4a22dc49e1d8b",
+      "matched": true
+    },
+    {
+      "seed": 194,
+      "version": "060-surface-finish-v1",
+      "variant": "default",
+      "size": [
+        4961,
+        7016
+      ],
+      "tileCount": 15,
+      "pixelSha256": "9f02076dd958feabce6008300e75b5cd2326dbeae1e74b0cb4f477aa8da3f11a",
+      "expectedPixelSha256": "9f02076dd958feabce6008300e75b5cd2326dbeae1e74b0cb4f477aa8da3f11a",
+      "matched": true
+    },
+    {
+      "seed": 156,
+      "version": "060-surface-finish-v1",
+      "variant": "default",
+      "size": [
+        4961,
+        7016
+      ],
+      "tileCount": 15,
+      "pixelSha256": "d9d50dfb6cbb9baa4614ce4aba0ebfb76dd8cd6a142220589a6e4344d3e1a9aa",
+      "expectedPixelSha256": "d9d50dfb6cbb9baa4614ce4aba0ebfb76dd8cd6a142220589a6e4344d3e1a9aa",
+      "matched": true
+    },
+    {
+      "seed": 216,
+      "version": "060-surface-finish-v1",
+      "variant": "default",
+      "size": [
+        4961,
+        7016
+      ],
+      "tileCount": 15,
+      "pixelSha256": "a5c20274f932db5102f2801db52ffdee65fae272956cf03c87e0e8e03520ea1c",
+      "expectedPixelSha256": "a5c20274f932db5102f2801db52ffdee65fae272956cf03c87e0e8e03520ea1c",
+      "matched": true
+    },
+    {
+      "seed": 150,
+      "version": "060-surface-finish-printsafe-v1",
+      "variant": "printsafe",
+      "size": [
+        4961,
+        7016
+      ],
+      "tileCount": 15,
+      "pixelSha256": "aa52b82a01be824ac62f142adfc40500ab56568a9a06e41e0a518cb103c44b9e",
+      "expectedPixelSha256": "aa52b82a01be824ac62f142adfc40500ab56568a9a06e41e0a518cb103c44b9e",
+      "matched": true
+    }
+  ],
+  "stripReport": [
+    {
+      "seed": 150,
+      "frames": [
+        {
+          "t": 0,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.15,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.3,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.45,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.52,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.6,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.75,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.9,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 1,
+          "maxVoidChannel": 0
+        }
+      ]
+    },
+    {
+      "seed": 194,
+      "frames": [
+        {
+          "t": 0,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.15,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.3,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.45,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.52,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.6,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.75,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.9,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 1,
+          "maxVoidChannel": 0
+        }
+      ]
+    },
+    {
+      "seed": 156,
+      "frames": [
+        {
+          "t": 0,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.15,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.3,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.45,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.52,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.6,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.75,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.9,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 1,
+          "maxVoidChannel": 0
+        }
+      ]
+    },
+    {
+      "seed": 216,
+      "frames": [
+        {
+          "t": 0,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.15,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.3,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.45,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.52,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.6,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.75,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 0.9,
+          "maxVoidChannel": 0
+        },
+        {
+          "t": 1,
+          "maxVoidChannel": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+@import url('../045/press.css');
+
+/* Minimal additions for Experiment 061 Press */
+.press-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 10px var(--gutter) 14px;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.press-footer a {
+  color: var(--text);
+  text-underline-offset: 3px;
+}
+
+.press-footer a:hover {
+  color: var(--ember);
+}
+
+.presenting .press-footer {
+  display: none;
+}
+
+.transport #return-everything {
+  white-space: nowrap;
+  padding: 0 11px;
+  font-size: 0.78rem;
+}
+
+#canvas-fallback {
+  max-width: 440px;
+}
+
+#fallback-reason {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.78rem;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.04);
+  padding: 8px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  word-break: break-word;
+}
+
+.fallback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.fallback-actions a.primary-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 14px;
+  background: var(--text);
+  color: var(--ground);
+  text-decoration: none;
+  font-size: 0.84rem;
+  font-weight: 500;
+}
+
+.fallback-actions a.primary-link:hover {
+  background: var(--ember);
+  color: var(--ground);
+}
+
+#fallback-countdown {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin: 8px 0 0;
+}
+
+.reduced-motion-note {
+  font-size: 0.76rem;
+  color: var(--muted);
+  margin: 4px 0 0;
+}

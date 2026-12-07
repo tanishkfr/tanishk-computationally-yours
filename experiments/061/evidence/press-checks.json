@@ -1,0 +1,120 @@
+{
+  "modes": {
+    "initial": {
+      "seed": 150,
+      "time": 0.52,
+      "stage": "Everything",
+      "opening": [
+        22.4,
+        1.06
+      ],
+      "mode": "view"
+    },
+    "returnTo052": true,
+    "create": {
+      "seedSwitchedTo": 194
+    },
+    "collection": {
+      "exhibitionCaptions": [
+        "Seed 150",
+        "Seed 194",
+        "Seed 156",
+        "Seed 216"
+      ],
+      "sixMomentsCards": 6
+    },
+    "print": {
+      "variants": [
+        "060-surface-finish-v1",
+        "060-surface-finish-printsafe-v1"
+      ]
+    },
+    "about": {
+      "aboutHas046": true,
+      "footerHas046": true
+    },
+    "present": true
+  },
+  "axe": {
+    "view": {
+      "seriousCount": 0,
+      "totalViolations": 0,
+      "violations": [],
+      "passes": 40
+    },
+    "create": {
+      "seriousCount": 0,
+      "totalViolations": 0,
+      "violations": [],
+      "passes": 42
+    },
+    "collection": {
+      "seriousCount": 0,
+      "totalViolations": 0,
+      "violations": [],
+      "passes": 38
+    }
+  },
+  "layouts": [
+    {
+      "width": 375,
+      "height": 812,
+      "overflowX": 0,
+      "canvasVisible": true,
+      "canvasSize": [
+        333,
+        471
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "overflowX": 0,
+      "canvasVisible": true,
+      "canvasSize": [
+        578,
+        818
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "overflowX": 0,
+      "canvasVisible": true,
+      "canvasSize": [
+        491,
+        694
+      ]
+    }
+  ],
+  "fallbacks": {
+    "noWebGL2": {
+      "fallbackVisible": true,
+      "reason": "WebGL2 / shader initialization failed: WebGL2 is unavailable in this browser.",
+      "countdown": "Opening Classic Press (046) in 8 s…",
+      "classicHref": "../046/",
+      "consoleErrorLogged": true
+    },
+    "shaderFail": {
+      "fallbackVisible": true,
+      "reason": "WebGL2 / shader initialization failed: 061 shader compile failed: ERROR: 0:2: 'FORCE_061_SHADER_COMPILE_ERROR' : undeclared identifier\n",
+      "countdown": "Opening Classic Press (046) in 8 s…",
+      "classicHref": "../046/",
+      "consoleErrorLogged": true
+    }
+  },
+  "reducedMotion": {
+    "before": {
+      "time": 0.52,
+      "playLabel": "Next stage",
+      "noteHidden": false
+    },
+    "afterStep": 0.81
+  },
+  "classic046": {
+    "ok": true,
+    "seed": 4,
+    "time": 0.52,
+    "stage": "Everything"
+  }
+}
