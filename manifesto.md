@@ -12,7 +12,7 @@ If growth leads to emptiness, what has actually been gained?
 
 ## Principles for making
 
-- **Represent behaviour, not appearance.** The work does not have to resemble a black hole. It should express what O does to its surroundings.
+- **Represent behaviour, not appearance.**
 - **Let the force shape the form.** The composition should emerge from the relationships between elements and the force acting on them.
 - **Give absence a presence.** What disappears matters as much as what remains. Empty space is part of the work.
 - **Keep the rules consistent, not the results.** Each piece should be a different outcome of the same underlying process.
