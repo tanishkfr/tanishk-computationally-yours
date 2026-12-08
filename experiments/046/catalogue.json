@@ -4,8 +4,7 @@
     "title": "Collection A",
     "description": "A cobalt and turquoise field folds down into O above red and orange pigment.",
     "preview": "./evidence/release-previews/hero-collection-A.jpg",
-    "record": "./records/hero-collection-A.json",
-    "print": "./evidence/masters/O_e64c8ec05adf_seed-4_t-0.52_4961x7016.png"
+    "record": "./records/hero-collection-A.json"
   },
   {
     "number": "O–02",
@@ -54,7 +53,6 @@
     "title": "Orange Descent",
     "description": "A bright orange and gold slope reaches toward O over a deep violet bank.",
     "preview": "./evidence/release-previews/daily-968840.jpg",
-    "record": "./records/daily-968840.json",
-    "print": "./evidence/masters/O_5c2fd9719e14_seed-968840_t-0.52_4961x7016.png"
+    "record": "./records/daily-968840.json"
   }
 ]
