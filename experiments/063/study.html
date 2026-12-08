@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>O · 063 Study Harness</title></head>
+<body style="margin:0;background:#111">
+<canvas id="c62" width="420" height="594"></canvas>
+<canvas id="c63" width="420" height="594"></canvas>
+<script type="module">
+  import { createRenderer062 } from '../062/renderer.js';
+  import { createRenderer063 } from './renderer.js';
+  const r62 = createRenderer062(document.getElementById('c62'));
+  const r63 = createRenderer063(document.getElementById('c63'));
+  await Promise.all([r62.whenReady(), r63.whenReady()]);
+  window.study063 = { r62, r63, c62: document.getElementById('c62'), c63: document.getElementById('c63') };
+</script>
+</body>
+</html>
