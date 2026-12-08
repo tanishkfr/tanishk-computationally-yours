@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>064 Study</title></head>
+<body>
+  <canvas id="c63" width="630" height="891"></canvas>
+  <canvas id="c64" width="630" height="891"></canvas>
+  <script type="module">
+    import { createRenderer063 } from '../063/renderer.js';
+    import { createRenderer064 } from './renderer.js';
+    const c63 = document.getElementById('c63');
+    const c64 = document.getElementById('c64');
+    const r63 = createRenderer063(c63);
+    await r63.whenReady();
+    const r64 = createRenderer064(c64);
+    await r64.whenReady();
+    window.study064 = { c63, c64, r63, r64 };
+  </script>
+</body>
+</html>
