@@ -68,7 +68,7 @@ const PRESETS = {
 };
 
 const STORAGE_KEY = 'o-press-062-collection';
-const FIRST_FRAME_TIMEOUT_MS = 5000;
+const FIRST_FRAME_TIMEOUT_MS = 15000;
 const FALLBACK_COUNTDOWN_SEC = 8;
 
 const nextFrame = () => new Promise(resolve => requestAnimationFrame(resolve));
@@ -1469,6 +1469,7 @@ async function bootPress062() {
       $('preset').value = '';
     } else {
       applyConfig(DEFAULTS, STAGE_MOMENTS);
+      clearTimeout(firstFrameTimer);
       await beginManualOrigin();
       $('preset').value = 'seed-150';
     }
@@ -1478,6 +1479,7 @@ async function bootPress062() {
     return;
   }
 
+  if (fallbackTriggered) return;
   clearTimeout(firstFrameTimer);
   ready = true;
   $('art-loading').hidden = true;

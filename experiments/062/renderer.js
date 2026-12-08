@@ -291,10 +291,9 @@ export function createRenderer062(canvas, options = {}) {
     };
   }
 
-  // Compile default programs eagerly so shader failures surface immediately on boot.
+  // Compile only the default t = 0.52 still program on boot so startup stays fast on D3D11/integrated GPUs.
+  // Motion programs (pre058, 062) compile lazily on first seek/play.
   getProgram(DEFAULT_VERSION, 'still060');
-  getProgram(DEFAULT_VERSION, 'pre058');
-  getProgram(DEFAULT_VERSION, '062', DEFAULT_ENDING);
 
   function renderFrame(config, width, height, {
     raster = [0, 0, width, height],
