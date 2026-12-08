@@ -596,13 +596,16 @@ async function bootPress062() {
       updateUniverseReadout(cfg, world);
     }
 
-    const state = stateAt(world, cfg.time, cfg.seed, cfg);
     updateStageDisplay(cfg.time);
-    $('ledger').textContent =
-      `Material samples: ${state.active.toLocaleString()} remaining · ${state.consumed.toLocaleString()} consumed · ${state.waiting.toLocaleString()} waiting`;
-    const consumedPercent = state.total ? (state.consumed / state.total) * 100 : 0;
-    $('consumption-progress').value = consumedPercent;
-    $('consumption-value').textContent = `${Math.round(consumedPercent)}%`;
+    let state = null;
+    if (!moving) {
+      state = stateAt(world, cfg.time, cfg.seed, cfg);
+      $('ledger').textContent =
+        `Material samples: ${state.active.toLocaleString()} remaining · ${state.consumed.toLocaleString()} consumed · ${state.waiting.toLocaleString()} waiting`;
+      const consumedPercent = state.total ? (state.consumed / state.total) * 100 : 0;
+      $('consumption-progress').value = consumedPercent;
+      $('consumption-value').textContent = `${Math.round(consumedPercent)}%`;
+    }
     $('renderer-details').dataset.drawMs = drawMs.toFixed(1);
 
     window.studyState = {
@@ -621,11 +624,11 @@ async function bootPress062() {
       height,
       moving,
       stage: stageAt(cfg.time),
-      horizon: state.horizon,
-      consumed: state.consumed,
-      waiting: state.waiting,
-      active: state.active,
-      total: state.total,
+      horizon: state ? state.horizon : window.studyState?.horizon ?? 0,
+      consumed: state ? state.consumed : window.studyState?.consumed ?? 0,
+      waiting: state ? state.waiting : window.studyState?.waiting ?? 0,
+      active: state ? state.active : window.studyState?.active ?? 0,
+      total: state ? state.total : window.studyState?.total ?? 0,
       drawMs,
       renderMs: totalMs,
       gpuRenderer: renderer.gpu,
@@ -804,9 +807,13 @@ async function bootPress062() {
     renderRafId = requestAnimationFrame(() => {
       renderRafId = 0;
       render({ moving: isMoving });
-      buildChapters();
-      if (!isMoving) scheduleUrl();
-      if (activeView === 'collection') void updateThumbnails();
+      if (isMoving) {
+        syncChapterCurrent(Number($('time').value));
+      } else {
+        buildChapters();
+        scheduleUrl();
+        if (activeView === 'collection') void updateThumbnails();
+      }
     });
   }
 
@@ -820,6 +827,13 @@ async function bootPress062() {
     }, 120);
   }
 
+  function syncChapterCurrent(curTime) {
+    const buttons = $('chapters').children;
+    for (let i = 0; i < buttons.length && i < moments.length; i++) {
+      buttons[i].setAttribute('aria-current', String(Math.abs(curTime - moments[i]) < 0.001));
+    }
+  }
+
   function tick(now) {
     if (!playing) return;
     const elapsed = lastFrameTs ? Math.min(100, now - lastFrameTs) : 16.67;
@@ -829,11 +843,12 @@ async function bootPress062() {
     $('time').value = next.toFixed(4);
     syncRange('time');
     render({ moving: next < 1 });
-    buildChapters();
+    syncChapterCurrent(next);
     if (next >= 1) {
       $('time').value = '1';
       syncRange('time');
       stopPlayback({ renderFull: true });
+      syncChapterCurrent(1);
       scheduleUrl();
       announce('Nothing. The universe is exhausted.');
     } else {
@@ -1463,9 +1478,11 @@ async function bootPress062() {
   }
 
   try {
+    await renderer.whenReady(DEFAULT_VERSION, 'still060');
     const fromUrl = urlConfig();
     if (fromUrl) {
       await restore(fromUrl);
+      clearTimeout(firstFrameTimer);
       $('preset').value = '';
     } else {
       applyConfig(DEFAULTS, STAGE_MOMENTS);
@@ -1486,7 +1503,18 @@ async function bootPress062() {
   for (const btn of [...Object.values(modeButtons), $('export-open'), $('present')]) {
     btn.disabled = false;
   }
-  showMode(location.hash === '#collection' ? 'collection' : 'view');
+  if (location.hash === '#collection') {
+    showMode('collection');
+  } else {
+    document.body.dataset.mode = 'view';
+    controls.hidden = true;
+    scene.hidden = false;
+    viewTools.hidden = false;
+    timeline.hidden = false;
+    collectionBar.hidden = true;
+  }
+  // Pre-compile motion shaders in the background so pressing Play or scrubbing never freezes.
+  renderer.warmMotionInBackground(currentEnding());
 
   window.press062 = {
     getConfig: readConfig,

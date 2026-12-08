@@ -148,44 +148,112 @@ function link(gl, vertex, source) {
   };
 }
 
+function startAsyncLink(gl, vertex, source) {
+  const fragment = gl.createShader(gl.FRAGMENT_SHADER);
+  gl.shaderSource(fragment, source);
+  gl.compileShader(fragment);
+  const program = gl.createProgram();
+  gl.attachShader(program, vertex);
+  gl.attachShader(program, fragment);
+  gl.linkProgram(program);
+  return { program, fragment, linked: false, uniforms: new Map(), worldKey: '', seamKey: '' };
+}
+
+function finalizeLink(gl, entry) {
+  if (entry.linked) return entry;
+  const { program, fragment } = entry;
+  if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
+    const fragOk = gl.getShaderParameter(fragment, gl.COMPILE_STATUS);
+    const log = !fragOk
+      ? `062 shader compile failed: ${gl.getShaderInfoLog(fragment) || 'Unknown error'}`
+      : `062 shader link failed: ${gl.getProgramInfoLog(program) || 'Unknown error'}`;
+    gl.deleteShader(fragment);
+    gl.deleteProgram(program);
+    throw new Error(log);
+  }
+  gl.deleteShader(fragment);
+  entry.fragment = null;
+  entry.linked = true;
+  entry.set = (method, name, value) => {
+    if (!entry.uniforms.has(name)) entry.uniforms.set(name, gl.getUniformLocation(program, name));
+    const loc = entry.uniforms.get(name);
+    if (loc !== null) gl[method](loc, value);
+  };
+  return entry;
+}
+
 export function createRenderer062(canvas, options = {}) {
   const gl = canvas.getContext('webgl2', { alpha: false, preserveDrawingBuffer: true });
   if (!gl) throw new Error('WebGL2 is unavailable in this browser.');
 
+  const parallelExt = gl.getExtension('KHR_parallel_shader_compile');
   const debug = gl.getExtension('WEBGL_debug_renderer_info');
   const gpu = gl.getParameter(debug ? debug.UNMASKED_RENDERER_WEBGL : gl.RENDERER) || 'Unknown GPU';
   const isSoftwareGpu = /SwiftShader|llvmpipe|Software|Basic Render/i.test(gpu);
 
   const vertex = compile(gl, gl.VERTEX_SHADER, VERTEX);
   const programs = new Map();
+  const pendingPrograms = new Map();
 
   let cachedWorldKey = '';
   let cachedWorld = null;
   let cachedUniformData = null;
   let cachedSeam = null;
 
-  function getProgram(version, mode, ending = DEFAULT_ENDING) {
+  function shaderSourceFor(version, mode, ending = DEFAULT_ENDING) {
     if (!Object.hasOwn(RENDERER_VERSIONS, version)) {
       throw new Error(`Unknown 062 renderer version: ${version}`);
     }
     if (!Object.hasOwn(NOTHING_ENDINGS, ending)) {
       throw new Error(`Unknown 062 Nothing ending: ${ending}`);
     }
-    const key = mode === '062' ? `${version}:062:${ending}` : `${version}:${mode}`;
-    if (!programs.has(key)) {
-      let src;
-      if (options.forceShaderFail) {
-        src = '#version 300 es\nvoid main() { FORCE_062_SHADER_COMPILE_ERROR; }';
-      } else if (mode === 'still060') {
-        src = fragment060(RENDERER_VERSIONS[version]);
-      } else if (mode === 'pre058') {
-        src = fragment061(version);
-      } else {
-        src = fragment062(version, ending);
-      }
-      programs.set(key, link(gl, vertex, src));
+    if (options.forceShaderFail) {
+      return '#version 300 es\nvoid main() { FORCE_062_SHADER_COMPILE_ERROR; }';
     }
-    return programs.get(key);
+    if (mode === 'still060') return fragment060(RENDERER_VERSIONS[version]);
+    if (mode === 'pre058') return fragment061(version);
+    return fragment062(version, ending);
+  }
+
+  function programKey(version, mode, ending = DEFAULT_ENDING) {
+    return mode === '062' ? `${version}:062:${ending}` : `${version}:${mode}`;
+  }
+
+  // Kick off non-blocking background compilation (uses KHR_parallel_shader_compile when available).
+  function warmProgramAsync(version, mode, ending = DEFAULT_ENDING) {
+    const key = programKey(version, mode, ending);
+    if (programs.has(key) || pendingPrograms.has(key)) return;
+    const src = shaderSourceFor(version, mode, ending);
+    pendingPrograms.set(key, startAsyncLink(gl, vertex, src));
+  }
+
+  function isProgramReady(version, mode, ending = DEFAULT_ENDING) {
+    const key = programKey(version, mode, ending);
+    if (programs.has(key)) return true;
+    const pending = pendingPrograms.get(key);
+    if (!pending) return false;
+    if (parallelExt && !gl.getProgramParameter(pending.program, parallelExt.COMPLETION_STATUS_KHR)) {
+      return false;
+    }
+    pendingPrograms.delete(key);
+    programs.set(key, finalizeLink(gl, pending));
+    return true;
+  }
+
+  function getProgram(version, mode, ending = DEFAULT_ENDING) {
+    const key = programKey(version, mode, ending);
+    if (programs.has(key)) return programs.get(key);
+    if (pendingPrograms.has(key)) {
+      const pending = pendingPrograms.get(key);
+      pendingPrograms.delete(key);
+      const readyProg = finalizeLink(gl, pending);
+      programs.set(key, readyProg);
+      return readyProg;
+    }
+    const src = shaderSourceFor(version, mode, ending);
+    const entry = finalizeLink(gl, startAsyncLink(gl, vertex, src));
+    programs.set(key, entry);
+    return entry;
   }
 
   function ensureWorld(config, active, version) {
@@ -263,7 +331,6 @@ export function createRenderer062(canvas, options = {}) {
       set('uniform2fv', 'u053Seam', seam ? [seam.innerRim, seam.entrySlope] : [0, 0]);
       if (seam) {
         set('uniform1fv', 'u053Angles[0]', seam.angles);
-        seam.finalBoundary = measureIntake(sampleRings(-GUIDE_SAMPLES), seam);
       }
       set('uniform2fv', 'u053GuideRaster', [0, 0]);
       gl.enable(gl.DITHER);
@@ -291,9 +358,44 @@ export function createRenderer062(canvas, options = {}) {
     };
   }
 
-  // Compile only the default t = 0.52 still program on boot so startup stays fast on D3D11/integrated GPUs.
-  // Motion programs (pre058, 062) compile lazily on first seek/play.
-  getProgram(DEFAULT_VERSION, 'still060');
+  // Start compiling the default t = 0.52 still shader immediately (non-blocking when KHR_parallel_shader_compile exists).
+  if (parallelExt && !options.forceShaderFail) {
+    warmProgramAsync(DEFAULT_VERSION, 'still060');
+  } else {
+    getProgram(DEFAULT_VERSION, 'still060');
+  }
+
+  // Wait for a shader to finish compiling off the main thread without freezing UI.
+  async function whenReady(version = DEFAULT_VERSION, mode = 'still060', ending = DEFAULT_ENDING) {
+    warmProgramAsync(version, mode, ending);
+    if (!parallelExt) {
+      getProgram(version, mode, ending);
+      return;
+    }
+    while (!isProgramReady(version, mode, ending)) {
+      await new Promise(resolve => requestAnimationFrame(resolve));
+    }
+  }
+
+  // Background-warm motion shaders after the first frame is visible so pressing Play/scrubbing never freezes.
+  function warmMotionInBackground(ending = DEFAULT_ENDING) {
+    if (!parallelExt) return;
+    const warmNext = () => {
+      warmProgramAsync(DEFAULT_VERSION, '062', ending);
+      const poll062 = () => {
+        try {
+          if (isProgramReady(DEFAULT_VERSION, '062', ending)) {
+            warmProgramAsync(DEFAULT_VERSION, 'pre058');
+          } else {
+            setTimeout(poll062, 120);
+          }
+        } catch { /* Handled if/when rendered */ }
+      };
+      setTimeout(poll062, 120);
+    };
+    if (typeof requestIdleCallback === 'function') requestIdleCallback(warmNext, { timeout: 600 });
+    else setTimeout(warmNext, 250);
+  }
 
   function renderFrame(config, width, height, {
     raster = [0, 0, width, height],
@@ -425,6 +527,9 @@ export function createRenderer062(canvas, options = {}) {
     gl,
     gpu,
     isSoftwareGpu,
+    hasParallelCompile: Boolean(parallelExt),
+    whenReady,
+    warmMotionInBackground,
     renderFrame,
     renderTiled060,
     getWorld: () => cachedWorld,

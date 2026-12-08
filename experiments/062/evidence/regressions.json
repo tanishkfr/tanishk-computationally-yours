@@ -14,13 +14,13 @@
   "perf": {
     "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
     "movingMs": {
-      "median": 8.6,
-      "p95": 9.7
+      "median": 0,
+      "p95": 0.1
     },
-    "movingFps": 116.3,
+    "movingFps": null,
     "pausedMs": {
-      "median": 9.1,
-      "p95": 12.1
+      "median": 5.9,
+      "p95": 29.1
     }
   },
   "modes": {
