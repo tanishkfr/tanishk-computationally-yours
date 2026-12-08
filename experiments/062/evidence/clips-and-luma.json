@@ -1,0 +1,788 @@
+{
+  "inventoryChecks": [
+    {
+      "seed": 150,
+      "snaps": [
+        {
+          "t": 0,
+          "active": 0,
+          "waiting": 24272,
+          "consumed": 0,
+          "total": 24272
+        },
+        {
+          "t": 0.52,
+          "active": 23848,
+          "waiting": 0,
+          "consumed": 424,
+          "total": 24272
+        },
+        {
+          "t": 0.75,
+          "active": 21607,
+          "waiting": 0,
+          "consumed": 2665,
+          "total": 24272
+        },
+        {
+          "t": 0.9,
+          "active": 272,
+          "waiting": 0,
+          "consumed": 24000,
+          "total": 24272
+        },
+        {
+          "t": 0.98,
+          "active": 0,
+          "waiting": 0,
+          "consumed": 24272,
+          "total": 24272
+        },
+        {
+          "t": 1,
+          "active": 0,
+          "waiting": 0,
+          "consumed": 24272,
+          "total": 24272
+        }
+      ]
+    },
+    {
+      "seed": 194,
+      "snaps": [
+        {
+          "t": 0,
+          "active": 0,
+          "waiting": 24272,
+          "consumed": 0,
+          "total": 24272
+        },
+        {
+          "t": 0.52,
+          "active": 23853,
+          "waiting": 0,
+          "consumed": 419,
+          "total": 24272
+        },
+        {
+          "t": 0.75,
+          "active": 21606,
+          "waiting": 0,
+          "consumed": 2666,
+          "total": 24272
+        },
+        {
+          "t": 0.9,
+          "active": 286,
+          "waiting": 0,
+          "consumed": 23986,
+          "total": 24272
+        },
+        {
+          "t": 0.98,
+          "active": 0,
+          "waiting": 0,
+          "consumed": 24272,
+          "total": 24272
+        },
+        {
+          "t": 1,
+          "active": 0,
+          "waiting": 0,
+          "consumed": 24272,
+          "total": 24272
+        }
+      ]
+    },
+    {
+      "seed": 156,
+      "snaps": [
+        {
+          "t": 0,
+          "active": 0,
+          "waiting": 24272,
+          "consumed": 0,
+          "total": 24272
+        },
+        {
+          "t": 0.52,
+          "active": 23846,
+          "waiting": 0,
+          "consumed": 426,
+          "total": 24272
+        },
+        {
+          "t": 0.75,
+          "active": 21605,
+          "waiting": 0,
+          "consumed": 2667,
+          "total": 24272
+        },
+        {
+          "t": 0.9,
+          "active": 200,
+          "waiting": 0,
+          "consumed": 24072,
+          "total": 24272
+        },
+        {
+          "t": 0.98,
+          "active": 0,
+          "waiting": 0,
+          "consumed": 24272,
+          "total": 24272
+        },
+        {
+          "t": 1,
+          "active": 0,
+          "waiting": 0,
+          "consumed": 24272,
+          "total": 24272
+        }
+      ]
+    },
+    {
+      "seed": 216,
+      "snaps": [
+        {
+          "t": 0,
+          "active": 0,
+          "waiting": 24272,
+          "consumed": 0,
+          "total": 24272
+        },
+        {
+          "t": 0.52,
+          "active": 23851,
+          "waiting": 0,
+          "consumed": 421,
+          "total": 24272
+        },
+        {
+          "t": 0.75,
+          "active": 21604,
+          "waiting": 0,
+          "consumed": 2668,
+          "total": 24272
+        },
+        {
+          "t": 0.9,
+          "active": 182,
+          "waiting": 0,
+          "consumed": 24090,
+          "total": 24272
+        },
+        {
+          "t": 0.98,
+          "active": 0,
+          "waiting": 0,
+          "consumed": 24272,
+          "total": 24272
+        },
+        {
+          "t": 1,
+          "active": 0,
+          "waiting": 0,
+          "consumed": 24272,
+          "total": 24272
+        }
+      ]
+    }
+  ],
+  "lumaComparison": [
+    {
+      "seed": 150,
+      "deadBlackSec10s_061": 1.3,
+      "deadBlackSec10s_062": 0,
+      "deadBlackSec36s_061": 4.68,
+      "deadBlackSec36s_062": 0,
+      "keyPoints_061": [
+        {
+          "t": 0.52,
+          "meanLuma": 86.2,
+          "pigmentPct": 99.14
+        },
+        {
+          "t": 0.6,
+          "meanLuma": 81.27,
+          "pigmentPct": 98.93
+        },
+        {
+          "t": 0.7,
+          "meanLuma": 62.48,
+          "pigmentPct": 80.56
+        },
+        {
+          "t": 0.75,
+          "meanLuma": 46.49,
+          "pigmentPct": 64.94
+        },
+        {
+          "t": 0.8,
+          "meanLuma": 27.59,
+          "pigmentPct": 46.05
+        },
+        {
+          "t": 0.85,
+          "meanLuma": 11.02,
+          "pigmentPct": 18.72
+        },
+        {
+          "t": 0.9,
+          "meanLuma": 5.75,
+          "pigmentPct": 0.58
+        },
+        {
+          "t": 0.95,
+          "meanLuma": 5.13,
+          "pigmentPct": 0
+        },
+        {
+          "t": 0.98,
+          "meanLuma": 5.11,
+          "pigmentPct": 0
+        },
+        {
+          "t": 1,
+          "meanLuma": 5.11,
+          "pigmentPct": 0
+        }
+      ],
+      "keyPoints_062": [
+        {
+          "t": 0.52,
+          "meanLuma": 86.2,
+          "pigmentPct": 99.14
+        },
+        {
+          "t": 0.6,
+          "meanLuma": 84.08,
+          "pigmentPct": 99.05
+        },
+        {
+          "t": 0.7,
+          "meanLuma": 57.15,
+          "pigmentPct": 74.74
+        },
+        {
+          "t": 0.75,
+          "meanLuma": 37.89,
+          "pigmentPct": 44.05
+        },
+        {
+          "t": 0.8,
+          "meanLuma": 24.28,
+          "pigmentPct": 21.54
+        },
+        {
+          "t": 0.85,
+          "meanLuma": 16.41,
+          "pigmentPct": 6.28
+        },
+        {
+          "t": 0.9,
+          "meanLuma": 14.29,
+          "pigmentPct": 0.85
+        },
+        {
+          "t": 0.95,
+          "meanLuma": 13.99,
+          "pigmentPct": 0.06
+        },
+        {
+          "t": 0.98,
+          "meanLuma": 13.98,
+          "pigmentPct": 0
+        },
+        {
+          "t": 1,
+          "meanLuma": 13.98,
+          "pigmentPct": 0
+        }
+      ]
+    },
+    {
+      "seed": 194,
+      "deadBlackSec10s_061": 1.3,
+      "deadBlackSec10s_062": 0,
+      "deadBlackSec36s_061": 4.68,
+      "deadBlackSec36s_062": 0,
+      "keyPoints_061": [
+        {
+          "t": 0.52,
+          "meanLuma": 83.83,
+          "pigmentPct": 97.83
+        },
+        {
+          "t": 0.6,
+          "meanLuma": 76.26,
+          "pigmentPct": 92.25
+        },
+        {
+          "t": 0.7,
+          "meanLuma": 54.03,
+          "pigmentPct": 76.08
+        },
+        {
+          "t": 0.75,
+          "meanLuma": 36.13,
+          "pigmentPct": 57.93
+        },
+        {
+          "t": 0.8,
+          "meanLuma": 20.96,
+          "pigmentPct": 36.91
+        },
+        {
+          "t": 0.85,
+          "meanLuma": 9.49,
+          "pigmentPct": 10.38
+        },
+        {
+          "t": 0.9,
+          "meanLuma": 5.58,
+          "pigmentPct": 0.58
+        },
+        {
+          "t": 0.95,
+          "meanLuma": 5.12,
+          "pigmentPct": 0
+        },
+        {
+          "t": 0.98,
+          "meanLuma": 5.11,
+          "pigmentPct": 0
+        },
+        {
+          "t": 1,
+          "meanLuma": 5.11,
+          "pigmentPct": 0
+        }
+      ],
+      "keyPoints_062": [
+        {
+          "t": 0.52,
+          "meanLuma": 83.83,
+          "pigmentPct": 97.83
+        },
+        {
+          "t": 0.6,
+          "meanLuma": 86.3,
+          "pigmentPct": 97.9
+        },
+        {
+          "t": 0.7,
+          "meanLuma": 65.67,
+          "pigmentPct": 80.36
+        },
+        {
+          "t": 0.75,
+          "meanLuma": 51.67,
+          "pigmentPct": 58.72
+        },
+        {
+          "t": 0.8,
+          "meanLuma": 34.9,
+          "pigmentPct": 31.96
+        },
+        {
+          "t": 0.85,
+          "meanLuma": 22.94,
+          "pigmentPct": 12.63
+        },
+        {
+          "t": 0.9,
+          "meanLuma": 15.07,
+          "pigmentPct": 2.58
+        },
+        {
+          "t": 0.95,
+          "meanLuma": 13.98,
+          "pigmentPct": 0.01
+        },
+        {
+          "t": 0.98,
+          "meanLuma": 13.98,
+          "pigmentPct": 0
+        },
+        {
+          "t": 1,
+          "meanLuma": 13.98,
+          "pigmentPct": 0
+        }
+      ]
+    },
+    {
+      "seed": 156,
+      "deadBlackSec10s_061": 1.3,
+      "deadBlackSec10s_062": 0,
+      "deadBlackSec36s_061": 4.68,
+      "deadBlackSec36s_062": 0,
+      "keyPoints_061": [
+        {
+          "t": 0.52,
+          "meanLuma": 85.67,
+          "pigmentPct": 98.69
+        },
+        {
+          "t": 0.6,
+          "meanLuma": 74.46,
+          "pigmentPct": 98.05
+        },
+        {
+          "t": 0.7,
+          "meanLuma": 52.77,
+          "pigmentPct": 75.36
+        },
+        {
+          "t": 0.75,
+          "meanLuma": 41.82,
+          "pigmentPct": 60.11
+        },
+        {
+          "t": 0.8,
+          "meanLuma": 26.71,
+          "pigmentPct": 37.23
+        },
+        {
+          "t": 0.85,
+          "meanLuma": 11.21,
+          "pigmentPct": 13.42
+        },
+        {
+          "t": 0.9,
+          "meanLuma": 5.79,
+          "pigmentPct": 0.97
+        },
+        {
+          "t": 0.95,
+          "meanLuma": 5.13,
+          "pigmentPct": 0
+        },
+        {
+          "t": 0.98,
+          "meanLuma": 5.11,
+          "pigmentPct": 0
+        },
+        {
+          "t": 1,
+          "meanLuma": 5.11,
+          "pigmentPct": 0
+        }
+      ],
+      "keyPoints_062": [
+        {
+          "t": 0.52,
+          "meanLuma": 85.67,
+          "pigmentPct": 98.69
+        },
+        {
+          "t": 0.6,
+          "meanLuma": 77.01,
+          "pigmentPct": 98.41
+        },
+        {
+          "t": 0.7,
+          "meanLuma": 51.3,
+          "pigmentPct": 72.35
+        },
+        {
+          "t": 0.75,
+          "meanLuma": 38.21,
+          "pigmentPct": 46.23
+        },
+        {
+          "t": 0.8,
+          "meanLuma": 20.28,
+          "pigmentPct": 17.81
+        },
+        {
+          "t": 0.85,
+          "meanLuma": 15.12,
+          "pigmentPct": 4.37
+        },
+        {
+          "t": 0.9,
+          "meanLuma": 14.07,
+          "pigmentPct": 0.41
+        },
+        {
+          "t": 0.95,
+          "meanLuma": 13.99,
+          "pigmentPct": 0.01
+        },
+        {
+          "t": 0.98,
+          "meanLuma": 13.98,
+          "pigmentPct": 0
+        },
+        {
+          "t": 1,
+          "meanLuma": 13.98,
+          "pigmentPct": 0
+        }
+      ]
+    },
+    {
+      "seed": 216,
+      "deadBlackSec10s_061": 1.1,
+      "deadBlackSec10s_062": 0,
+      "deadBlackSec36s_061": 3.96,
+      "deadBlackSec36s_062": 0,
+      "keyPoints_061": [
+        {
+          "t": 0.52,
+          "meanLuma": 176.07,
+          "pigmentPct": 99.21
+        },
+        {
+          "t": 0.6,
+          "meanLuma": 168.11,
+          "pigmentPct": 99.11
+        },
+        {
+          "t": 0.7,
+          "meanLuma": 124.83,
+          "pigmentPct": 86.51
+        },
+        {
+          "t": 0.75,
+          "meanLuma": 84.34,
+          "pigmentPct": 70.92
+        },
+        {
+          "t": 0.8,
+          "meanLuma": 43.57,
+          "pigmentPct": 47.28
+        },
+        {
+          "t": 0.85,
+          "meanLuma": 15.52,
+          "pigmentPct": 21.11
+        },
+        {
+          "t": 0.9,
+          "meanLuma": 6.59,
+          "pigmentPct": 3.67
+        },
+        {
+          "t": 0.95,
+          "meanLuma": 5.16,
+          "pigmentPct": 0
+        },
+        {
+          "t": 0.98,
+          "meanLuma": 5.11,
+          "pigmentPct": 0
+        },
+        {
+          "t": 1,
+          "meanLuma": 5.11,
+          "pigmentPct": 0
+        }
+      ],
+      "keyPoints_062": [
+        {
+          "t": 0.52,
+          "meanLuma": 176.07,
+          "pigmentPct": 99.21
+        },
+        {
+          "t": 0.6,
+          "meanLuma": 173.58,
+          "pigmentPct": 99.1
+        },
+        {
+          "t": 0.7,
+          "meanLuma": 149.57,
+          "pigmentPct": 92.29
+        },
+        {
+          "t": 0.75,
+          "meanLuma": 116.17,
+          "pigmentPct": 78.65
+        },
+        {
+          "t": 0.8,
+          "meanLuma": 56.4,
+          "pigmentPct": 42.88
+        },
+        {
+          "t": 0.85,
+          "meanLuma": 22.46,
+          "pigmentPct": 13.24
+        },
+        {
+          "t": 0.9,
+          "meanLuma": 14.37,
+          "pigmentPct": 1.31
+        },
+        {
+          "t": 0.95,
+          "meanLuma": 14.02,
+          "pigmentPct": 0.12
+        },
+        {
+          "t": 0.98,
+          "meanLuma": 13.99,
+          "pigmentPct": 0.03
+        },
+        {
+          "t": 1,
+          "meanLuma": 13.98,
+          "pigmentPct": 0
+        }
+      ]
+    }
+  ],
+  "clipsReport": [
+    {
+      "seed": 150,
+      "handoff058": {
+        "d_57_58": 5.1791,
+        "d_58_59": 6.6245,
+        "d_59_60": 5.4985
+      },
+      "clip10s": {
+        "file": "experiments/062/evidence/clips/062-10s-seed-150.mp4",
+        "sizeKB": 1124,
+        "frames": 300,
+        "fps": 30,
+        "maxVoidRgb": 0,
+        "frameDeltaRgb": {
+          "mean": 3.107,
+          "median": 3.037,
+          "p95": 7.609,
+          "max": 9.112
+        }
+      },
+      "clip052to1": {
+        "file": "experiments/062/evidence/clips/062-052to1-seed-150.mp4",
+        "sizeKB": 686,
+        "frames": 180,
+        "fps": 30,
+        "maxVoidRgb": 0,
+        "frameDeltaRgb": null
+      },
+      "clip36s": {
+        "file": "experiments/062/evidence/clips/062-36s-seed-150.mp4",
+        "sizeKB": 1703,
+        "frames": 720,
+        "fps": 20,
+        "maxVoidRgb": 0,
+        "frameDeltaRgb": null
+      }
+    },
+    {
+      "seed": 194,
+      "handoff058": {
+        "d_57_58": 5.7511,
+        "d_58_59": 12.1495,
+        "d_59_60": 5.4629
+      },
+      "clip10s": {
+        "file": "experiments/062/evidence/clips/062-10s-seed-194.mp4",
+        "sizeKB": 948,
+        "frames": 300,
+        "fps": 30,
+        "maxVoidRgb": 0,
+        "frameDeltaRgb": {
+          "mean": 3.107,
+          "median": 2.694,
+          "p95": 7.986,
+          "max": 9.909
+        }
+      },
+      "clip052to1": {
+        "file": "experiments/062/evidence/clips/062-052to1-seed-194.mp4",
+        "sizeKB": 661,
+        "frames": 180,
+        "fps": 30,
+        "maxVoidRgb": 0,
+        "frameDeltaRgb": null
+      },
+      "clip36s": {
+        "file": "experiments/062/evidence/clips/062-36s-seed-194.mp4",
+        "sizeKB": 1444,
+        "frames": 720,
+        "fps": 20,
+        "maxVoidRgb": 0,
+        "frameDeltaRgb": null
+      }
+    },
+    {
+      "seed": 156,
+      "handoff058": {
+        "d_57_58": 5.5551,
+        "d_58_59": 6.488,
+        "d_59_60": 5.6034
+      },
+      "clip10s": {
+        "file": "experiments/062/evidence/clips/062-10s-seed-156.mp4",
+        "sizeKB": 949,
+        "frames": 300,
+        "fps": 30,
+        "maxVoidRgb": 0,
+        "frameDeltaRgb": {
+          "mean": 2.932,
+          "median": 2.721,
+          "p95": 7.522,
+          "max": 8.479
+        }
+      },
+      "clip052to1": {
+        "file": "experiments/062/evidence/clips/062-052to1-seed-156.mp4",
+        "sizeKB": 631,
+        "frames": 180,
+        "fps": 30,
+        "maxVoidRgb": 0,
+        "frameDeltaRgb": null
+      },
+      "clip36s": {
+        "file": "experiments/062/evidence/clips/062-36s-seed-156.mp4",
+        "sizeKB": 1452,
+        "frames": 720,
+        "fps": 20,
+        "maxVoidRgb": 0,
+        "frameDeltaRgb": null
+      }
+    },
+    {
+      "seed": 216,
+      "handoff058": {
+        "d_57_58": 7.6698,
+        "d_58_59": 9.0077,
+        "d_59_60": 7.3907
+      },
+      "clip10s": {
+        "file": "experiments/062/evidence/clips/062-10s-seed-216.mp4",
+        "sizeKB": 2115,
+        "frames": 300,
+        "fps": 30,
+        "maxVoidRgb": 0,
+        "frameDeltaRgb": {
+          "mean": 5.4,
+          "median": 4.817,
+          "p95": 15.428,
+          "max": 18.13
+        }
+      },
+      "clip052to1": {
+        "file": "experiments/062/evidence/clips/062-052to1-seed-216.mp4",
+        "sizeKB": 1508,
+        "frames": 180,
+        "fps": 30,
+        "maxVoidRgb": 0,
+        "frameDeltaRgb": null
+      },
+      "clip36s": {
+        "file": "experiments/062/evidence/clips/062-36s-seed-216.mp4",
+        "sizeKB": 3266,
+        "frames": 720,
+        "fps": 20,
+        "maxVoidRgb": 0,
+        "frameDeltaRgb": null
+      }
+    }
+  ]
+}

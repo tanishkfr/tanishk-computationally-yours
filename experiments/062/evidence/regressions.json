@@ -1,0 +1,87 @@
+{
+  "a2Parity": [
+    {
+      "seed": 150,
+      "pixelSha256": "0daa722bb2146379bddbb36970672c4dc651b8c3293d63aaaac4a22dc49e1d8b",
+      "matched060": true
+    },
+    {
+      "seed": 216,
+      "pixelSha256": "a5c20274f932db5102f2801db52ffdee65fae272956cf03c87e0e8e03520ea1c",
+      "matched060": true
+    }
+  ],
+  "perf": {
+    "gpu": "ANGLE (NVIDIA, Vulkan 1.4.329 (NVIDIA NVIDIA GeForce RTX 4060 Laptop GPU (0x000028E0)), NVIDIA)",
+    "movingMs": {
+      "median": 8.6,
+      "p95": 9.7
+    },
+    "movingFps": 116.3,
+    "pausedMs": {
+      "median": 9.1,
+      "p95": 12.1
+    }
+  },
+  "modes": {
+    "genesisVersion": "062-consumption-v1",
+    "imported046Record": {
+      "seed": 4,
+      "time": 0.52
+    }
+  },
+  "axe": {
+    "view": {
+      "seriousCount": 0,
+      "totalViolations": 0,
+      "passes": 40
+    },
+    "create": {
+      "seriousCount": 0,
+      "totalViolations": 0,
+      "passes": 42
+    },
+    "collection": {
+      "seriousCount": 0,
+      "totalViolations": 0,
+      "passes": 38
+    }
+  },
+  "layouts": [
+    {
+      "width": 375,
+      "height": 812,
+      "overflowX": 0,
+      "canvasVisible": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "overflowX": 0,
+      "canvasVisible": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "overflowX": 0,
+      "canvasVisible": true
+    }
+  ],
+  "fallbacks": {
+    "noWebGL2": {
+      "triggered": true,
+      "reason": "WebGL2 / shader initialization failed: WebGL2 is unavailable in this browser.",
+      "classicHref": "../046/"
+    },
+    "shaderFail": {
+      "triggered": true,
+      "reason": "WebGL2 / shader initialization failed: 062 shader compile failed: ERROR: 0:2: 'FORCE_062_SHADER_COMPILE_ERROR' : undeclared identifier\n",
+      "classicHref": "../046/"
+    }
+  },
+  "classic046": {
+    "ok": true,
+    "seed": 4,
+    "time": 0.52
+  }
+}
