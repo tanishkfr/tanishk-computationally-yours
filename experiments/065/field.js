@@ -7,6 +7,7 @@ import { PIGMENT_COLUMNS, PIGMENT_ROWS, PIGMENT_ATLAS_ROWS } from './pigment-isl
 
 export { DEFAULT_ENDING, DEFAULT_VERSION, NOTHING_ENDINGS, RENDERER_VERSIONS, openingFor };
 export const OPENING_065 = OPENING_064;
+const PRINT_SAFE = '060-surface-finish-printsafe-v1';
 
 export function vertex065(shader) {
   const functions = ['wrapPhase', 'farSide', 'bendMiddle', 'motionCurlScale062',
@@ -39,11 +40,14 @@ void main() {
 }
 
 export function fragment065(version = DEFAULT_VERSION, ending = DEFAULT_ENDING) {
-  const shader = fragment064(version, ending);
+  // 063 expects the regular output line, which the older print-safe
+  // shader replaces. Apply the same lift after assembling the 065 rim.
+  const printSafe = version === PRINT_SAFE;
+  const shader = fragment064(printSafe ? DEFAULT_VERSION : version, ending);
   const anchor = 'float gapStrength = clamp(0.86 * tear059 * (1.0 - threadMask), 0.0, 0.88);';
   if (shader.split(anchor).length !== 2) throw new Error('Expected one pigment strand block');
 
-  return shader.replace('#version 300 es', '#version 300 es\nflat in highp float inletPhase065;\nuniform highp int u065Islands;')
+  const flowShader = shader.replace('#version 300 es', '#version 300 es\nflat in highp float inletPhase065;\nuniform highp int u065Islands;')
     .replace('  vec2 delta = page - uSink;', /* glsl */ `
   bool pigmentAtlas = u053GuideRaster.x > 0.0 && gl_FragCoord.y >= ${GUIDE_ROWS}.0;
   if (pigmentAtlas) {
@@ -74,4 +78,20 @@ export function fragment065(version = DEFAULT_VERSION, ending = DEFAULT_ENDING) 
         * mix(1.0, 0.62, smoothstep(0.56, 0.79, strandField));
       float originalGap = clamp(0.86 * tear059 * (1.0 - threadMask), 0.0, 0.88);
       float gapStrength = mix(originalGap, 0.91, strandLoss);`);
+
+  if (!printSafe) return flowShader;
+  const output = '  fragColor = vec4(clamp(colour * coverage * deposit * voidEat063, 0.0, 1.0), 1.0);';
+  if (flowShader.split(output).length !== 2) throw new Error('Expected one 065 print output');
+  return flowShader.replace(output, /* glsl */ `
+  vec3 ink065 = clamp(colour * deposit, 0.0, 1.0);
+  float printZone065 = 1.0 - smoothstep(1.75, 2.35, rRatio059);
+  float inkLuma065 = dot(ink065, vec3(0.2126, 0.7152, 0.0722));
+  if (printZone065 > 0.012 && inkLuma065 < 0.22 && pigmentRemain062 > 0.001) {
+    float lift065 = max(0.0, 0.082 * printZone065 - inkLuma065)
+      + 0.018 * printZone065 * exp(-inkLuma065 / 0.055);
+    vec3 inkHue065 = inkLuma065 > 0.012
+      ? ink065 / inkLuma065 : vec3(0.92, 0.96, 1.06);
+    ink065 = clamp(ink065 + inkHue065 * lift065, 0.0, 1.0);
+  }
+  fragColor = vec4(clamp(ink065 * coverage * voidEat063, 0.0, 1.0), 1.0);`);
 }
