@@ -1,0 +1,34 @@
+[
+  {
+    "seed": 150,
+    "number": "t = 0.52",
+    "title": "Seed 150",
+    "description": "Seed 150 at Everything (t = 0.52), opening 22.4 mm.",
+    "preview": "../061/previews/seed-150.jpg",
+    "record": "../062/records/seed-150.json"
+  },
+  {
+    "seed": 194,
+    "number": "t = 0.52",
+    "title": "Seed 194",
+    "description": "Seed 194 at Everything (t = 0.52), opening 22.4 mm.",
+    "preview": "../061/previews/seed-194.jpg",
+    "record": "../062/records/seed-194.json"
+  },
+  {
+    "seed": 156,
+    "number": "t = 0.52",
+    "title": "Seed 156",
+    "description": "Seed 156 at Everything (t = 0.52), opening 22.4 mm.",
+    "preview": "../061/previews/seed-156.jpg",
+    "record": "../062/records/seed-156.json"
+  },
+  {
+    "seed": 216,
+    "number": "t = 0.52",
+    "title": "Seed 216",
+    "description": "Seed 216 at Everything (t = 0.52), opening 22.4 mm.",
+    "preview": "../061/previews/seed-216.jpg",
+    "record": "../062/records/seed-216.json"
+  }
+]
