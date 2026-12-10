@@ -10,13 +10,14 @@ import { findPigmentIslands, PIGMENT_ATLAS_ROWS } from './pigment-islands.js';
 import {
   DEFAULT_ENDING,
   DEFAULT_VERSION,
+  MATERIAL_PASSES,
   NOTHING_ENDINGS,
   OPENING_065,
   RENDERER_VERSIONS,
   fragment065,
   vertex065,
   openingFor,
-} from './field.js';
+} from './field.js?v=2';
 
 const STUDY_INLETS = new Map([[53552, 334], [432880, 30], [777606, 176], [65783, 130], [878404, 204]]);
 const OPENING_SETTINGS = OPENING_WORLD_KEY.slice(OPENING_WORLD_KEY.indexOf('|'));
@@ -126,6 +127,13 @@ export function createRenderer065(canvas, options = {}) {
   const debug = gl.getExtension('WEBGL_debug_renderer_info');
   const gpu = gl.getParameter(debug ? debug.UNMASKED_RENDERER_WEBGL : gl.RENDERER) || 'Unknown GPU';
   const isSoftwareGpu = /SwiftShader|llvmpipe|Software|Basic Render/i.test(gpu);
+  const split = /Direct3D11|Unknown GPU|WebKit WebGL/i.test(gpu)
+    && Boolean(gl.getExtension('EXT_color_buffer_float'));
+  const drawPass = split ? 'finish' : 'combined';
+  const pigmentTextures = split ? [gl.createTexture(), gl.createTexture()] : [];
+  const pigmentBuffer = split ? gl.createFramebuffer() : null;
+  let pigmentWidth = 0;
+  let pigmentHeight = 0;
 
   const vertex = compile(gl, gl.VERTEX_SHADER, vertex065(fragment065()));
   const programs = new Map();
@@ -138,21 +146,26 @@ export function createRenderer065(canvas, options = {}) {
   let cachedInlet = 0;
   let cachedIslands = 0;
 
-  function programKey(version, ending) {
-    return `${version}:${ending}`;
+  function programKey(version, ending, pass) {
+    // The six pigment programs run before surface finish and ending.
+    return MATERIAL_PASSES.includes(pass) ? pass : `${version}:${ending}:${pass}`;
   }
 
-  function warmProgramAsync(version = DEFAULT_VERSION, ending = DEFAULT_ENDING) {
-    const key = programKey(version, ending);
+  function programSource(version, ending, pass) {
+    if (options.forceShaderFail) return '#version 300 es\nvoid main() { FORCE_065_SHADER_COMPILE_ERROR; }';
+    return MATERIAL_PASSES.includes(pass)
+      ? fragment065(DEFAULT_VERSION, DEFAULT_ENDING, pass)
+      : fragment065(version, ending, pass);
+  }
+
+  function warmProgramAsync(version, ending, pass) {
+    const key = programKey(version, ending, pass);
     if (programs.has(key) || pendingPrograms.has(key)) return;
-    const src = options.forceShaderFail
-      ? '#version 300 es\nvoid main() { FORCE_065_SHADER_COMPILE_ERROR; }'
-      : fragment065(version, ending);
-    pendingPrograms.set(key, startAsyncLink(gl, vertex, src));
+    pendingPrograms.set(key, startAsyncLink(gl, vertex, programSource(version, ending, pass)));
   }
 
-  function isProgramReady(version = DEFAULT_VERSION, ending = DEFAULT_ENDING) {
-    const key = programKey(version, ending);
+  function isProgramReady(version, ending, pass) {
+    const key = programKey(version, ending, pass);
     if (programs.has(key)) return true;
     const pending = pendingPrograms.get(key);
     if (!pending) return false;
@@ -164,8 +177,8 @@ export function createRenderer065(canvas, options = {}) {
     return true;
   }
 
-  function getProgram(version = DEFAULT_VERSION, ending = DEFAULT_ENDING) {
-    const key = programKey(version, ending);
+  function getProgram(version, ending, pass) {
+    const key = programKey(version, ending, pass);
     if (programs.has(key)) return programs.get(key);
     if (pendingPrograms.has(key)) {
       const pending = pendingPrograms.get(key);
@@ -174,15 +187,47 @@ export function createRenderer065(canvas, options = {}) {
       programs.set(key, readyProg);
       return readyProg;
     }
-    const src = options.forceShaderFail
-      ? '#version 300 es\nvoid main() { FORCE_065_SHADER_COMPILE_ERROR; }'
-      : fragment065(version, ending);
-    const entry = finalizeLink(gl, startAsyncLink(gl, vertex, src));
+    const entry = finalizeLink(gl, startAsyncLink(gl, vertex, programSource(version, ending, pass)));
     programs.set(key, entry);
     return entry;
   }
 
-  function ensureWorld(config, active, version) {
+  function bindWorld(config, active, worldKey) {
+    gl.useProgram(active.program);
+    const { set } = active;
+    if (active.worldKey !== worldKey) {
+      const u = cachedUniformData;
+      set('uniform4fv', 'uColonyPos[0]', u.shapes);
+      set('uniform4fv', 'uColonyMeta[0]', u.meta);
+      set('uniform4fv', 'uColonyTone[0]', u.tone);
+      set('uniform1iv', 'uColonyMat[0]', u.materials);
+      set('uniform1i', 'uColonyCount', u.colonyCount);
+      set('uniform1i', 'uBankCount', u.bankCount);
+      set('uniform1i', 'uMaterialStudy', -1);
+      set('uniform2fv', 'uSink', CENTRE);
+      set('uniform2fv', 'uSourceSink', u.sourceSink);
+      set('uniform2fv', 'uOpening', OPENING);
+      set('uniform4fv', 'uGesture', u.gesture);
+      active.worldKey = worldKey;
+    }
+    set('uniform1i', 'uSeed', config.seed);
+    set('uniform1f', 'uMarkScale', config.markScale ?? 1);
+    set('uniform1f', 'uRichness', config.richness ?? 1);
+  }
+
+  function bindIntake(active, worldKey) {
+    if (active.seamKey === worldKey) return;
+    const { set } = active;
+    const seam = cachedSeam || null;
+    set('uniform2fv', 'u053Seam', seam ? [seam.innerRim, seam.entrySlope] : [0, 0]);
+    if (seam) set('uniform1fv', 'u053Angles[0]', seam.angles);
+    set('uniform2fv', 'u053GuideRaster', [0, 0]);
+    set('uniform1f', 'u065Inlet', cachedInlet);
+    set('uniform1i', 'u065Islands', cachedIslands);
+    active.seamKey = worldKey;
+  }
+
+  function ensureWorld(config, active, materials, version) {
     const cConfig = { ...config, study: 'C' };
     const worldKey = makeWorldKey(cConfig);
     let rebuiltWorld = false;
@@ -217,27 +262,6 @@ export function createRenderer065(canvas, options = {}) {
       cachedSeam = null;
     }
 
-    const { set } = active;
-    if (active.worldKey !== worldKey) {
-      const u = cachedUniformData;
-      set('uniform4fv', 'uColonyPos[0]', u.shapes);
-      set('uniform4fv', 'uColonyMeta[0]', u.meta);
-      set('uniform4fv', 'uColonyTone[0]', u.tone);
-      set('uniform1iv', 'uColonyMat[0]', u.materials);
-      set('uniform1i', 'uColonyCount', u.colonyCount);
-      set('uniform1i', 'uBankCount', u.bankCount);
-      set('uniform1i', 'uMaterialStudy', -1);
-      set('uniform2fv', 'uSink', CENTRE);
-      set('uniform2fv', 'uSourceSink', u.sourceSink);
-      set('uniform2fv', 'uOpening', OPENING);
-      set('uniform4fv', 'uGesture', u.gesture);
-      active.worldKey = worldKey;
-    }
-
-    set('uniform1i', 'uSeed', config.seed);
-    set('uniform1f', 'uMarkScale', config.markScale ?? 1);
-    set('uniform1f', 'uRichness', config.richness ?? 1);
-
     if (cachedSeam === null && version === DEFAULT_VERSION && worldKey === OPENING_WORLD_KEY && !options.liveGuide) {
       cachedSeam = OPENING_INTAKE;
       cachedInlet = measureInlet(cachedSeam, cachedUniformData.gesture);
@@ -245,36 +269,27 @@ export function createRenderer065(canvas, options = {}) {
     }
 
     if (cachedSeam === null) {
-      set('uniform1f', 'uTime', 0.52);
       canvas.width = GUIDE_SAMPLES;
       const guideHeight = GUIDE_ROWS + PIGMENT_ATLAS_ROWS;
       canvas.height = guideHeight;
       gl.viewport(0, 0, GUIDE_SAMPLES, guideHeight);
-      set('uniform4fv', 'uNativeRaster', [0, 0, 1260, 1782]);
-      set('uniform1f', 'uNativeTileHeight', GUIDE_ROWS);
       const pixels = new Uint8Array(4 * GUIDE_SAMPLES * guideHeight);
       gl.disable(gl.DITHER);
-      set('uniform2fv', 'u053GuideRaster', [GUIDE_SAMPLES, GUIDE_STEP]);
-      gl.drawArrays(gl.TRIANGLES, 0, 3);
-      gl.readPixels(0, 0, GUIDE_SAMPLES, guideHeight, gl.RGBA, gl.UNSIGNED_BYTE, pixels);
+      try {
+        drawArtwork(config, active, materials, GUIDE_SAMPLES, guideHeight, [0, 0, 1260, 1782], {
+          time: 0.52, tileHeight: GUIDE_ROWS, guide: [GUIDE_SAMPLES, GUIDE_STEP],
+        });
+        gl.readPixels(0, 0, GUIDE_SAMPLES, guideHeight, gl.RGBA, gl.UNSIGNED_BYTE, pixels);
+      } finally {
+        gl.enable(gl.DITHER);
+      }
       const seam = findIntake(pixels, true);
-      set('uniform2fv', 'u053GuideRaster', [0, 0]);
-      gl.enable(gl.DITHER);
       cachedSeam = seam || false;
       cachedIslands = findPigmentIslands(pixels);
       const proofDegrees = STUDY_INLETS.get(config.seed);
       cachedInlet = worldKey.endsWith(OPENING_SETTINGS) && proofDegrees !== undefined
         ? proofDegrees * Math.PI / 180
         : measureInlet(seam, cachedUniformData.gesture);
-    }
-    if (active.seamKey !== worldKey) {
-      const seam = cachedSeam || null;
-      set('uniform2fv', 'u053Seam', seam ? [seam.innerRim, seam.entrySlope] : [0, 0]);
-      if (seam) set('uniform1fv', 'u053Angles[0]', seam.angles);
-      set('uniform2fv', 'u053GuideRaster', [0, 0]);
-      set('uniform1f', 'u065Inlet', cachedInlet);
-      set('uniform1i', 'u065Islands', cachedIslands);
-      active.seamKey = worldKey;
     }
 
     return {
@@ -293,16 +308,19 @@ export function createRenderer065(canvas, options = {}) {
     };
   }
 
-  if (parallelExt && !options.forceShaderFail) warmProgramAsync(DEFAULT_VERSION, DEFAULT_ENDING);
-  else getProgram(DEFAULT_VERSION, DEFAULT_ENDING);
+  const passes = split ? [...MATERIAL_PASSES, drawPass] : [drawPass];
+  for (const pass of passes) {
+    if (parallelExt && !options.forceShaderFail) warmProgramAsync(DEFAULT_VERSION, DEFAULT_ENDING, pass);
+    else getProgram(DEFAULT_VERSION, DEFAULT_ENDING, pass);
+  }
 
   async function whenReady(version = DEFAULT_VERSION, ending = DEFAULT_ENDING) {
-    warmProgramAsync(version, ending);
+    for (const pass of passes) warmProgramAsync(version, ending, pass);
     if (!parallelExt) {
-      getProgram(version, ending);
+      for (const pass of passes) getProgram(version, ending, pass);
       return;
     }
-    while (!isProgramReady(version, ending)) {
+    while (passes.map(pass => isProgramReady(version, ending, pass)).includes(false)) {
       await new Promise(resolve => requestAnimationFrame(resolve));
     }
   }
@@ -311,24 +329,79 @@ export function createRenderer065(canvas, options = {}) {
     // 063 uses one unified shader for all t in [0, 1], so motion is already warm after boot.
   }
 
+  function drawPassWithRaster(config, active, raster, { time, tileHeight, guide }, slot) {
+    bindWorld(config, active, cachedWorldKey);
+    if (cachedSeam !== null) bindIntake(active, cachedWorldKey);
+    const { set } = active;
+    if (slot !== undefined) set('uniform1i', 'u065PigmentSlot', slot);
+    set('uniform2fv', 'u053GuideRaster', guide);
+    set('uniform1f', 'uTime', time);
+    set('uniform4fv', 'uNativeRaster', raster);
+    set('uniform1f', 'uNativeTileHeight', tileHeight);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+  }
+
+  function resizePigmentTextures(width, height) {
+    if (width === pigmentWidth && height === pigmentHeight) return;
+    for (const texture of pigmentTextures) {
+      gl.bindTexture(gl.TEXTURE_2D, texture);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA32F, width, height, 0, gl.RGBA, gl.FLOAT, null);
+    }
+    pigmentWidth = width;
+    pigmentHeight = height;
+  }
+
+  function drawArtwork(config, active, materials, width, height, raster, frame) {
+    if (materials.length) {
+      gl.activeTexture(gl.TEXTURE0);
+      resizePigmentTextures(width, height);
+      gl.bindTexture(gl.TEXTURE_2D, null);
+      gl.activeTexture(gl.TEXTURE1);
+      gl.bindTexture(gl.TEXTURE_2D, null);
+      gl.bindFramebuffer(gl.FRAMEBUFFER, pigmentBuffer);
+      try {
+        for (const [slot, texture] of pigmentTextures.entries()) {
+          gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, texture, 0);
+          if (gl.checkFramebufferStatus(gl.FRAMEBUFFER) !== gl.FRAMEBUFFER_COMPLETE) {
+            throw new Error('The 065 pigment buffer is unavailable');
+          }
+          gl.clear(gl.COLOR_BUFFER_BIT);
+          for (const material of materials) {
+            drawPassWithRaster(config, material, raster, frame, slot);
+          }
+        }
+      } finally {
+        gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+      }
+      for (const [slot, texture] of pigmentTextures.entries()) {
+        gl.activeTexture(gl.TEXTURE0 + slot);
+        gl.bindTexture(gl.TEXTURE_2D, texture);
+      }
+      gl.useProgram(active.program);
+      active.set('uniform1i', 'u065Pigment', 0);
+      active.set('uniform1i', 'u065Adjacent', 1);
+    }
+    drawPassWithRaster(config, active, raster, frame);
+  }
+
   function renderFrame(config, width, height, {
     raster = [0, 0, width, height],
     version = DEFAULT_VERSION,
     ending = DEFAULT_ENDING,
     checkError = false,
   } = {}) {
-    const active = getProgram(version, ending);
-    gl.useProgram(active.program);
-    const info = ensureWorld(config, active, version);
-    const { set } = active;
+    const active = getProgram(version, ending, drawPass);
+    const materials = split ? MATERIAL_PASSES.map(pass => getProgram(version, ending, pass)) : [];
+    const info = ensureWorld(config, active, materials, version);
 
     if (canvas.width !== width) canvas.width = width;
     if (canvas.height !== height) canvas.height = height;
     gl.viewport(0, 0, width, height);
-    set('uniform1f', 'uTime', config.time ?? 0.52);
-    set('uniform4fv', 'uNativeRaster', raster);
-    set('uniform1f', 'uNativeTileHeight', height);
-    gl.drawArrays(gl.TRIANGLES, 0, 3);
+    drawArtwork(config, active, materials, width, height, raster, {
+      time: config.time ?? 0.52, tileHeight: height, guide: [0, 0],
+    });
     if (checkError) {
       const err = gl.getError();
       if (err !== gl.NO_ERROR) throw new Error(`WebGL render error ${err}.`);

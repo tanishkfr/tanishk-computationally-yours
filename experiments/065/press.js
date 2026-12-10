@@ -18,8 +18,8 @@ import {
   NOTHING_ENDINGS,
   OPENING_065,
   RENDERER_VERSIONS,
-} from './field.js';
-import { createRenderer065, injectPngMetadata } from './renderer.js';
+} from './field.js?v=2';
+import { createRenderer065, injectPngMetadata } from './renderer.js?v=2';
 import { DEFAULT_TIME, STAGE_MOMENTS, advanceTime, nextStageMoment } from './motion.js';
 
 const $ = id => document.getElementById(id);

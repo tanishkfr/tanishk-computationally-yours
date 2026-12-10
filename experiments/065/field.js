@@ -7,6 +7,7 @@ import { PIGMENT_COLUMNS, PIGMENT_ROWS, PIGMENT_ATLAS_ROWS } from './pigment-isl
 
 export { DEFAULT_ENDING, DEFAULT_VERSION, NOTHING_ENDINGS, RENDERER_VERSIONS, openingFor };
 export const OPENING_065 = OPENING_064;
+export const MATERIAL_PASSES = ['material0', 'material1', 'material2', 'material3', 'material4', 'material5'];
 const PRINT_SAFE = '060-surface-finish-printsafe-v1';
 
 export function vertex065(shader) {
@@ -39,7 +40,7 @@ void main() {
 }`;
 }
 
-export function fragment065(version = DEFAULT_VERSION, ending = DEFAULT_ENDING) {
+export function fragment065(version = DEFAULT_VERSION, ending = DEFAULT_ENDING, pass = 'combined') {
   // 063 expects the regular output line, which the older print-safe
   // shader replaces. Apply the same lift after assembling the 065 rim.
   const printSafe = version === PRINT_SAFE;
@@ -47,7 +48,8 @@ export function fragment065(version = DEFAULT_VERSION, ending = DEFAULT_ENDING) 
   const anchor = 'float gapStrength = clamp(0.86 * tear059 * (1.0 - threadMask), 0.0, 0.88);';
   if (shader.split(anchor).length !== 2) throw new Error('Expected one pigment strand block');
 
-  const flowShader = shader.replace('#version 300 es', '#version 300 es\nflat in highp float inletPhase065;\nuniform highp int u065Islands;')
+  const flowShader = shader
+    .replace('#version 300 es', '#version 300 es\nflat in highp float inletPhase065;\nuniform highp int u065Islands;')
     .replace('  vec2 delta = page - uSink;', /* glsl */ `
   bool pigmentAtlas = u053GuideRaster.x > 0.0 && gl_FragCoord.y >= ${GUIDE_ROWS}.0;
   if (pigmentAtlas) {
@@ -79,10 +81,11 @@ export function fragment065(version = DEFAULT_VERSION, ending = DEFAULT_ENDING) 
       float originalGap = clamp(0.86 * tear059 * (1.0 - threadMask), 0.0, 0.88);
       float gapStrength = mix(originalGap, 0.91, strandLoss);`);
 
-  if (!printSafe) return flowShader;
+  const splitShader = splitPigmentPass(flowShader, pass);
+  if (!printSafe || MATERIAL_PASSES.includes(pass)) return splitShader;
   const output = '  fragColor = vec4(clamp(colour * coverage * deposit * voidEat063, 0.0, 1.0), 1.0);';
-  if (flowShader.split(output).length !== 2) throw new Error('Expected one 065 print output');
-  return flowShader.replace(output, /* glsl */ `
+  if (splitShader.split(output).length !== 2) throw new Error('Expected one 065 print output');
+  return splitShader.replace(output, /* glsl */ `
   vec3 ink065 = clamp(colour * deposit, 0.0, 1.0);
   float printZone065 = 1.0 - smoothstep(1.75, 2.35, rRatio059);
   float inkLuma065 = dot(ink065, vec3(0.2126, 0.7152, 0.0722));
@@ -94,4 +97,40 @@ export function fragment065(version = DEFAULT_VERSION, ending = DEFAULT_ENDING) 
     ink065 = clamp(ink065 + inkHue065 * lift065, 0.0, 1.0);
   }
   fragColor = vec4(clamp(ink065 * coverage * voidEat063, 0.0, 1.0), 1.0);`);
+}
+
+function splitPigmentPass(shader, pass) {
+  if (pass === 'combined') return shader;
+  const base = `  float mono;
+  vec3 colour = pigment(lead, source, stirred, tangent, pressure, uMarkScale * fine, detail,
+    0.4, uSeed + 17 * lead, mono).rgb;
+`;
+  const adjacent = `  if (blend > 0.004) {
+    vec3 adjacent = pigment(neighbour, source, stirred, tangent, pressure, uMarkScale * fine, detail,
+      0.4, uSeed + 17 * neighbour, mono).rgb;`;
+  const geometry = shader.replace(base, '');
+  const blend = geometry.indexOf(adjacent);
+  if (!shader.includes(base) || blend < 0) throw new Error('Expected both pigment samples');
+  const material = MATERIAL_PASSES.indexOf(pass);
+  if (material !== -1) {
+    // Each program paints one material. Pixels it does not own leave the
+    // texture intact so all materials can share the same two textures.
+    return (geometry.slice(0, blend) + /* glsl */ `
+  if (u065PigmentSlot == 1 && blend <= 0.004) discard;
+  int pigmentId = u065PigmentSlot == 0 ? lead : neighbour;
+  if (min(uColonyMat[pigmentId], 5) != ${material}) discard;
+  float mono;
+  fragColor = vec4(pigment(pigmentId, source, stirred, tangent, pressure, uMarkScale * fine, detail,
+    0.4, uSeed + 17 * pigmentId, mono).rgb, 1.0);
+}`)
+      .replace('#version 300 es', '#version 300 es\nuniform highp int u065PigmentSlot;')
+      .replace(/if \(matId == ([0-4])\) \{/g, (_, id) =>
+        `if (${Number(id) === material}) {`);
+  }
+  return geometry.replace(adjacent, /* glsl */ `
+  ivec2 pixel065 = ivec2(gl_FragCoord.xy);
+  vec3 colour = texelFetch(u065Pigment, pixel065, 0).rgb;
+  vec3 adjacent = texelFetch(u065Adjacent, pixel065, 0).rgb;
+  if (blend > 0.004) {`)
+    .replace('#version 300 es', '#version 300 es\nuniform highp sampler2D u065Pigment;\nuniform highp sampler2D u065Adjacent;');
 }
