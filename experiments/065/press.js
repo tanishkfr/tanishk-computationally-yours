@@ -493,10 +493,14 @@ async function bootPress065() {
     return Object.hasOwn(RENDERER_VERSIONS, val) ? val : DEFAULT_VERSION;
   }
 
+  function printRenderIdentity(version, ending) {
+    return `${RENDERER_VERSION_065}:${version}:${ending}`;
+  }
+
   async function serialize(cfg, selMoments, origin, version = currentPrintVersion()) {
     const recConfig = { ...cfg, study: 'C' };
     const ending = currentEnding();
-    const renderIdentity = `${RENDERER_VERSION_065}:${version}:${ending}`;
+    const renderIdentity = printRenderIdentity(version, ending);
     const [artId, colId, ...prints] = await Promise.all([
       artworkId(origin, recConfig, renderIdentity),
       collectionId(origin, recConfig, selMoments, renderIdentity),
@@ -1094,7 +1098,7 @@ async function bootPress065() {
         const png = await makePng(width, height, ppi, cfg.time, version, (ti, total) => {
           status.textContent = `Rendering 065 print · tile ${ti + 1}/${total}…`;
         });
-        const id = await artworkId(genesis, { ...cfg, study: 'C' }, version);
+        const id = await artworkId(genesis, { ...cfg, study: 'C' }, printRenderIdentity(version, currentEnding()));
         downloadBlob(png, `O_${id.slice(0, 12)}_seed-${cfg.seed}-${variantTag}_t-${cfg.time}_${width}x${height}.png`);
         status.textContent = `Saved ${width} × ${height} PNG (${version}).`;
       }
