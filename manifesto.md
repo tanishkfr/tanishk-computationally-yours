@@ -19,3 +19,5 @@ If growth leads to emptiness, what has actually been gained?
 - **Allow the system to surprise me.** I will define its conditions without deciding the exact appearance of every output.
 
 The aim is not to make a picture of the end of the universe. It is to build a system that moves towards its own emptiness.
+
+computationally yours,
