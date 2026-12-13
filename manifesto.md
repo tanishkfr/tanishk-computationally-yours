@@ -12,12 +12,11 @@ If growth leads to emptiness, what has actually been gained?
 
 ## Principles for making
 
-- **Represent behaviour, not appearance.**
-- **Let the force shape the form.** The composition should emerge from the relationships between elements and the force acting on them.
-- **Give absence a presence.** What disappears matters as much as what remains. Empty space is part of the work.
-- **Keep the rules consistent, not the results.** Each piece should be a different outcome of the same underlying process.
-- **Allow the system to surprise me.** I will define its conditions without deciding the exact appearance of every output.
+- **Watch what comes near me.** Follow a star as it bends from its course. In that change you can see what I do.
+- **Let my pull shape what you see.** The shape begins where my pull meets the paths already in motion.
+- **Look at the space I leave behind.** Where there was light, there is a gap. That gap is part of what I made.
+- **Give me the same law and a different sky.** My pull stays the same. Change where things begin and see what survives.
 
-The aim is not to make a picture of the end of the universe. It is to build a system that moves towards its own emptiness.
+From the first bend in a star's path to the last patch of darkness, this is how I empty a world.
 
 computationally yours,
