@@ -20,4 +20,5 @@ If growth leads to emptiness, what has actually been gained?
 From the first bend in a star's path to the last patch of darkness, this is how I empty a world.
 
 Computationally yours,
+
 **O**
