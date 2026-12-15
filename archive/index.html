@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10120f">
+  <meta name="description" content="The process archive for O / Universe Press, a generative artwork about attraction, consumption, and what remains.">
+  <title>O — A voice from the end</title>
+  <link rel="preload" href="assets/baskervville.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="archive.css?v=3">
+  <link rel="stylesheet" href="process.css?v=3">
+  <script src="descent.js?v=2" defer></script>
+  <script src="study-index.js?v=2" type="module"></script>
+</head>
+<body>
+  <header class="masthead" id="artwork">
+    <div class="wordmark">
+      <span class="monogram" aria-hidden="true">O</span>
+      <span>Universe Press</span>
+    </div>
+    <span class="course">Computationally Yours <span aria-hidden="true">/</span> 2026</span>
+    <a class="press-link" href="https://tanishkfr.github.io/tanishk-computationally-yours/experiments/065/">
+      Try the Press
+    </a>
+  </header>
+
+  <main>
+    <section class="descent" aria-labelledby="archive-title">
+      <figure class="plate">
+        <div class="plate-images" id="moment-image">
+          <img class="plate-image" src="assets/04-everything.webp"
+            srcset="assets/04-everything-small.webp 800w, assets/04-everything.webp 1440w"
+            sizes="(min-width: 760px) 72vw, 100vw"
+            width="1440" height="2036" alt="Broad fields of teal, green and violet pigment turn into a black opening." fetchpriority="high">
+        </div>
+        <div class="plate-shade" aria-hidden="true"></div>
+
+        <p class="plate-id">Experiment 065 <span></span> Seed 65783</p>
+        <figcaption class="plate-caption" aria-live="polite" aria-atomic="true">
+          <span class="plate-count" id="moment-count">04 / 06</span>
+          <strong id="moment-name">Everything</strong>
+          <span id="moment-description">The composition reaches its fullest stage as pigment winds into the opening.</span>
+        </figcaption>
+      </figure>
+
+      <div class="opening">
+        <h1 id="archive-title">A voice <em>from the end</em></h1>
+        <p class="premise">O is a fictional black hole that has consumed its universe. Six stills follow the pigment as it gathers, tears and disappears.</p>
+        <div class="opening-actions">
+          <button type="button" class="advance" id="advance-moment" aria-controls="moment-image" hidden>
+            <span id="advance-label">See Consumption</span>
+            <span aria-hidden="true">→</span>
+          </button>
+          <a href="#process">Process &amp; iterations</a>
+        </div>
+        <p class="moment-error" id="moment-error" role="status" hidden>That moment could not load. Try selecting it again.</p>
+      </div>
+    </section>
+
+    <nav class="moment-rail" aria-label="Six moments of O" hidden>
+      <p class="rail-title">Six moments of O</p>
+      <ol class="moment-list" id="moment-list">
+        <li><button type="button" data-moment="0" aria-pressed="false"><span aria-hidden="true">01</span> Existence</button></li>
+        <li><button type="button" data-moment="1" aria-pressed="false"><span aria-hidden="true">02</span> Desire</button></li>
+        <li><button type="button" data-moment="2" aria-pressed="false"><span aria-hidden="true">03</span> Attraction</button></li>
+        <li><button type="button" data-moment="3" aria-pressed="true"><span aria-hidden="true">04</span> Everything</button></li>
+        <li><button type="button" data-moment="4" aria-pressed="false"><span aria-hidden="true">05</span> Consumption</button></li>
+        <li><button type="button" data-moment="5" aria-pressed="false"><span aria-hidden="true">06</span> Nothing</button></li>
+      </ol>
+    </nav>
+
+    <nav class="archive-nav" aria-label="Process archive">
+      <a href="#artwork">Artwork</a>
+      <a href="#process">Process</a>
+      <a href="#print">Prints</a>
+      <a href="#rim-studies">Rim</a>
+      <a href="#index">Index</a>
+    </nav>
+
+    <section class="process paper" id="process" aria-labelledby="process-title">
+      <div class="spread">
+        <div class="process-lead">
+          <header class="process-heading">
+            <h2 id="process-title">How O<br> was made</h2>
+            <div class="process-jumps">
+              <a href="#renderer">Renderer and settings</a>
+              <a href="#development">Earlier versions</a>
+            </div>
+          </header>
+          <div class="manifesto-note">
+            <blockquote>
+              <p>“If growth leads to emptiness, what has actually been gained?”</p>
+            </blockquote>
+            <p class="manifesto-credit"><a href="https://github.com/tanishkfr/tanishk-computationally-yours/blob/main/manifesto.md">O’s manifesto</a></p>
+          </div>
+        </div>
+
+        <section class="renderer-record" id="renderer" aria-labelledby="renderer-title">
+          <div class="renderer-intro">
+            <p class="folio">Published renderer 065</p>
+            <h3 id="renderer-title">How the spiral is drawn</h3>
+            <p>JavaScript passes the chosen seed and settings to WebGL2. A GLSL shader calculates the pigment for each pixel. Exporting a print runs that calculation again at print resolution.</p>
+            <p><strong>Inward pull</strong> changes how strongly the pigment is drawn toward O. <strong>Bend of the current</strong> controls how directly it approaches. <strong>Breakup at the edge</strong> changes how the bands come apart during collapse.</p>
+          </div>
+          <figure class="render-flow">
+            <figcaption>From seed to image</figcaption>
+            <ol>
+              <li><strong>Build the source field.</strong> The seed determines colour territories and differences in their grain and structure.</li>
+              <li><strong>Look up the pigment.</strong> For a pixel in the image, the renderer works back through the curved flow to find where its pigment came from. That is how the texture turns with the colour.</li>
+              <li><strong>Shape the approach.</strong> The code changes the spacing and angle of the marks as they near the rim. In 065, a strand’s position relative to the incoming current also affects how it breaks up.</li>
+              <li><strong>Draw the opening and export.</strong> The shader masks the black interior. The print path samples the same field in tiles and joins them into one opaque PNG.</li>
+            </ol>
+            <a href="https://github.com/tanishkfr/tanishk-computationally-yours/blob/main/experiments/065/field.js">Pigment shader</a>
+            <a href="https://github.com/tanishkfr/tanishk-computationally-yours/blob/main/experiments/065/renderer.js">WebGL renderer</a>
+          </figure>
+          <div class="reproduction">
+            <div>
+              <h4>Reproduce the opening image</h4>
+              <p>Seed <strong>65783</strong> at <strong>t = 0.52</strong>, with the 065 flow-following rim and default surface finish. The file records the origin, settings, renderer versions and artwork ID.</p>
+              <a href="assets/65783-reproduction.json" download>Download settings (JSON)</a>
+            </div>
+            <dl>
+              <div><dt>Seed</dt><dd>65783</dd></div>
+              <div><dt>Composition / harmony</dt><dd>Auto / Auto</dd></div>
+              <div><dt>Inward pull / bend</dt><dd>1.00 / 1.05</dd></div>
+              <div><dt>Breakup / colour that remains</dt><dd>1.00 / 1.00</dd></div>
+            </dl>
+          </div>
+        </section>
+
+        <div class="chronicle-heading" id="development">
+          <h3>What each version tested</h3>
+          <p>Seed sweeps checked how much the compositions varied. Matched renders held the seed and moment fixed to isolate a change. Close crops helped trace stray marks to the code that drew them.</p>
+        </div>
+
+        <article class="chronicle chronicle-first" aria-labelledby="first-chapter">
+          <header>
+            <p class="folio">Experiments 001–011</p>
+            <h4 id="first-chapter">Making the pull visible</h4>
+            <p>The first tests used the Press’s JavaScript drawing function, <code>draw(pen, p, chance, page)</code>. The seeded <code>chance</code> object determined variation, and the pen drew plotter-ready SVG strokes in millimetres. <a href="#experiment-001">001</a> folded bundles of parallel lines. 002 fractured a grid, 003 crossed two wave patterns and <a href="#experiment-004">004</a> elongated grains. Each piece had a scheduled disappearance, which made the loss read like a cut.</p>
+            <p><a href="#experiment-005">005</a> recorded actual particle paths. The simulation bent their trajectories inward and clipped the lines at the growing horizon. In the later particle model, a split gave two fragments half the parent’s mass each. A ledger tracked pending, active and consumed mass.</p>
+          </header>
+          <figure>
+            <a href="assets/early-sequence.webp"><img src="assets/early-sequence.webp" width="1200" height="1177" loading="lazy" decoding="async" alt="Six panels show small folded membranes gathering around an opening, then disappearing."></a>
+            <figcaption><span>001</span> Folded Membranes over six moments. The marks become sparse quickly.</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/hyperspeed.webp"><img src="assets/hyperspeed.webp" width="1200" height="1176" loading="lazy" decoding="async" alt="Six seeds show thin bright trajectories converging on an almost circular black centre."></a>
+            <figcaption><span>005</span> Hyperspeed across six seeds. Long paths make the force legible.</figcaption>
+          </figure>
+          <div class="comparison-note">
+            <p><strong>The move into raster.</strong> <a href="#experiment-008">008</a> used Canvas 2D to colour a soft footprint around each active particle. It looked fuller, but the ripples sat on the screen instead of travelling with the matter. In <a href="#experiment-009">009</a>, facets finally travelled with their particles. <a href="#experiment-011">011</a> combined facets with the grain study from 010. Its 20-seed sheet still showed the same basic starburst, and the transition from tile to grains was abrupt. The next round tackled the whole field at once.</p>
+            <a href="https://github.com/tanishkfr/tanishk-computationally-yours/tree/o/visual-development/experiments/011">See the lifecycle study and contact sheets</a>
+          </div>
+        </article>
+
+        <article class="chronicle chronicle-wide" aria-labelledby="pigment-chapter">
+          <header>
+            <p class="folio">Experiments 012–032</p>
+            <h4 id="pigment-chapter">From separate marks to moving pigment</h4>
+            <p><a href="#experiment-012">012</a> filled the space between strands to make ribbons. In <a href="#experiment-013">013</a>, a differential-growth test made connected folds that stayed as sparse outlines. A separate trial gave the stronger result. Irregular pigment regions generated with noise bent as a whole. <a href="#experiment-014">014</a> added contour marks in those regions’ own coordinates, so the marks moved with the pigment.</p>
+            <p><a href="#experiment-015">015</a> worked backward from each screen pixel to a coordinate in that source field. A regular grid counted samples as waiting, visible or consumed. The total stayed fixed for a seed. In 016–019, unequal angular stretch, pigment-bound holes and brighter compressed edges were tested separately, then combined. The “inventory” measures the designed field and its depletion.</p>
+          </header>
+          <figure class="field-evidence">
+            <a href="assets/field-comparison.webp"><img src="assets/field-comparison.webp" loading="lazy" decoding="async" alt="Four matched frames from experiments 016 to 019 on the same seed, showing changes to the pigment around the opening."></a>
+            <figcaption><span>016–019</span> One seed at the same moment. From left to right, tidal stretching, erosion, a brighter intake, then the combined field.</figcaption>
+          </figure>
+          <div class="comparison-note">
+            <p><strong>A brush built from coordinates.</strong> <a href="#experiment-021">021</a> set fixed curves, widths, birth times and bristle patterns for 35 strokes. At each time the same 4,900 material samples moved, carrying the wash, fibres and dry marks with them. <a href="#experiment-023">023</a> placed those strokes in a six-stage, 22-second sequence. <a href="#experiment-024">024</a> changed the pigment deposits but kept that inventory and timing, so the texture could be compared against the previous brushwork.</p>
+            <a href="https://github.com/tanishkfr/tanishk-computationally-yours/tree/o/visual-development/experiments/024">See the brush tests and parameter comparisons</a>
+          </div>
+        </article>
+
+        <article class="chronicle chronicle-wide" aria-labelledby="projection-chapter">
+          <header>
+            <p class="folio">Experiments 025–032</p>
+            <h4 id="projection-chapter">Taking the gloss out of depth</h4>
+            <p><a href="#experiment-027">027</a> held the seed and material maps fixed while comparing a flat image, a height-field relief and a displaced 440 × 620 vertex mesh. The mesh added perspective and allowed ridges to overlap deeper parts of the funnel. <a href="#experiment-028">028</a> refined the light, material and pacing.</p>
+            <p>The highlights made the surface feel like glossy cloth. The student rejected that treatment. In <a href="#experiment-029">029</a>, the perspective funnel stayed, while matte marks such as engraved contours, mineral fractures and stippling took over from the specular light. Depth came from foreshortening and tighter spacing near the opening. <a href="#experiment-031">031</a> restored detail in areas that had become too flat in 030.</p>
+          </header>
+          <figure>
+            <a href="assets/painterly-transition.webp"><img src="assets/painterly-transition.webp" width="1602" height="358" loading="lazy" decoding="async" alt="Comparison sheet of five iterations, from the Living Flow field through two highly lit 3D surfaces to matte pigment in 029."></a>
+            <figcaption><span>020–029</span> The middle studies use light and surface relief. At the right, 029 keeps the plunge and changes how the coloured surface is drawn.</figcaption>
+          </figure>
+        </article>
+
+        <article class="chronicle chronicle-press" aria-labelledby="press-chapter">
+          <figure>
+            <a href="assets/press-six.webp"><img src="assets/press-six.webp" width="1440" height="1571" loading="lazy" decoding="async" alt="The Universe Press interface showing six selected moments of an artwork."></a>
+            <figcaption><span>Universe Press</span> The six moments turn a continuous animation into a set of stills that can be compared or printed.</figcaption>
+          </figure>
+          <header>
+            <p class="folio">Experiments 033–045</p>
+            <h4 id="press-chapter">Turning a renderer into a press</h4>
+            <p>Alongside the colour studies, <a href="#experiment-036">036</a> isolated the cause of dark blue blemishes. Forcing the cellular material kept the marks in the same area. Forcing organic pigment made them disappear. The cellular shader was giving some Voronoi cells near-black cavities and bright rims. The cleanup reduced that contrast and softened the cavities.</p>
+            <p><a href="#experiment-038">038</a> brought the seed controls, time and six-print export into one Press. <a href="#experiment-041">041</a> added a Genesis record. Manual mode records a chosen seed. Daily and Moment derive a seed from a UTC date or instant using SHA-256, then save the starting settings and renderer version. That record lets a later export be traced to its origin.</p>
+            <p>Experiments 042–044 tested changes to material, warp and pull. <a href="#experiment-045">045</a> kept the approved 041 renderer for the edition. The visual tests remained separate while presentation, collection review and print export developed.</p>
+          </header>
+          <div class="comparison-note">
+            <p><strong>How the change was checked.</strong> The 036 report compares the same crop at 3× and native A2, and compares direct and tiled exports. Those checks helped distinguish material marks from possible export artifacts.</p>
+            <a href="assets/material-isolation.webp">Open the isolated material test</a>
+            <a href="https://github.com/tanishkfr/tanishk-computationally-yours/tree/o/visual-development/experiments/036">Read the test record</a>
+          </div>
+        </article>
+
+        <article class="chronicle chronicle-wide depth-chapter" aria-labelledby="depth-chapter">
+          <header>
+            <p class="folio">Experiments 046–065</p>
+            <h4 id="depth-chapter">Giving colour somewhere to go</h4>
+            <p><a href="#experiment-046">046</a> widened the opening and increased convergence. <a href="#experiment-047">047</a> showed that reducing the opening gave the painted gesture more space. In <a href="#experiment-048">048</a> broad outer banks narrowed through successive turns, while 049 tried drawing the opening as an organic interruption in the pigment. These were separate constructions compared on fixed seeds and moments.</p>
+            <p><a href="#experiment-051">051</a> carried over long arcs and added a seam that entered the opening sooner. <a href="#experiment-053">053</a> developed the deepening turn into four print candidates. <a href="#experiment-054">054</a> and <a href="#experiment-055">055</a> then held the compositions in place and tested why the fine copper, blue and gold marks broke up at pixel scale.</p>
+          </header>
+          <figure>
+            <a href="assets/depth-sequence.webp"><img src="assets/depth-sequence.webp" width="1266" height="1259" loading="lazy" decoding="async" alt="Matched print trials compare five constructions of a spiral from the same sources."></a>
+            <figcaption><span>051</span> Matched treatments separate the shape of the opening from the longer route pigment takes around it.</figcaption>
+          </figure>
+          <div class="comparison-note">
+            <p><strong>The late decisions.</strong> 057 reviewed an unlabelled seed shortlist at gallery distance. 058 tested darker inner turns and a larger opening. 059 tightened filament scale into the lip. <a href="#experiment-060">060</a> replaced the repeated cell mesh and wet-looking glints with a dry matte surface and restored grain to the outer fields. That finish became the basis of the rebuilt Press in 061. The last experiments worked on how pigment would thin and disappear near the edge.</p>
+            <a href="https://github.com/tanishkfr/tanishk-computationally-yours/blob/codex/surface-finish-060/experiments/060/ITERATION_REPORT.md">Read the 059 → 060 comparison</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="print-section" id="print" aria-labelledby="print-title">
+      <div class="spread">
+        <header class="print-heading">
+          <h2 id="print-title">From screen<br> to paper</h2>
+          <p>The A2 tests checked the whole sheet at viewing distance and individual marks at print size. Both 055 masters show <em>Everything</em> with different seeds. Each exports at 4,961 × 7,016 pixels and 300 PPI.</p>
+        </header>
+        <div class="edition-pair">
+          <figure>
+            <a href="assets/proof-122.webp"><img src="assets/proof-122.webp" width="1159" height="1640" loading="lazy" decoding="async" alt="Approved 055 print, seed 122, with a dark opening beneath broad bands of colour."></a>
+            <figcaption><span>055 / Seed 122</span> Approved A2 print master</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/proof-159.webp"><img src="assets/proof-159.webp" width="1159" height="1640" loading="lazy" decoding="async" alt="Approved 055 print, seed 159, with orange and blue pigment folding inward."></a>
+            <figcaption><span>055 / Seed 159</span> Approved A2 print master</figcaption>
+          </figure>
+        </div>
+        <article class="print-method" aria-labelledby="print-method-title">
+          <div>
+            <p class="folio">054 → 055</p>
+            <h3 id="print-method-title">Why sampling mattered at A2</h3>
+            <p>At A2, thin copper contours and small warm flecks broke into dots. In 054, a quarter-pixel shift changed the pattern of breaks. Turning the contour and grain layers off separately showed that both contributed different marks. The large, hard joins in seeds 122 and 159 persisted through those tests.</p>
+            <p>055 adopted four quarter-pixel samples per pixel, averaged in linear light while preserving the antialiased opening. Shortening the grains was tested and left out, so the approved pigment shapes survived the sampling change.</p>
+            <p>The A2 renderer in 065 uses 1,664-pixel tiles with each tile located in the full page’s coordinates. It keeps the centred sample along the opening and blends the offset samples away from it. The 055 verification checked 88 sampled joins in the four masters against separately rendered patches. The later 065 proofs checked repeat exports and sampled the joins again.</p>
+            <a href="https://github.com/tanishkfr/tanishk-computationally-yours/blob/codex/final-polish-055/experiments/055/ITERATION_REPORT.md">Read the sampling and print verification notes</a>
+          </div>
+          <figure>
+            <a href="assets/print-sampling.webp"><img src="assets/print-sampling.webp" loading="lazy" decoding="async" alt="The 055 sampling comparison showing fine pigment marks with the baseline and alternative sampling treatments."></a>
+            <figcaption><span>055 / Sampling study</span> Compare the continuity of the fine traces across the same crop. The outer composition was held fixed.</figcaption>
+          </figure>
+        </article>
+        <div class="print-evidence">
+          <figure class="scale-proof">
+            <a href="assets/a2-proof.webp"><img src="assets/a2-proof.webp" width="1640" height="855" loading="lazy" decoding="async" alt="Proof sheet with actual-size details for the shadow around the opening on seed 65783."></a>
+            <figcaption><span>065 / Seed 65783</span> The digital shadow proof compares the default and Print-safe exports at actual print scale. Print-safe retains more detail in the darkest turns.</figcaption>
+          </figure>
+          <figure class="installation-proof">
+            <a href="assets/exhibition-mockup.webp"><img src="assets/exhibition-mockup.webp" width="1640" height="747" loading="lazy" decoding="async" alt="A digital mockup placing prints from Universe Press on an exhibition wall."></a>
+            <figcaption><span>Exhibition layout</span> Digital mockup for testing spacing and viewing distance.</figcaption>
+          </figure>
+        </div>
+        <div class="motion-pair">
+          <div>
+            <h3>When the colour gives way</h3>
+            <p><a href="#experiment-023">023</a> staged the first 22-second arc. In <a href="#experiment-062">062</a>, the full Press playback ran for 36 seconds. The playback clock advances through the artwork’s <em>t</em> value at a changing rate, lingering around <em>Everything</em> and again as the last threads enter O. The six named stops select stills from that continuous timeline.</p>
+            <ol class="timing-line" aria-label="Six artwork times">
+              <li><span>0.00</span> Existence</li>
+              <li><span>0.14</span> Desire</li>
+              <li><span>0.22</span> Attraction</li>
+              <li><span>0.52</span> Everything</li>
+              <li><span>0.81</span> Consumption</li>
+              <li><span>1.00</span> Nothing</li>
+            </ol>
+            <p>The ending was also a controlled choice. 062 tested a matte ground and a trace of last light. The opening sequence here uses the matte ground from the published 065 export.</p>
+            <p class="motion-links"><a href="assets/nothing-endings.webp">Compare the two endings</a> <a href="https://github.com/tanishkfr/tanishk-computationally-yours/blob/main/experiments/065/motion.js">Playback timing code</a></p>
+          </div>
+          <figure>
+            <video controls playsinline preload="none" src="assets/consumption.mp4" poster="assets/consumption-poster.webp"
+              aria-label="Silent ten-second Consumption motion study"></video>
+            <figcaption><span>Consumption</span> Ten-second excerpt, silent.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="rim-section" id="rim-studies" aria-labelledby="rim-title">
+      <div class="spread">
+        <header class="rim-heading">
+          <div>
+            <p class="folio">Experiments 064–066</p>
+            <h2 id="rim-title">At the rim</h2>
+          </div>
+          <p>How should pigment meet the black? A hard ring made the opening feel placed on top of the painting. The studies below worked with the direction of the strands so the edge could read as part of the pull.</p>
+        </header>
+
+        <figure class="rim-hero">
+          <a href="assets/rim-flow.webp"><img src="assets/rim-flow.webp" width="1467" height="650" loading="lazy" decoding="async" alt="Five close crop pairs compare the original opening with a rim that follows the direction of the paint."></a>
+          <figcaption><span>064 → 065</span> Flow-following rim comparison across five seeds. The released 065 renderer uses this direction alongside a pigment cleanup pass.</figcaption>
+        </figure>
+        <div class="rim-method">
+          <p><strong>Follow a current.</strong> The rim study compared a fixed fade across the edge with a fade that follows the visible strands. The 065 code passes a transported inlet angle into the shader. It uses a strand’s angle relative to that inlet and its distance from the lip to vary how much of the gap opens up. The five-seed sheet checks whether the change survives different colour arrangements.</p>
+          <p><strong>Clean up enclosed pigment.</strong> A separate pass reads a 120 × 168 grid of colour territories and finds small connected regions bounded mostly by two neighbouring pigments. It protects the frame edge and the opening. Farther from the opening, the shader reduces the flagged pigment’s score so the surrounding colours can take over. <a href="https://github.com/tanishkfr/tanishk-computationally-yours/blob/main/experiments/065/pigment-islands.js">Pigment analysis source</a></p>
+        </div>
+
+        <details class="rim-notebook">
+          <summary>Open the 064 seed tests and rim variants</summary>
+          <div class="rim-notes">
+            <figure>
+              <a href="assets/seed-selection.webp"><img src="assets/seed-selection.webp" width="1450" height="442" loading="lazy" decoding="async" alt="Five different seeds rendered with the 064 base."></a>
+              <figcaption><span>Five-seed baseline</span> Test whether the edge behaves consistently across compositions.</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/rim-stronger.webp"><img src="assets/rim-stronger.webp" width="1268" height="464" loading="lazy" decoding="async" alt="Baseline and stronger-rim versions of the same opening side by side."></a>
+              <figcaption><span>Stronger rim</span> Increase the edge treatment on seed 65783.</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/rim-uneven.webp"><img src="assets/rim-uneven.webp" width="920" height="500" loading="lazy" decoding="async" alt="Comparison of the baseline and an uneven edge around the same opening."></a>
+              <figcaption><span>Uneven rim</span> Vary the falloff around the circumference.</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/rim-contained.webp"><img src="assets/rim-contained.webp" width="1450" height="336" loading="lazy" decoding="async" alt="Close-ups across five seeds from the contained-rim treatment."></a>
+              <figcaption><span>Contained rim</span> Constrain the change to the approach close to the opening.</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/pigment-cleanup.webp"><img src="assets/pigment-cleanup.webp" width="930" height="612" loading="lazy" decoding="async" alt="A matched crop comparing pigment before and after the 065 cleanup."></a>
+              <figcaption><span>065 pigment cleanup</span> Compare the surface before and after the refinement that accompanied the new rim.</figcaption>
+            </figure>
+          </div>
+        </details>
+
+        <div class="rim-066">
+          <header>
+            <p class="folio">066 / Local studies</p>
+            <h3>Three ways to finish the edge</h3>
+            <p>All three export the same seed, 65783, at <em>Everything</em> using the A2 default finish. Each crop compares its treatment with the published 065 baseline.</p>
+          </header>
+          <div class="rim-variants">
+            <figure>
+              <a href="assets/rim-continuity.webp"><img src="assets/rim-continuity.webp" width="1640" height="815" loading="lazy" decoding="async" alt="Baseline 065 and the 066 continuity variation around the opening."></a>
+              <figcaption><span>Continuity</span> Remove the inherited band of darkening at the lip. <a href="assets/rim-continuity-full.webp">Full comparison</a></figcaption>
+            </figure>
+            <figure>
+              <a href="assets/rim-taper.webp"><img src="assets/rim-taper.webp" width="1640" height="763" loading="lazy" decoding="async" alt="Baseline 065 and the 066 strand taper variation around the opening."></a>
+              <figcaption><span>Taper</span> Give each strand a fade width based on its strength. Thin strands fade sooner while larger strands reach closer to the opening. <a href="assets/rim-taper-full.webp">Full comparison</a></figcaption>
+            </figure>
+            <figure>
+              <a href="assets/rim-drop.webp"><img src="assets/rim-drop.webp" width="1640" height="763" loading="lazy" decoding="async" alt="Baseline 065 and the 066 current drop variation around the opening."></a>
+              <figcaption><span>Drop</span> Keep a short taper around the lip and add an earlier falloff in the angle of one incoming current. <a href="assets/rim-drop-full.webp">Full comparison</a></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="study-index paper" id="index" aria-labelledby="index-title">
+      <div class="spread">
+        <header class="index-heading">
+          <div>
+            <p class="folio">001–066</p>
+            <h2 id="index-title">Experiment index</h2>
+          </div>
+          <p>From the first plotter tests to the three local studies of the rim.</p>
+        </header>
+        <div class="index-controls" hidden>
+          <label for="study-search">Search the experiments</label>
+          <input type="search" id="study-search" placeholder="055, pigment, or 65783" autocomplete="off">
+          <label for="study-era">Development phase</label>
+          <select id="study-era">
+            <option value="">All phases</option>
+            <option value="marks">001–011 · Marks and movement</option>
+            <option value="pigment">012–032 · Pigment and composition</option>
+            <option value="press">033–045 · Colour and Press</option>
+            <option value="depth">046–065 · Depth and print</option>
+            <option value="rim">066 · Local rim studies</option>
+          </select>
+          <p class="result-count" id="result-count" aria-live="polite"></p>
+        </div>
+        <p class="index-empty" id="index-empty" hidden>No experiments match that search.</p>
+        <ol class="study-list" id="study-list" aria-label="Experiments 001 to 066"></ol>
+        <noscript><p><a href="https://github.com/tanishkfr/tanishk-computationally-yours/branches">Browse the experiment branches on GitHub.</a></p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <template id="study-row">
+    <li class="study-row">
+      <button class="entry-open" type="button">
+        <span class="entry-id"></span>
+        <img class="entry-image" alt="" width="64" height="50" loading="lazy" decoding="async">
+        <span class="entry-title"></span>
+      </button>
+      <p class="entry-description"></p>
+      <a class="entry-source"></a>
+    </li>
+  </template>
+
+  <dialog class="study-dialog" id="study-dialog" aria-labelledby="study-title">
+    <div class="study-detail">
+      <header>
+        <div>
+          <p class="folio" id="study-number"></p>
+          <h2 id="study-title"></h2>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="close-study" aria-label="Close detail" autofocus>×</button>
+        </form>
+      </header>
+      <p id="study-description"></p>
+      <figure>
+        <a id="study-image-link"><img id="study-image" alt=""></a>
+        <figcaption id="study-caption"></figcaption>
+      </figure>
+      <div class="study-links">
+        <a class="study-source" id="study-source"></a>
+        <a class="study-source" id="study-notes" hidden>Original iteration notes</a>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="archive-footer">
+    <div class="spread">
+      <div>
+        <p class="footer-mark">O / Universe Press</p>
+        <p>Computationally Yours · Out of One’s Place<br>Srishti Manipal Institute · 2026</p>
+      </div>
+      <div>
+        <a href="https://tanishkfr.github.io/tanishk-computationally-yours/experiments/065/">Open the published Press</a>
+        <a href="https://github.com/tanishkfr/tanishk-computationally-yours">Project repository</a>
+        <a href="assets/sources.json">Image and motion sources</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

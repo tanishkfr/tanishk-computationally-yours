@@ -1,0 +1,835 @@
+{
+  "studies/001.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/001/contact.png",
+    "width": 1200,
+    "height": 1176
+  },
+  "studies/002.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/002/contact.png",
+    "width": 1200,
+    "height": 1176
+  },
+  "studies/003.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/003/detail.png",
+    "width": 900,
+    "height": 900
+  },
+  "studies/004.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/004/contact.png",
+    "width": 1200,
+    "height": 1176
+  },
+  "studies/005.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/005/contact.png",
+    "width": 1200,
+    "height": 1176
+  },
+  "studies/006.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/006/contact.png",
+    "width": 1200,
+    "height": 1176
+  },
+  "studies/007.webp": {
+    "source": "experiments/007/art-seed-1.png",
+    "width": 848,
+    "height": 1200
+  },
+  "studies/008.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/008/detail.png",
+    "width": 350,
+    "height": 350
+  },
+  "studies/009.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/009/detail.png",
+    "width": 350,
+    "height": 350
+  },
+  "studies/010.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/010/detail.png",
+    "width": 350,
+    "height": 350
+  },
+  "studies/011.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/011/detail.png",
+    "width": 350,
+    "height": 350
+  },
+  "studies/012.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/012/seed-1.png",
+    "width": 630,
+    "height": 892
+  },
+  "studies/013.webp": {
+    "source": "experiments/013/seed-1.png",
+    "width": 630,
+    "height": 892
+  },
+  "studies/014.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/014/ember-dark.png",
+    "width": 630,
+    "height": 892
+  },
+  "studies/015.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/015/full-seed-1.png",
+    "width": 848,
+    "height": 1200
+  },
+  "studies/016.webp": {
+    "source": "experiments/019/stages.jpg",
+    "width": 210,
+    "height": 297
+  },
+  "studies/017.webp": {
+    "source": "experiments/019/stages.jpg",
+    "width": 210,
+    "height": 297
+  },
+  "studies/018.webp": {
+    "source": "experiments/019/stages.jpg",
+    "width": 210,
+    "height": 297
+  },
+  "studies/019.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/019/native-seed-1.png",
+    "width": 848,
+    "height": 1200
+  },
+  "studies/020.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/020/seeds-8.jpg",
+    "width": 840,
+    "height": 594
+  },
+  "studies/021.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/021/native-seed-1.png",
+    "width": 848,
+    "height": 1200
+  },
+  "studies/022.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/022/native-seed-1.png",
+    "width": 848,
+    "height": 1200
+  },
+  "studies/023.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/023/023_01_hero.png",
+    "width": 420,
+    "height": 594
+  },
+  "studies/024.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/024/024_01_hero.png",
+    "width": 420,
+    "height": 594
+  },
+  "studies/025.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/025/025_01_hero.jpg",
+    "width": 420,
+    "height": 594
+  },
+  "studies/026.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/026/026_01_hero.jpg",
+    "width": 420,
+    "height": 594
+  },
+  "studies/027.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/027/027_01_hero.jpg",
+    "width": 525,
+    "height": 743
+  },
+  "studies/028.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/028/028_01_hero.jpg",
+    "width": 525,
+    "height": 743
+  },
+  "studies/029.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/029/029_01_hero.jpg",
+    "width": 525,
+    "height": 743
+  },
+  "studies/030.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/030/030_01_hero.jpg",
+    "width": 525,
+    "height": 743
+  },
+  "studies/031.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/031/031_01_hero_seed4.jpg",
+    "width": 420,
+    "height": 594
+  },
+  "studies/032.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/032/032_01_hero_seed4.jpg",
+    "width": 525,
+    "height": 743
+  },
+  "studies/033.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/033/hero-seed-4.jpg",
+    "width": 756,
+    "height": 1069
+  },
+  "studies/034.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/034/material-closeups.jpg",
+    "width": 1200,
+    "height": 265
+  },
+  "studies/035.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/035/heroes-top-3.jpg",
+    "width": 1200,
+    "height": 585
+  },
+  "studies/036.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/036/comparison-035-036.jpg",
+    "width": 547,
+    "height": 1200
+  },
+  "studies/037.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/037/comparison-036-037.jpg",
+    "width": 1042,
+    "height": 767
+  },
+  "studies/038.webp": {
+    "source": "O - Universe Press - Documentation/06 Press interface and exhibition mockups/038/presentation.png",
+    "width": 1200,
+    "height": 750
+  },
+  "studies/039.webp": {
+    "source": "experiments/039/evidence/ui-038-vs-039.jpg",
+    "width": 1200,
+    "height": 357
+  },
+  "studies/040.webp": {
+    "source": "O - Universe Press - Documentation/06 Press interface and exhibition mockups/040/desktop-1440.png",
+    "width": 1200,
+    "height": 753
+  },
+  "studies/041.webp": {
+    "source": "experiments/041/evidence/genesis/origin-record.png",
+    "width": 1200,
+    "height": 677
+  },
+  "studies/042.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/042/narrative.jpg",
+    "width": 412,
+    "height": 1200
+  },
+  "studies/043.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/043/warp-comparison.jpg",
+    "width": 339,
+    "height": 1200
+  },
+  "studies/044.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/044/named-comparison.jpg",
+    "width": 963,
+    "height": 1200
+  },
+  "studies/045.webp": {
+    "source": "O - Universe Press - Documentation/06 Press interface and exhibition mockups/045/six-moments.png",
+    "width": 1100,
+    "height": 1200
+  },
+  "studies/046.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/046 A2 proofs/O_e64c8ec05adf_seed-4_t-0.52_4961x7016.png",
+    "width": 849,
+    "height": 1200
+  },
+  "studies/047.webp": {
+    "source": "tpersona-047/experiments/047/evidence/studies/finalists.jpg",
+    "width": 802,
+    "height": 839
+  },
+  "studies/048.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/048/topology.jpg",
+    "width": 571,
+    "height": 1200
+  },
+  "studies/049.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/049/first-composition.jpg",
+    "width": 591,
+    "height": 1200
+  },
+  "studies/050.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/050 A2 proofs/O_a52df8b5ec65_seed-305572_t-0.52_4961x7016.png",
+    "width": 849,
+    "height": 1200
+  },
+  "studies/051.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/051/vermilion-plume.jpg",
+    "width": 1200,
+    "height": 683
+  },
+  "studies/052.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/052/shortlist.jpg",
+    "width": 1044,
+    "height": 838
+  },
+  "studies/053.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/053/masters.jpg",
+    "width": 1121,
+    "height": 493
+  },
+  "studies/054.webp": {
+    "source": "tpersona-054/experiments/054/evidence/round-2/horizon.png",
+    "width": 1134,
+    "height": 1200
+  },
+  "studies/055.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/055/whole.png",
+    "width": 809,
+    "height": 1200
+  },
+  "studies/056.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/056/darker-whole.jpg",
+    "width": 558,
+    "height": 1200
+  },
+  "studies/057.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/057/curate-contact-labelled.jpg",
+    "width": 880,
+    "height": 989
+  },
+  "studies/058.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/058/combined-gallery-300px.jpg",
+    "width": 403,
+    "height": 1200
+  },
+  "studies/059.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/059/combined6-lip-1.jpg",
+    "width": 1184,
+    "height": 836
+  },
+  "studies/060.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/060/combined6-horizon-1.jpg",
+    "width": 1200,
+    "height": 829
+  },
+  "studies/061.webp": {
+    "source": "O - Universe Press - Documentation/06 Press interface and exhibition mockups/061/layout-1440.jpg",
+    "width": 1200,
+    "height": 750
+  },
+  "studies/062.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/062/edge-crops-156-216.jpg",
+    "width": 1200,
+    "height": 768
+  },
+  "studies/063.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/063/compare-whole-052.jpg",
+    "width": 1200,
+    "height": 884
+  },
+  "studies/064.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/064/compare-063-064-exhibition.jpg",
+    "width": 1200,
+    "height": 884
+  },
+  "studies/065.webp": {
+    "source": "O - Universe Press - Submission/01 Published artwork - Seed 65783.jpg",
+    "width": 848,
+    "height": 1200
+  },
+  "studies/066.webp": {
+    "source": "O - Universe Press - Documentation/05 Rim and pigment studies 064-066/066-rim-drop/a2-rim-closeups.png",
+    "width": 1200,
+    "height": 558
+  },
+  "early-sequence.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/001/sequence.png",
+    "width": 1200,
+    "height": 1177
+  },
+  "hyperspeed.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/005/contact.png",
+    "width": 1200,
+    "height": 1176
+  },
+  "painterly-transition.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/029/comparison-020-025-027-028-029.jpg",
+    "width": 1602,
+    "height": 358
+  },
+  "press-six.webp": {
+    "source": "O - Universe Press - Submission/06 Six moments in the Press.jpg",
+    "width": 1440,
+    "height": 1571
+  },
+  "depth-sequence.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/051/treatments.jpg",
+    "width": 1266,
+    "height": 1259
+  },
+  "proof-122.webp": {
+    "source": "O - Universe Press - Submission/03 Approved print - Seed 122.jpg",
+    "width": 1159,
+    "height": 1640
+  },
+  "proof-159.webp": {
+    "source": "O - Universe Press - Submission/02 Approved print - Seed 159.jpg",
+    "width": 1159,
+    "height": 1640
+  },
+  "a2-proof.webp": {
+    "source": "O - 065 A2 Print Proofs/65783-actual-size-shadow-proof.png",
+    "width": 1640,
+    "height": 855
+  },
+  "exhibition-mockup.webp": {
+    "source": "O - Universe Press - Submission/07 Exhibition mockup.jpg",
+    "width": 1640,
+    "height": 747
+  },
+  "seed-selection.webp": {
+    "source": "O - Universe Press - Documentation/05 Rim and pigment studies 064-066/064 Random seeds/064-five-seeds.jpg",
+    "width": 1450,
+    "height": 442
+  },
+  "rim-stronger.webp": {
+    "source": "O - Universe Press - Documentation/05 Rim and pigment studies 064-066/064-stronger-rim/rim-closeups.png",
+    "width": 1268,
+    "height": 464
+  },
+  "rim-uneven.webp": {
+    "source": "O - Universe Press - Documentation/05 Rim and pigment studies 064-066/064-uneven-rim/rim-closeups.png",
+    "width": 920,
+    "height": 500
+  },
+  "rim-contained.webp": {
+    "source": "O - Universe Press - Documentation/05 Rim and pigment studies 064-066/064-contained-rim/five-rim-closeups.png",
+    "width": 1450,
+    "height": 336
+  },
+  "rim-flow.webp": {
+    "source": "O - Universe Press - Documentation/05 Rim and pigment studies 064-066/064-flow-following-rim/rim-closeups.png",
+    "width": 1467,
+    "height": 650
+  },
+  "pigment-cleanup.webp": {
+    "source": "O - Universe Press - Documentation/05 Rim and pigment studies 064-066/065-pigment-cleanup/pigment-comparison.png",
+    "width": 930,
+    "height": 612
+  },
+  "rim-continuity.webp": {
+    "source": "O - Universe Press - Documentation/05 Rim and pigment studies 064-066/066-rim-continuity/a2-rim-closeups.png",
+    "width": 1640,
+    "height": 815
+  },
+  "rim-taper.webp": {
+    "source": "O - Universe Press - Documentation/05 Rim and pigment studies 064-066/066-rim-taper/a2-rim-closeups.png",
+    "width": 1640,
+    "height": 763
+  },
+  "rim-drop.webp": {
+    "source": "O - Universe Press - Documentation/05 Rim and pigment studies 064-066/066-rim-drop/a2-rim-closeups.png",
+    "width": 1640,
+    "height": 763
+  },
+  "rim-continuity-full.webp": {
+    "source": "O - Universe Press - Documentation/05 Rim and pigment studies 064-066/066-rim-continuity/full-prints.png",
+    "width": 1030,
+    "height": 751
+  },
+  "rim-taper-full.webp": {
+    "source": "O - Universe Press - Documentation/05 Rim and pigment studies 064-066/066-rim-taper/full-prints.png",
+    "width": 1030,
+    "height": 753
+  },
+  "rim-drop-full.webp": {
+    "source": "O - Universe Press - Documentation/05 Rim and pigment studies 064-066/066-rim-drop/full-prints.png",
+    "width": 1030,
+    "height": 753
+  },
+  "consumption-poster.webp": {
+    "source": "O - Universe Press - Submission/08 Consumption - 10s.mp4, frame at 1.75s",
+    "width": 508,
+    "height": 720
+  },
+  "consumption.mp4": {
+    "source": "O - Universe Press - Submission/08 Consumption - 10s.mp4",
+    "width": 508,
+    "height": 720
+  },
+  "01-existence.webp": {
+    "source": "O - 065 A2 Print Proofs/stages-65783-six-moments-a2.zip",
+    "width": 1440,
+    "height": 2036
+  },
+  "02-desire.webp": {
+    "source": "O - 065 A2 Print Proofs/stages-65783-six-moments-a2.zip",
+    "width": 1440,
+    "height": 2036
+  },
+  "03-attraction.webp": {
+    "source": "O - 065 A2 Print Proofs/stages-65783-six-moments-a2.zip",
+    "width": 1440,
+    "height": 2036
+  },
+  "04-everything.webp": {
+    "source": "O - 065 A2 Print Proofs/stages-65783-six-moments-a2.zip",
+    "width": 1440,
+    "height": 2036
+  },
+  "04-everything-small.webp": {
+    "source": "O - 065 A2 Print Proofs/stages-65783-six-moments-a2.zip",
+    "width": 800,
+    "height": 1131
+  },
+  "05-consumption.webp": {
+    "source": "O - 065 A2 Print Proofs/stages-65783-six-moments-a2.zip",
+    "width": 1440,
+    "height": 2036
+  },
+  "06-nothing.webp": {
+    "source": "O - 065 A2 Print Proofs/stages-65783-six-moments-a2.zip",
+    "width": 1440,
+    "height": 2036
+  },
+  "thumbs/001.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/001/contact.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/002.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/002/contact.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/003.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/003/detail.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/004.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/004/contact.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/005.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/005/contact.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/006.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/006/contact.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/007.webp": {
+    "source": "experiments/007/art-seed-1.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/008.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/008/detail.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/009.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/009/detail.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/010.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/010/detail.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/011.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/011/detail.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/012.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/012/seed-1.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/013.webp": {
+    "source": "experiments/013/seed-1.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/014.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/014/ember-dark.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/015.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/015/full-seed-1.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/016.webp": {
+    "source": "experiments/019/stages.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/017.webp": {
+    "source": "experiments/019/stages.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/018.webp": {
+    "source": "experiments/019/stages.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/019.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/019/native-seed-1.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/020.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/020/seeds-8.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/021.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/021/native-seed-1.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/022.webp": {
+    "source": "O - Universe Press - Documentation/02 Early experiments 001-022/022/native-seed-1.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/023.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/023/023_01_hero.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/024.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/024/024_01_hero.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/025.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/025/025_01_hero.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/026.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/026/026_01_hero.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/027.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/027/027_01_hero.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/028.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/028/028_01_hero.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/029.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/029/029_01_hero.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/030.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/030/030_01_hero.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/031.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/031/031_01_hero_seed4.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/032.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/032/032_01_hero_seed4.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/033.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/033/hero-seed-4.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/034.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/034/material-closeups.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/035.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/035/heroes-top-3.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/036.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/036/comparison-035-036.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/037.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/037/comparison-036-037.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/038.webp": {
+    "source": "O - Universe Press - Documentation/06 Press interface and exhibition mockups/038/presentation.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/039.webp": {
+    "source": "experiments/039/evidence/ui-038-vs-039.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/040.webp": {
+    "source": "O - Universe Press - Documentation/06 Press interface and exhibition mockups/040/desktop-1440.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/041.webp": {
+    "source": "experiments/041/evidence/genesis/origin-record.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/042.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/042/narrative.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/043.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/043/warp-comparison.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/044.webp": {
+    "source": "O - Universe Press - Documentation/03 Visual development 023-045/044/named-comparison.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/045.webp": {
+    "source": "O - Universe Press - Documentation/06 Press interface and exhibition mockups/045/six-moments.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/046.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/046 A2 proofs/O_e64c8ec05adf_seed-4_t-0.52_4961x7016.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/047.webp": {
+    "source": "tpersona-047/experiments/047/evidence/studies/finalists.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/048.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/048/topology.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/049.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/049/first-composition.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/050.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/050 A2 proofs/O_a52df8b5ec65_seed-305572_t-0.52_4961x7016.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/051.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/051/vermilion-plume.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/052.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/052/shortlist.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/053.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/053/masters.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/054.webp": {
+    "source": "tpersona-054/experiments/054/evidence/round-2/horizon.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/055.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/055/whole.png",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/056.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/056/darker-whole.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/057.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/057/curate-contact-labelled.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/058.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/058/combined-gallery-300px.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/059.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/059/combined6-lip-1.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/060.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/060/combined6-horizon-1.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/061.webp": {
+    "source": "O - Universe Press - Documentation/06 Press interface and exhibition mockups/061/layout-1440.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/062.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/062/edge-crops-156-216.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/063.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/063/compare-whole-052.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/064.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/064/compare-063-064-exhibition.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/065.webp": {
+    "source": "O - Universe Press - Submission/01 Published artwork - Seed 65783.jpg",
+    "width": 160,
+    "height": 124
+  },
+  "thumbs/066.webp": {
+    "source": "O - Universe Press - Documentation/05 Rim and pigment studies 064-066/066-rim-drop/a2-rim-closeups.png",
+    "width": 160,
+    "height": 124
+  },
+  "field-comparison.webp": {
+    "source": "experiments/019/stages.jpg",
+    "width": 840,
+    "height": 297
+  },
+  "material-isolation.webp": {
+    "source": "experiments/036/material-isolation.jpg",
+    "width": 1278,
+    "height": 924
+  },
+  "print-sampling.webp": {
+    "source": "tpersona-055/experiments/055/evidence/sampling.png",
+    "width": 1640,
+    "height": 1404
+  },
+  "nothing-endings.webp": {
+    "source": "O - Universe Press - Documentation/04 Print development 046-064/062/nothing-endings-ab.jpg",
+    "width": 1242,
+    "height": 1634
+  },
+  "65783-reproduction.json": {
+    "source": "O - 065 A2 Print Proofs/stages-65783-six-moments-a2.zip/reproduction-settings.json"
+  }
+}
